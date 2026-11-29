@@ -1,12 +1,14 @@
 {
  "slug": "geoengineering",
- "title": "Geoengineering",
- "status": "not_started",
- "authored_at": null,
+ "title": "Solar Geoengineering",
+ "status": "ready",
+ "authored_at": "2026-11-28T03:22:24+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Solar radiation management to cool the planet. Not carbon removal.",
  "primary_category": "climate-energy",
+ "icon": "sun-dim",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact high-sky scene grouped in the center with wide white margins, nothing touching the edges: a large round sun with short rays as the dominant focal mass at the upper left, filled; a broad soft band of thin pale haze arcing across the whole sky just below the sun as the connective element, filled, so a few of the sun's rays stop at the band and bounce back upward as short angled strokes while others pass through; a medium high-altitude aircraft with long straight wings flying along the band at the right, overlapping it, leaving the band behind it; the broad curved limb of the planet at the bottom, a filled arc with a few small rounded hills, a small town of three simple houses and one small tree at the small scale.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #3f9a6a, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: thermometers, melting globes, flames, smokestacks, chemtrail streaks from airliners, spray nozzles, skull or warning signs, arrows of blame, mirrors in space, storms, lightning, cracked earth, dead trees, flags, seesaws, scales, people, text.",
  "categories": [
   "global-risk",
   "governance"
@@ -16,5 +18,624 @@
   "climate-tipping-points",
   "net-zero-pace",
   "technological-restraint-vs-acceleration"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Reflecting a little sunlight could cool the planet within years. The central argument is whether to research it, and who, if anyone, could decide to use it.",
+   "scope_covered": "Solar radiation modification, chiefly stratospheric aerosols and marine cloud brightening: research, outdoor tests, governance, deployment and the role of private companies.",
+   "scope_excluded": "Carbon dioxide removal, which has its own page, and cloud seeding for rain or snow except where laws treat it together with SRM.",
+   "why_now": "On April 21, 2026 the Council of the European Union said solar radiation modification poses “significant risks for the climate, the environment, security, and geopolitics” and called for “a moratorium on deployment of SRM technologies.” It left research to further talks on international governance.",
+   "why_now_source_label": "Council of the European Union, conclusions on energy and climate diplomacy (document 8417/26)",
+   "why_now_source_url": "https://data.consilium.europa.eu/doc/document/ST-8417-2026-INIT/en/pdf"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Projected warming by 2100, by policy path",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "°C by 2100",
+     "series": [
+      {
+       "label": "Current policies",
+       "value": "2.8",
+       "highlight": true
+      },
+      {
+       "label": "Unconditional pledges",
+       "value": "2.7",
+       "highlight": false
+      },
+      {
+       "label": "All pledges",
+       "value": "2.6",
+       "highlight": false
+      },
+      {
+       "label": "Pledges and net zero",
+       "value": "2.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "UNEP projects about 2.8 °C of warming this century under current policies, and about 2.1 °C if every pledge and net-zero target is met.",
+     "detail": "Each figure is the warming with a 66 percent chance of not being exceeded by 2100, relative to 1850 to 1900. The report says the chance to hold warming to 1.5 °C without overshooting it has been lost: even its lowest pathway, with immediate deep cuts, peaks at about 1.7 to 1.8 °C around mid-century, and any decline after that would depend on removing carbon dioxide from the air. Those who favor SRM research read this as the case for a tool that could lower temperatures within years during an overshoot; those who oppose it read the same numbers as the case for faster emissions cuts instead. The figures come from Carbon Brief’s account of the report, released on October 21, 2026.",
+     "source_label": "UNEP Emissions Gap Report 2026, as reported by Carbon Brief",
+     "source_url": "https://carbonbrief.org/unep-opportunity-has-been-lost-to-meet-1-5c-warming-limit-without-overshoot",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "projected-warming-by-2100-by-policy"
+    },
+    {
+     "label": "Cooling after the 1991 Mount Pinatubo eruption",
+     "viz": "bar",
+     "wide": false,
+     "value": "0.6",
+     "unit": "°C",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Mount Pinatubo put about 15 million tons of sulfur dioxide into the stratosphere and cooled the planet by about 0.6 °C for almost two years.",
+     "detail": "Pinatubo is the natural experiment behind stratospheric aerosol injection: the sulfur dioxide turned into sulfate particles that stayed aloft for a year or two and reflected sunlight. A deliberate program would differ in being continuous and adjustable rather than a single pulse, and much smaller in any one year. The program modeled in one engineering study would loft 0.2 million tons of sulfur dioxide in its first year, rising to 3.0 million tons a year by its fifteenth as it offset half of the continuing growth in greenhouse warming (Smith & Wagner, Environmental Research Letters, 2018). Because the particles fall out of the stratosphere within a year or two, that load would have to be replaced every year for as long as the program ran, and it would keep growing if emissions did.",
+     "source_label": "NASA Earth Observatory, “Global Effects of Mount Pinatubo”",
+     "source_url": "https://science.nasa.gov/earth/earth-observatory/global-effects-of-mount-pinatubo-1510/",
+     "source_published": "1991",
+     "source_accessed": "2026-11-27",
+     "id": "cooling-after-the-1991-mount-pinatubo"
+    },
+    {
+     "label": "Land where stratospheric aerosols would worsen water availability",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% of land",
+     "series": [
+      {
+       "label": "Half of warming offset",
+       "value": "1.3",
+       "highlight": true
+      },
+      {
+       "label": "All warming offset",
+       "value": "9.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In one model study, offsetting half of warming with stratospheric aerosols worsened water availability on 1.3 percent of land, against 9.1 percent when all of it was offset.",
+     "detail": "Each share is the land where the change in water availability is made worse than under high-emissions warming alone. The study used one climate model and one scenario (the GLENS simulations, a high-emissions RCP8.5 world), and the half-offset results were scaled from the full-offset runs rather than simulated separately. Its authors conclude that halving warming this way “moderates important climate hazards in almost all regions,” and that the places made worse mostly get wetter rather than drier. An earlier idealized study by Irvine and colleagues (Nature Climate Change, 2019) found that dimming the Sun to offset half the warming from doubled carbon dioxide did not worsen temperature, water availability or extremes when averaged over any IPCC region. The IPCC’s assessment of regional effects, especially on monsoon rainfall, is more cautious (AR6 Working Group I, 2021).",
+     "source_label": "Irvine & Keith, Environmental Research Letters, 2020",
+     "source_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ab76de",
+     "source_published": "2020",
+     "source_accessed": "2026-11-27",
+     "id": "land-where-stratospheric-aerosols-would-worsen"
+    },
+    {
+     "label": "Estimated cost of a stratospheric aerosol program",
+     "viz": "bar",
+     "wide": false,
+     "value": "2.25",
+     "unit": "$B a year",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "One engineering study estimated that a program to halve the growth in warming would cost about $2.25 billion a year on average over its first 15 years.",
+     "detail": "The scenario offsets half of the increase in human warming influence from its start, lofting material to about 20 kilometers with a purpose-built fleet, since no existing aircraft could do the job. The authors put development at about $3.5 billion before the first flight and operating costs at about $310 million in year one, and argue the program could not be kept secret: its first year would need eight aircraft flying about 4,000 flights, rising every year. The figure covers delivery only, not monitoring, compensation for harm or the decades of commitment a program would entail. Low cost sits at the center of both sides’ arguments: supporters read it as a cheap way to buy time against the damages of warming, opponents as proof that one country, a coalition or a rich actor could act alone.",
+     "source_label": "Smith & Wagner, Environmental Research Letters, 2018",
+     "source_url": "https://iopscience.iop.org/article/10.1088/1748-9326/aae98d",
+     "source_published": "2018",
+     "source_accessed": "2026-11-27",
+     "id": "estimated-cost-of-a-stratospheric-aerosol"
+    },
+    {
+     "label": "Largest known funders of solar geoengineering",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$M",
+     "series": [
+      {
+       "label": "Stardust investors",
+       "value": "75.0",
+       "highlight": true
+      },
+      {
+       "label": "UK government",
+       "value": "64.2",
+       "highlight": false
+      },
+      {
+       "label": "Quadrature Foundation",
+       "value": "50.0",
+       "highlight": false
+      },
+      {
+       "label": "Simons Foundation",
+       "value": "50.0",
+       "highlight": false
+      },
+      {
+       "label": "US government",
+       "value": "26.5",
+       "highlight": false
+      },
+      {
+       "label": "Australian government",
+       "value": "22.6",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Investors in the startup Stardust Solutions are the largest known funder of solar geoengineering, at $75 million, or 28 percent of all known funding through 2025.",
+     "detail": "Each figure combines money spent through 2025 and money committed from 2026 on, in nominal US dollars, as tracked by SRM360, so the rows add up to more than the through-2025 totals by type of funder; all depend on what funders disclose. Stardust, founded by Israeli scientists and incorporated in the United States, is developing a proprietary reflective particle, the aircraft to deliver it and the systems to monitor it, and seeks patents. The Quadrature row is the Quadrature Climate Foundation. Below the six largest, the tracker lists Coefficient Giving, the former Open Philanthropy, at $16.7 million, the LAD Climate Fund at $10.1 million, Bill Gates at $9.7 million and funders of the Arctic Stabilization Initiative at $9.0 million.",
+     "source_label": "SRM360, “Who funds work on solar geoengineering? (2026)”",
+     "source_url": "https://srm360.org/article/who-funds-work-on-solar-geoengineering-2026/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "largest-known-funders-of-solar-geoengineering"
+    },
+    {
+     "label": "US state bills to ban or restrict solar geoengineering or weather modification",
+     "viz": "bar",
+     "wide": false,
+     "value": "133",
+     "unit": "bills",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "From 2023 to mid-2026, 133 bills to ban or restrict SRM or weather modification were introduced in 38 US states; Tennessee, Florida and Louisiana enacted bans.",
+     "detail": "Tennessee acted in 2024, Florida and Louisiana in 2025. Florida’s law, SB 56, signed by Governor Ron DeSantis in June 2025, bans releasing chemicals or other substances into the atmosphere to change weather, temperature, climate or sunlight intensity, makes it a third-degree felony punishable by up to five years in prison and fines of up to $100,000, and requires public airports to report aircraft equipped for such work (Florida governor’s office, 2025). In Congress, the Clear Skies Act (H.R. 4403), introduced in July 2025, would impose a federal ban on similar terms. Many of the bills also cover cloud seeding, which several western states have used for decades to increase snowpack, and some sponsors cite the belief in secret chemical spraying from aircraft directly.",
+     "source_label": "University of Houston Law Center (July 20, 2026)",
+     "source_url": "https://law.uh.edu/news/summer2026/0720EENR.asp",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "us-state-bills-to-ban-or"
+    },
+    {
+     "label": "Cooling now provided by human-made aerosol pollution",
+     "viz": "range",
+     "wide": false,
+     "value": "0.0–0.8",
+     "unit": "°C cooling",
+     "series": [],
+     "range_min": "0",
+     "range_max": "2.0 greenhouse warming",
+     "note": "The IPCC estimates that aerosol pollution and other non-greenhouse human drivers cooled the planet by 0.0 to 0.8 °C in 2010 to 2019, masking part of greenhouse warming.",
+     "detail": "The IPCC’s best estimate of total human-caused warming over 2010 to 2019 is 1.07 °C above 1850 to 1900: the net of 1.0 to 2.0 °C from greenhouse gases, the top of which is the scale here, and the cooling from other human drivers, principally aerosols. Sulfate particles from burning coal and oil reflect sunlight and brighten clouds, the same mechanism SRM would use on purpose. As air pollution is cleaned up, mainly for health reasons, that cooling is lost. Supporters of SRM research see this as evidence that aerosol cooling works and that the question is whether to manage it deliberately; opponents answer that the cooling comes from pollution that kills, and that deliberately replacing it is a different act from tolerating it.",
+     "source_label": "IPCC Sixth Assessment Report, Working Group I, Summary for Policymakers, A.1.3",
+     "source_url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf",
+     "source_published": "2010–2019",
+     "source_accessed": "2026-11-27",
+     "id": "cooling-now-provided-by-human-made"
+    },
+    {
+     "label": "Known funding for solar geoengineering, by period",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$M",
+     "series": [
+      {
+       "label": "2011 to 2015",
+       "value": "14.1",
+       "highlight": false
+      },
+      {
+       "label": "2021 to 2025",
+       "value": "216",
+       "highlight": true
+      },
+      {
+       "label": "Committed, 2026 on",
+       "value": "154",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "About $261 million has gone to solar geoengineering work through 2025, most of it in the last five years, with $154 million more committed from 2026.",
+     "detail": "Spending in 2021 to 2025 averaged about $44 million a year, roughly 15 times the level of 2011 to 2015. By type of funder, philanthropy provided about 40 percent of the total through 2025 ($105 million), governments about 30 percent ($78.6 million) and commercial investors about 30 percent ($77.5 million), almost all of the last in one company; until recently the field was funded almost entirely by foundations and a few governments. SRM360, a knowledge hub funded by philanthropies that also fund SRM research, counts only global-scale methods (stratospheric aerosols, marine cloud brightening for global cooling, cirrus thinning and space approaches), not local projects such as sea-ice thickening. All figures are nominal US dollars and depend on what funders disclose.",
+     "source_label": "SRM360, “Who funds work on solar geoengineering? (2026)”",
+     "source_url": "https://srm360.org/article/who-funds-work-on-solar-geoengineering-2026/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "known-funding-for-solar-geoengineering-by"
+    },
+    {
+     "label": "Share of known SRM funding from the Global North",
+     "viz": "radial",
+     "wide": false,
+     "value": "99",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "More than 99 percent of known solar geoengineering funding comes from funders in the Global North; researchers in the Global South have received about $7.8 million.",
+     "detail": "Funders in the Global South have provided about $1.8 million in total, and the money Global South researchers have received was spread across 22 countries. The regions where SRM’s effects on heat and rainfall would matter most, the tropics and the monsoon belts, therefore pay for almost none of the research into it. Both sides cite the gap: supporters of research as a reason to fund scientists in those regions to model the impacts for themselves, opponents as a sign that the technology is being shaped by and for rich countries. The figures cover only what funders disclose.",
+     "source_label": "SRM360, “Who funds work on solar geoengineering? (2026)”",
+     "source_url": "https://srm360.org/article/who-funds-work-on-solar-geoengineering-2026/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-known-srm-funding-from"
+    },
+    {
+     "label": "US support for further solar geoengineering research",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% support",
+     "series": [
+      {
+       "label": "All respondents",
+       "value": "32.6",
+       "highlight": true
+      },
+      {
+       "label": "Democrats",
+       "value": "49.9",
+       "highlight": false
+      },
+      {
+       "label": "Independents",
+       "value": "28.4",
+       "highlight": false
+      },
+      {
+       "label": "Republicans",
+       "value": "19.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a 2024 US survey, 32.6 percent supported further research into solar geoengineering and 43.7 percent opposed it; Democrats were more than twice as supportive as Republicans.",
+     "detail": "The YouGov survey, fielded September 4 to 23, 2024, had 3,076 respondents, a national sample of 2,000 plus oversamples in five regions. Party shares sum the strong and somewhat support answers; 27.3 percent of all respondents and 43.6 percent of Republicans strongly opposed research. Earlier surveys found far more support, 72 percent in Mercer and colleagues (2011), 81 percent in Mahajan and colleagues (2019) and 50.3 percent in Rosenthal (2023), but the authors caution against reading this as a simple decline, because 57.5 percent said the idea was new to them and wording shapes answers. Respondents preferred universities to lead any research (71.3 percent), well ahead of private companies (32.6 percent).",
+     "source_label": "Buck, Shah, Yang & Arpan, Communications Earth & Environment, 2025, Table 3",
+     "source_url": "https://media.rff.org/documents/Buck_et_al-2025-Communications_Earth__Environment_liZZrRD.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "us-support-for-further-solar-geoengineering"
+    },
+    {
+     "label": "Warming from the 2020 cut in shipping sulfur",
+     "viz": "bar",
+     "wide": false,
+     "value": "0.2",
+     "unit": "W/m²",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "After 2020 rules cut ships’ sulfur dioxide emissions by about 80 percent, a NASA-led study estimates the lost cooling added 0.2 watts per square meter of warming over the oceans.",
+     "detail": "The International Maritime Organization’s 2020 fuel rule was meant to reduce air pollution in ports and along coasts. The study puts the added warming influence at 0.2 ± 0.11 watts per square meter averaged over the global ocean, equal to 80 percent of the measured increase in the planet’s heat uptake since 2020, and says it could double the warming rate of the 2020s compared with the rate since 1980. The strongest effect, peaking around 1.4 watts per square meter, is over the North Atlantic. Its authors call the episode “an inadvertent geoengineering termination shock with global impact.” Researchers cite it as evidence that brightening marine clouds works; opponents cite it as evidence that abruptly removing reflective particles brings fast warming.",
+     "source_label": "Yuan et al., Communications Earth & Environment, 2024 (accepted manuscript, NASA technical report server)",
+     "source_url": "https://ntrs.nasa.gov/api/citations/20240011960/downloads/Yuan_Inadvertent_geo_v3_NCommEE_clean.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "warming-from-the-2020-cut-in"
+    },
+    {
+     "label": "UK public research program on climate cooling",
+     "viz": "bar",
+     "wide": false,
+     "value": "56.8",
+     "unit": "£M, 2025–30",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The UK’s Advanced Research and Invention Agency (ARIA) is spending £56.8 million over five years on climate cooling research, including a small number of outdoor experiments.",
+     "detail": "ARIA’s program page says that cutting emissions is the only sustainable solution to the climate crisis. Its first outdoor projects began in 2026: thickening sea ice in Nunavut, Canada, and testing sprayers for marine cloud brightening, each reviewed by an independent oversight committee co-chaired by Piers Forster and Jessica Seddon (Chemistry World, November 2026). The UK’s Natural Environment Research Council runs a separate £10.5 million modeling program. ARIA is the largest public SRM program in the world and the one both sides cite most: supporters as a model of governed public research, opponents as the first step toward making outdoor testing normal.",
+     "source_label": "Advanced Research and Invention Agency, “Exploring Climate Cooling”",
+     "source_url": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/exploring-climate-cooling",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "uk-public-research-program-on-climate"
+    },
+    {
+     "label": "Americans who think the government is already spraying chemicals to counter warming",
+     "viz": "radial",
+     "wide": false,
+     "value": "20.6",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a 2024 survey, 20.6 percent of Americans said the US government is already spraying chemicals from airplanes to counter global warming, and 49.6 percent were unsure.",
+     "detail": "Only 29.8 percent called the claim false. A separate question in the same survey, about a secret program spraying “harmful chemicals,” often called chemtrails, drew 20.2 percent true and 38.9 percent unsure. No such program exists; in July 2025 the US Environmental Protection Agency published material addressing claims that aircraft contrails are deliberate releases of dangerous chemicals (EPA, 2025). The survey’s authors argue these beliefs are not fringe and describe them as “para-environmentalism,” a form of environmental concern rather than simple misinformation, found among the unsure in both parties. The belief drives much of the state legislation and makes any visible outdoor experiment politically fraught.",
+     "source_label": "Buck, Shah, Yang & Arpan, Communications Earth & Environment, 2025, Table 4",
+     "source_url": "https://media.rff.org/documents/Buck_et_al-2025-Communications_Earth__Environment_liZZrRD.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-think-the-government-is"
+    },
+    {
+     "label": "Academics who have signed the call for a solar geoengineering non-use agreement",
+     "viz": "bar",
+     "wide": false,
+     "value": "650",
+     "unit": "academics",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "More than 650 academics from 65 countries and more than 2,000 organizations have backed an open letter calling for an international agreement not to develop or use solar geoengineering.",
+     "detail": "The Non-Use Agreement was launched in January 2022 by a group of scholars led by Frank Biermann and Aarti Gupta, and the counts are as displayed on its site in 2026. The opposite call came in February 2023, when more than 110 physical and biological scientists, among them James Hansen and David Keith, signed an open letter supporting research to assess SRM while stating that this “does not mean we support the use of SRM” (Climate Intervention Research Letter, 2023). The two counts are not comparable as measures of scientific opinion: the letters were open to different groups and their signatures were collected in different ways.",
+     "source_label": "Solar Geoengineering Non-Use Agreement",
+     "source_url": "https://www.solargeoeng.org/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "academics-who-have-signed-the-call"
+    },
+    {
+     "label": "Sulfur dioxide released by a startup selling cooling credits",
+     "viz": "bar",
+     "wide": false,
+     "value": "140",
+     "unit": "kg",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "As of June 2025, the startup Make Sunsets had released more than 140 kilograms of sulfur dioxide from more than 160 weather balloons since February 2023, paid for by selling credits.",
+     "detail": "The amount is far too small to affect the climate measurably: less than a millionth of the first-year load in the program modeled by Smith & Wagner (2018). The company argues on its site that “we need to start cooling the world immediately” and says one gram of sulfur dioxide at 20 kilometers offsets the warming of one ton of carbon dioxide for a year. Its first launches were in Mexico in 2022 (American Academy of Arts & Sciences), and Mexico has since banned solar geoengineering (Center for International Environmental Law). In April 2025 the US Environmental Protection Agency sent the company a demand for information on whether its releases affected air quality. Researchers who favor governed research have criticized it for acting without oversight, one of the few points on which they and opponents of SRM agree.",
+     "source_label": "SRM360, outdoor experiments tracker, Make Sunsets",
+     "source_url": "https://srm360.org/outdoor-experiments/make-sunsets/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "sulfur-dioxide-released-by-a-startup"
+    },
+    {
+     "label": "Federal research budget the US National Academies recommended",
+     "viz": "bar",
+     "wide": false,
+     "value": "100–200",
+     "unit": "$M, 5 years",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2021 the US National Academies recommended a federal solar geoengineering research program of $100 million to $200 million over its first five years.",
+     "detail": "The report, “Reflecting Sunlight,” said the program should be led by the US Global Change Research Program, governed by a research code of conduct, a public registry and public engagement, and aimed at understanding options rather than at deployment, and that solar geoengineering is not a substitute for cutting greenhouse gas emissions. The committee chair, Chris Field, said the program “should be all about helping society make more informed decisions.” Congress never funded a program on that scale; a 2025 paper notes that public funding of this size did not emerge, though private and UK funding has since reached a comparable level (Buck and colleagues, Communications Earth & Environment, 2025).",
+     "source_label": "National Academies of Sciences, Engineering, and Medicine, “Reflecting Sunlight” (news release)",
+     "source_url": "https://www.nationalacademies.org/news/2021/03/new-report-says-u-s-should-cautiously-pursue-solar-geoengineering-research-to-better-understand-options-for-responding-to-climate-change-risks",
+     "source_published": "2021",
+     "source_accessed": "2026-11-27",
+     "id": "federal-research-budget-the-us-national"
+    },
+    {
+     "label": "Global average temperature, recent years",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "°C",
+     "series": [
+      {
+       "label": "2024",
+       "value": "1.55",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "1.43",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "2025 was about 1.43 °C warmer than the 1850 to 1900 average, a little below the record of about 1.55 °C set in 2024.",
+     "detail": "The WMO gives the 2025 figure a margin of ± 0.13 °C and says the eleven years from 2015 to 2025 were the eleven warmest on record, and that Earth’s energy imbalance, the gap between the energy arriving from the Sun and the energy leaving, reached a new high in 2025. A single year above 1.5 °C does not mean the Paris Agreement limit has been passed, because that limit refers to a twenty-year average. SRM would act on this number directly, lowering temperature without changing the greenhouse gas concentrations behind it.",
+     "source_label": "World Meteorological Organization, State of the Global Climate 2025",
+     "source_url": "https://wmo.int/node/38416",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "global-average-temperature-recent-years"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Would moderate SRM leave the world’s most exposed regions better off than warming alone?",
+    "kind": "empirical",
+    "why": "Models agree that SRM would lower global temperature, but its effects on rainfall, monsoons and extremes differ by region and by model, and the only full test would be a real deployment.",
+    "detail": "Those who expect less harm cite climate models that consistently find partial SRM moderates heat, extreme heat and changes in rainfall across most of the world, including the tropics, with the few places made worse tending to get wetter rather than drier. The places hit hardest by warming are hot, poor and close to physiological limits of heat, so on this view the people with most to gain from fast cooling are those least able to adapt by other means, and the right comparison is SRM plus emissions cuts against the path the world is actually on.\n\nThose who expect new harms cite the IPCC’s high-confidence finding that SRM would leave substantial residual or overcompensating change at regional and seasonal scales, with the monsoons that feed billions of people where models disagree most. Benign averages come from idealized runs with perfect, coordinated, sustained deployment; a real program would be run by particular governments tuning it to their own climate. Even a small chance of shifting a monsoon would be catastrophic for those affected, and any harm, even one caused by natural variability, would be blamed on whoever deployed, with no way to prove otherwise.",
+    "lean_label_a": "Less harm overall",
+    "lean_label_b": "New regional harms",
+    "id": "would-moderate-srm-leave-the-world"
+   },
+   {
+    "text": "Can SRM be researched without building momentum toward its use?",
+    "kind": "empirical",
+    "why": "Research creates careers, institutions, hardware and expectations; whether those make deployment more likely or only make any decision better informed depends on a future no one can yet observe.",
+    "detail": "Those who think the choice stays open argue that knowledge can rule SRM out as easily as in. Research showing unacceptable risks to the monsoons or the ozone layer would strengthen the case against it more than any moratorium could, and ARIA, the largest public program, says the knowledge it gathers could lead to a decision not to use these approaches. Ignorance, on this view, is the condition in which a desperate government is most likely to act rashly, so the real choice is between informed and uninformed decisions.\n\nThose who see momentum building argue that technologies acquire constituencies. Once there are funded labs, patented particles, purpose-built aircraft and companies with revenue targets, the decision is no longer whether but when. They point to Stardust Solutions, whose early investor plan foresaw a large-scale demonstration around 2030 and global deployment by about 2035 (MIT Technology Review, December 2025), as the momentum research advocates say will not happen.",
+    "lean_label_a": "Choice stays open",
+    "lean_label_b": "Momentum builds",
+    "id": "can-srm-be-researched-without-building"
+   },
+   {
+    "text": "Who, if anyone, has the right to decide that SRM is used?",
+    "kind": "value",
+    "why": "SRM would change the climate of every country, yet it is cheap enough for one country or a small group to do alone, and as of November 2026 no international body had the authority to decide.",
+    "detail": "Those who would require the whole world argue that a change to the climate of the entire planet cannot be legitimate unless the planet agrees, and that in practice the countries most affected, mostly in the Global South, have the least power. Some conclude that no existing institution could make such a decision fairly, so the safest rule is that no one may; others that any decision must come through the UN system or something like it. Either way, a decision by a few powerful states would be a form of domination over the climate of others.\n\nThose who would let a coalition act answer that waiting for unanimity means waiting forever, since some states will always gain from blocking a decision, and that a rule requiring global consent would hand a veto to fossil fuel producers. A coalition of climate-vulnerable states, the ones bearing the worst harms, would on this view have a stronger moral claim to act in self-defense than any distant country would have to forbid them. At a summit in Reykjavik in October 2026, convened by Renaissance Philanthropy’s Advanced Research for Climate Emergencies initiative, one session was titled “The Future is Minilateral,” and Paul Gambill, a fellow of the initiative, described growing interest in a bloc of “maybe six or so” countries working together (Heatmap, November 2026).",
+    "lean_label_a": "All nations or none",
+    "lean_label_b": "Willing coalitions",
+    "id": "who-if-anyone-has-the-right"
+   },
+   {
+    "text": "Does researching SRM weaken the effort to cut emissions?",
+    "kind": "empirical",
+    "why": "The fear that a promised fix would sap the will to tackle the cause is the oldest objection to SRM, but it concerns how governments and industries act over decades, which experiments on individuals can only hint at.",
+    "detail": "Those who see little effect cite survey experiments. A preregistered study of 2,509 US residents found that balanced information about solar geoengineering did not reduce average support for decarbonization (Journal of Experimental Political Science, 2025). They add that researchers study SRM because emissions cuts have not been fast enough, not as a substitute, and that every major research program and assessment says SRM is no substitute for cutting emissions.\n\nThose who see a weakening answer that the danger lies in political economy, not individual opinion. Fossil fuel interests and governments seeking delay need only a plausible future cooling option to justify slower cuts, they argue, as the promise of carbon capture did in earlier decades. Publics in the Global South say they worry about exactly this: in a 30-country survey they were more concerned than Northern publics that these technologies could weaken mitigation (Baum and colleagues, Nature Communications, 2024). The risk grows, on this view, as SRM moves from models to companies with revenue plans.",
+    "lean_label_a": "Little effect",
+    "lean_label_b": "Weakens cuts",
+    "id": "does-researching-srm-weaken-the-effort"
+   },
+   {
+    "text": "Should SRM’s risks be judged against the risks of the warming it would reduce, or on their own?",
+    "kind": "value",
+    "why": "Both sides invoke precaution but apply it to different dangers: one to the warming already under way, the other to a new, deliberate intervention in the whole planet’s climate.",
+    "detail": "Those who would compare the risks argue that warming is not a safe baseline. Every tenth of a degree brings more deaths from heat, more crop losses and more risk of crossing tipping points, and these harms are certain while SRM’s are speculative. Refusing even to study a tool that might reduce them is itself a choice with victims, mostly in poor and hot countries. Precaution properly applied weighs the risks of acting against the risks of not acting.\n\nThose who would judge SRM on its own answer that it adds a second, deliberate human intervention on top of the first, with effects that are global, uneven and possibly irreversible in their political consequences. The burden of proof belongs to those proposing to alter the planet, and a risk-against-risk comparison quietly assumes the very things in dispute: that deployment would be well governed, sustained and safely stopped. The precautionary principle the EU invoked in its April 2026 conclusions exists for exactly this kind of technology.",
+    "lean_label_a": "Against warming",
+    "lean_label_b": "On their own",
+    "id": "should-srm-s-risks-be-judged"
+   },
+   {
+    "text": "Should small outdoor SRM experiments go ahead now?",
+    "kind": "value",
+    "why": "Researchers say some questions, such as how particles behave in the stratosphere or how sprays affect clouds, cannot be answered by models alone, but outdoor tests are where research becomes visible, and planned tests have repeatedly drawn opposition.",
+    "detail": "Those who would test now argue that releasing a few kilograms of material, or spraying salt water over a few square kilometers, has no measurable climate effect and poses less risk than an ordinary aircraft flight or a ship’s exhaust. Such tests are the only way to check the models on which every view of SRM, for or against, relies, and a decision made in a crisis without that knowledge would be worse. They favor programs that fund only a few small tests, where models cannot answer the question, under independent oversight.\n\nThose who would halt outdoor tests answer that small tests cannot detect climate effects, which show only at deployment scale, so their real function is to develop hardware and to make releasing material for climate purposes seem normal. They add that communities were not asked: Harvard’s SCoPEx balloon test in Sweden was dropped after organized resistance from the Saami Council and other Indigenous and environmental groups, and the city of Alameda, California, halted a University of Washington marine cloud brightening test in 2024 after learning of it from the press (American Academy of Arts & Sciences).",
+    "lean_label_a": "Test small now",
+    "lean_label_b": "Halt outdoor tests",
+    "id": "should-small-outdoor-srm-experiments-go"
+   },
+   {
+    "text": "Should private companies be allowed to develop, patent and profit from SRM?",
+    "kind": "value",
+    "why": "Commercial investors supplied about 30 percent of known SRM funding through 2025, mostly to one company that says it would deploy only under government contract; whether profit belongs in a planetary technology divides even those who favor research.",
+    "detail": "Those who would let companies build argue that public funding has fallen short of what assessments called for, and that private investment can build and test the engineering governments will want available if they ever decide to act. A company can be held to deploy only under government contract, so the decision stays public. Governments already buy satellites, vaccines and weapons from private firms, and patents fund development while requiring disclosure.\n\nThose who would keep profit out answer that a company whose revenue depends on deployment has every incentive to lobby for it and to play down its risks, and that patents on particles or delivery systems would put a planetary decision under private control. Many who favor research agree: the US National Academies called for public research with transparency, ARIA funds its program “free from any profit motive,” and Cornell’s Douglas MacMartin said of Stardust, “They’ve ignored every recommendation from everyone and think they can turn a profit in this field” (MIT Technology Review, December 2025).",
+    "lean_label_a": "Let companies build",
+    "lean_label_b": "Keep profit out",
+    "id": "should-private-companies-be-allowed-to"
+   },
+   {
+    "text": "Could an SRM program be stopped safely if it had to be?",
+    "kind": "empirical",
+    "why": "The IPCC finds that stopping SRM suddenly while carbon dioxide stays high would cause rapid warming; the dispute is whether that risk can be managed over the many decades a program might run.",
+    "detail": "Those who think it could wind down safely cite the IPCC’s medium-confidence finding that a gradual phase-out, combined with emissions cuts and carbon dioxide removal, would avoid termination effects. A modest program designed to shave the peak of an overshoot and then wind down over decades never builds up the large masked warming that makes stopping dangerous. Many countries could supply aircraft and material, so a program would be hard to halt by accident, and any state that halted it would face pressure to resume.\n\nThose who fear lock-in answer that the longer and larger a program runs while emissions continue, the more warming it hides and the more violent its end, and it would have to survive wars, pandemics, financial crises and changes of government for decades or centuries. They cite the 2020 cut in shipping sulfur as evidence of how quickly removing reflective pollution shows up in temperatures. Committing future generations to sustain a program they cannot safely end is, on this view, itself a harm.",
+    "lean_label_a": "Can wind down",
+    "lean_label_b": "Locks it in",
+    "id": "could-an-srm-program-be-stopped"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Study SRM, but do not deploy it yet",
+    "color_key": "green",
+    "steelman": "A hotter world may one day reach for fast cooling, so study it openly, with public money and oversight, and keep deployment off the table until the evidence is in.",
+    "detail": "We do not know enough to say whether SRM would help or harm, and that ignorance is dangerous. If a government in a climate emergency reaches for it, the world needs independent, public, peer-reviewed evidence on what it would do, not a vacuum filled by startups and rumor. Volcanic eruptions and the cleanup of shipping fuel already show that aerosol cooling is real and fast; what we lack is knowledge of its side effects and a legitimate way to decide. So fund it publicly and internationally, under independent review, and hold off on any use until both exist. Research is not a commitment to use.\n\nTo those who say research builds momentum and weakens emissions cuts, we answer that the momentum now comes from outside research, from companies and from desperation, and public research is the main counterweight: it can show where SRM fails, give climate-vulnerable countries their own evidence and set norms of transparency a startup would not. A ban would not stop a determined state or company; it would only ensure that when one acts, no one else knows what to expect. We differ on the details. Some want a formal international moratorium on deployment now, as the Climate Overshoot Commission recommended in 2023, insisting, in the Centre for Future Generations’ words, that “a moratorium on deployment is not — and should not become — a moratorium on research.” Some support small outdoor experiments now; others want models and laboratory work first. And some, such as David Keith, have argued that a moderate, temporary deployment could eventually be justified, while others see research mainly as a way to rule SRM in or out.",
+    "proponents": "US National Academies of Sciences, Engineering, and Medicine; Advanced Research and Invention Agency (ARIA); Climate Overshoot Commission; Centre for Future Generations; SilverLining; Simons Foundation; Quadrature Climate Foundation; David Keith; Douglas MacMartin; Daniele Visioni; Sarah Doherty; James Hansen",
+    "id": "study-srm-but-do-not-deploy"
+   },
+   {
+    "name": "Ban SRM worldwide through a non-use pact",
+    "color_key": "blue",
+    "steelman": "SRM cannot be governed fairly in the world as it is, so stop developing it now, before vested interests grow around it, and put the effort into cutting emissions.",
+    "detail": "Its effects would differ by region, so every deployment would create winners and losers, and the decision would fall to the handful of powerful states or companies able to act. It masks warming rather than curing it, so it would have to be sustained for generations or risk a rapid rebound, and it does nothing about ocean acidification, as the IPCC itself notes. It offers fossil fuel interests the perfect excuse to delay. And it cannot be tested without being deployed, because its climate effects show only at planetary scale. The safe and just course is the one the world took with biological weapons and with environmental modification for war: no public funding, no outdoor experiments, no patents, no deployment and no support in international institutions. In Frank Biermann’s words, “Solar geoengineering is not necessary. Neither is it desirable, ethical, or politically governable.”\n\nThe record supports us. UNEP’s May 2026 working paper concluded that the scientific evidence does not support SRM as a viable climate solution. In 2024 states at the UN Environment Assembly could not agree even on an expert group, and the African Group warned that SRM “poses severe and maybe even existential risks to Africa and to the world.” The Convention on Biological Diversity decided in 2010 against climate-related geoengineering that may affect biodiversity, pending adequate science and governance. To those who say refusing to study a remedy has victims: the remedy is not real once politics, uneven effects and termination risk are counted, and every dollar spent on it is taken from measures that work. Some of us would allow modeling and pure climate science while banning outdoor tests and development; others would also stop research aimed at development.",
+    "proponents": "Solar Geoengineering Non-Use Agreement; Frank Biermann; Aarti Gupta; Center for International Environmental Law; African Group of negotiators at the UN Environment Assembly; ETC Group; Hands Off Mother Earth alliance; Saami Council; Climate Analytics; OceanCare",
+    "id": "ban-srm-worldwide-through-a-non"
+   },
+   {
+    "name": "Get SRM ready to deploy",
+    "color_key": "amber",
+    "steelman": "Warming is outrunning emissions cuts and a working system takes years to build, so someone has to make it ready, to a high standard, before governments need it.",
+    "detail": "Emissions are still rising, the world will overshoot 1.5 °C and quite possibly 2 °C, and the harms of heat are arriving now. Taking even a few tenths of a degree off the peak would save lives and might keep the climate away from tipping points. Waiting for perfect knowledge and global consensus means waiting until it is too late, because a deployable system takes years to develop, test and certify, and no government can choose an option that does not exist. The IPCC agrees SRM could offset some effects of greenhouse warming, the estimated costs are small beside the damages of warming, and the US public research program its own advocates called for was never funded. Private capital can move faster, and building it to a high standard of safety, transparency and monitoring means the first deployment will not be improvised by a desperate state.\n\nTo the objection that a company with revenue plans will push for deployment and has bypassed the field’s norms of openness: Stardust Solutions says it will act only under government contract and once rules and governing bodies exist, so governments, not companies, make the call, and it published preprints describing its particles in May 2026. As its chief executive, Yanai Yedvab, put it, “We’re saying we’d better be ready.” Make Sunsets argues that its releases are too small to harm anyone and that uncertainty is no excuse for inaction. We differ on timing: Stardust would wait for governments and rules, and said in December 2025 that it was not asking any country to fund or approve deployment, while Make Sunsets argues for starting now at small scale and sells cooling credits to individuals and firms.",
+    "proponents": "Stardust Solutions; Yanai Yedvab; Make Sunsets; Luke Iseman; Andrew Song",
+    "id": "get-srm-ready-to-deploy"
+   },
+   {
+    "name": "Ban SRM and weather modification in US law",
+    "color_key": "rust",
+    "steelman": "No government or company has the right to release chemicals into the air people breathe, or to change the sunlight over their homes, without their consent.",
+    "detail": "Deliberate atmospheric modification is not hypothetical. Cloud seeding has been licensed in many states for decades, a company has been releasing sulfur dioxide from balloons and selling credits for it, and a startup has raised $75 million to build a sunlight-dimming system. A clear legal ban protects public health, private property and state sovereignty, closes the door before anyone tries it at scale, and restores trust that the sky over a state is not someone’s laboratory. As Florida’s governor, Ron DeSantis, put it when his state acted, “Florida is not a testing ground for geoengineering.” Felony penalties deter in a way that voluntary research guidelines do not.\n\nCritics say these laws rest on a false belief in secret chemical spraying, threaten legitimate weather research and could not stop a program run by another country. Whatever one believes about contrails, banning deliberate releases harms no one who is not doing them, and while a state cannot regulate what other countries do, it can decide what happens in its own sky. Some of us see the scientific establishment’s dismissiveness as itself a reason for distrust. Some of us believe aircraft contrails are evidence of a secret spraying program; others hold no such belief and back the bans on grounds of consent, precaution or opposition to climate policy generally. Some bills cover only geoengineering; most also cover cloud seeding.",
+    "proponents": "Ron DeSantis; Florida Legislature; Tennessee General Assembly; Louisiana Legislature; Marjorie Taylor Greene",
+    "id": "ban-srm-and-weather-modification-in"
+   },
+   {
+    "name": "Let climate-vulnerable nations lead the decision",
+    "color_key": "purple",
+    "steelman": "The nations most exposed to warming and to SRM’s risks must be the ones to judge it, before others decide for them by funding it or by banning research.",
+    "detail": "The debate is being settled in the wrong rooms. Researchers in Cambridge and Ithaca, campaigners in Brussels, investors in Tel Aviv and legislators in Tallahassee are deciding, for or against, a technology whose largest effects would fall on the tropics, the monsoon belts and small islands, while almost all the money comes from the Global North. A fair judgment needs those countries’ scientists to run their own models, their governments to form their own views and their publics to be consulted. Views there are not settled: a 30-country survey found publics in the Global South both more supportive of SRM and more worried about its unequal risks than publics in the North (Baum and colleagues, Nature Communications, 2024).\n\nResearch supporters call this research by another name, and opponents say deliberation lends legitimacy to a technology that should be rejected outright. We answer that we take the stand that matters most, on who decides. Some African governments have already argued for non-use, while others, such as India, whose government think tank NITI Aayog co-hosted a 2025 workshop on geoengineering research, risks and governance, are still studying the question; a fair process must be able to end in either. Treating the Global South as a single bloc whose view is already known, in either direction, is exactly what we oppose. Some of us emphasize scientific capacity, others deliberation and governance. Some would accept a moratorium on deployment while deliberation proceeds; few would accept a ban on research, which would remove the means for vulnerable countries to judge for themselves.",
+    "proponents": "Alliance for Just Deliberation on Solar Geoengineering; Shuchi Talati; The Degrees Initiative",
+    "id": "let-climate-vulnerable-nations-lead-the"
+   }
+  ],
+  "crux": {
+   "lead": "Outside the models, would cooling the planet on purpose spare the most exposed or add to their harm?",
+   "lead_highlight": "spare the most exposed or add to their harm",
+   "subtitle": "Nearly every side accepts the physics: reflecting sunlight would cool the Earth quickly and cheaply while greenhouse gases keep building. They split over whether a real program, run by governments or companies for decades, would leave the most vulnerable better or worse off than the warming it offsets.",
+   "empirical": "How large and reliable the regional effects would be, on monsoon rains, extreme heat and the ozone layer, under realistic rather than ideal use; whether they could even be detected while a program ran, which the UN climate panel puts at one to two decades; how fast warming would rebound if it stopped; and whether the option changes how governments act on emissions. Models, small tests and volcanic eruptions can narrow these, not close them.",
+   "values": "Whether an intervention that might help many people but harm some is acceptable when warming harms people anyway; whether acting must carry a heavier burden of proof than not acting; whether any government, coalition or company may rightfully change the climate of countries that did not agree; and how much weight to give future generations who would inherit a program they did not choose."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read SRM360’s explainers and trackers",
+    "description": "A knowledge hub explaining sunlight reflection methods and tracking funding and outdoor experiments; its philanthropic backers also support SRM research.",
+    "url": "https://srm360.org/",
+    "for_position": null,
+    "id": "read-srm360-s-explainers-and-trackers"
+   },
+   {
+    "kind": "policy",
+    "title": "Back a public US research program",
+    "description": "SilverLining’s policy pages make the case for a national US research effort on near-term climate risks and interventions, with public investment and international cooperation.",
+    "url": "https://www.silverlining.ngo/policy",
+    "for_position": "Study SRM, but do not deploy it yet",
+    "id": "back-a-public-us-research-program"
+   },
+   {
+    "kind": "policy",
+    "title": "Support an international non-use agreement",
+    "description": "Academics can sign the open letter asking governments to commit to non-use of solar geoengineering; anyone can sign the public petition linked from the same site.",
+    "url": "https://www.solargeoeng.org/take-action/sign-the-open-letter/",
+    "for_position": "Ban SRM worldwide through a non-use pact",
+    "id": "support-an-international-non-use-agreement"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how a company proposes to deploy SRM",
+    "description": "Stardust’s own account of its sunlight-reflection system, which it says can be deployed this decade if governments choose to use it.",
+    "url": "https://www.stardustsrt.com/",
+    "for_position": "Get SRM ready to deploy",
+    "id": "see-how-a-company-proposes-to"
+   },
+   {
+    "kind": "local",
+    "title": "Read Florida’s geoengineering and weather modification ban",
+    "description": "The text and history of Florida SB 56 (2025), a model for bills in other states; readers elsewhere can compare it with bills before their own legislatures.",
+    "url": "https://www.flsenate.gov/Session/Bill/2025/56",
+    "for_position": "Ban SRM and weather modification in US law",
+    "id": "read-florida-s-geoengineering-and-weather"
+   },
+   {
+    "kind": "donate",
+    "title": "Support Global South scientists evaluating SRM",
+    "description": "The Degrees Initiative funds and trains researchers in Africa, Asia and Latin America to model what SRM would mean for their own regions.",
+    "url": "https://degrees.ngo/",
+    "for_position": "Let climate-vulnerable nations lead the decision",
+    "id": "support-global-south-scientists-evaluating-srm"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the American Academy of Arts & Sciences SRM primer",
+    "description": "A plain-language primer on how SRM works, its risks, the experiments to date, community pushback and the state of governance.",
+    "url": "https://www.amacad.org/publication/solar-radiation-modification-srm-primer",
+    "for_position": null,
+    "id": "read-the-american-academy-of-arts"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow ARIA’s climate cooling program and its oversight",
+    "description": "The UK’s public research program, with its funded projects, its limits on outdoor experiments and its independent oversight committee.",
+    "url": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/exploring-climate-cooling",
+    "for_position": "Study SRM, but do not deploy it yet",
+    "id": "follow-aria-s-climate-cooling-program"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow the campaign against geoengineering",
+    "description": "Geoengineering Monitor, run by ETC Group and allied organizations, tracks projects and the campaigns against them, including the Hands Off Mother Earth alliance.",
+    "url": "https://www.geoengineeringmonitor.org/",
+    "for_position": "Ban SRM worldwide through a non-use pact",
+    "id": "follow-the-campaign-against-geoengineering"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Join the Alliance for Just Deliberation on Solar Geoengineering",
+    "description": "DSG convenes climate-vulnerable communities and governments to deliberate on SRM without advocating for or against it, and publishes resources for those who want to take part.",
+    "url": "https://sgdeliberation.org/",
+    "for_position": "Let climate-vulnerable nations lead the decision",
+    "id": "join-the-alliance-for-just-deliberation"
+   }
+  ]
+ }
 }

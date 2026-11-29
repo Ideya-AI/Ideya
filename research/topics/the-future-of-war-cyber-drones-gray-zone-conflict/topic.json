@@ -1,12 +1,14 @@
 {
  "slug": "the-future-of-war-cyber-drones-gray-zone-conflict",
  "title": "The Future of War",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-29T03:34:17+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Cyberattacks, drones, below-threshold coercion, and weapons that select and kill targets without meaningful human control.",
  "primary_category": "global-risk",
+ "icon": "drone",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large plain four-rotor quadcopter drone seen slightly from the side, hovering level high above the crest of a single rounded hill as the dominant focal mass, body and rotor guards filled, clear open sky beneath it with nothing hanging from it and nothing directly under it; on the left slope of the hill a medium square microchip with short pins on each side standing upright on the ground, with a small radar dish on a short stand in front of it overlapping the chip's lower corner, two or three small dotted signal arcs rising from the dish toward the drone; at the right the hill slopes down into a gently curved sea with a small calm patrol boat; one thin undersea cable drawn as a single smooth curving line from the hill's foot along the seabed beneath the boat, as the connective element; the hill and sea form one filled mound whose bottom edge is a soft rounded curve ending well inside the frame, never a flat line or a straight base.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b3404f, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: missiles, bombs, payloads or anything hanging from the drone, guns, gun barrels, cannons, warheads, explosions, fire, smoke, craters, rubble, ruined buildings, targets, crosshairs, crosshair reticles, red warning signs, skulls, hackers in hoodies, binary code, padlocks, globes, satellites as the main object, hourglasses, missile silos, tanks, soldiers, uniforms, flags, national symbols, treaty documents, scales of justice, chessboards, robots with faces, glowing eyes, people, faces, text.",
  "categories": [
   "ai",
   "governance"
@@ -15,5 +17,554 @@
   "nuclear-deterrence-vs-disarmament",
   "liberal-order-vs-multipolarity",
   "epistemic-crisis-deepfakes"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Drones, cyberattacks, gray-zone coercion and autonomous weapons are spreading. The central argument is how far rules should restrain them.",
+   "scope_covered": "State cyberattacks, military drones, sabotage and other coercion below the threshold of war, and autonomous weapons: their strategy, law, ethics, and who sets the limits.",
+   "scope_excluded": "Nuclear weapons and arms control, disinformation and deepfakes, the merits of any particular war, and technical or operational detail of weapons, intrusions or drones.",
+   "why_now": "On November 21, 2026, the Seventh Review Conference of the UN Convention on Certain Conventional Weapons closed without a mandate to negotiate a binding treaty on autonomous weapons. States agreed instead to keep developing an instrument, with experts reporting in 2028, and left open whether it would bind.",
+   "why_now_source_label": "UK Stop Killer Robots, CCW Review Conference report",
+   "why_now_source_url": "https://ukstopkillerrobots.org.uk/2026/11/24/ccw-day-5-and-morning-of-the-6th-international-community-fails-to-take-decisive-action-to-prevent-the-automation-of-killing/"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "UN committee vote calling for talks on autonomous weapons",
+     "viz": "radial",
+     "wide": false,
+     "value": "163",
+     "unit": "of 177 votes",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "On October 29, 2026, 163 states in the UN General Assembly’s First Committee voted to call for treaty negotiations on autonomous weapons; 5 voted no and 9 abstained.",
+     "detail": "The resolution calls on members of the Convention on Certain Conventional Weapons (CCW) to “advance to negotiations” and goes to the full General Assembly for adoption. UN records show the Assembly has passed a resolution on lethal autonomous weapons every year since 2023 by wide margins: 152 to 4 in December 2023; 166 to 3 in December 2024, when only Belarus, North Korea and Russia voted no; and 164 to 6 on December 1, 2025, when Burundi, Israel and the United States joined them. General Assembly resolutions are not binding. Negotiations would take place in the CCW, which decides by consensus, and three weeks after this vote its review conference did not agree to start them.",
+     "source_label": "Stop Killer Robots, “163 states support UNGA resolution on autonomous weapons”",
+     "source_url": "https://www.stopkillerrobots.org/news/163-states-support-unga-resolution-on-autonomous-weapons/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-28",
+     "id": "un-committee-vote-calling-for-talks"
+    },
+    {
+     "label": "Cost of a cheap attack drone and the missiles fired at it",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$ thousand",
+     "scale": "log",
+     "series": [
+      {
+       "label": "Shahed-136, up to",
+       "value": "50",
+       "highlight": true
+      },
+      {
+       "label": "AIM-9X missile",
+       "value": "485",
+       "highlight": false
+      },
+      {
+       "label": "AIM-120 missile",
+       "value": "1,000+",
+       "highlight": false
+      },
+      {
+       "label": "Patriot interceptor",
+       "value": "4,000",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In the 2026 Iran war, Iranian attack drones estimated at $20,000 to $50,000 each were shot down with missiles costing from about $485,000 to nearly $4 million.",
+     "detail": "The drone estimate is from the Center for Strategic and International Studies; the missile figures are approximate unit costs reported by the newspaper, and the bars use a log scale because the costs span two orders of magnitude. Lauren Kahn of Georgetown’s Center for Security and Emerging Technology told the paper of the exchange, “It is not sustainable in the long-run in any way, shape or form.” Others note that a per-shot comparison leaves out what the drone would have destroyed, which may be worth far more than the interceptor.",
+     "source_label": "The Irish Times, “‘It’s not sustainable’: High cost of using fighter planes to down cheap Iranian drones,” citing CSIS",
+     "source_url": "https://www.irishtimes.com/world/middle-east/2026/03/23/its-not-sustainable-high-cost-of-using-fighter-planes-to-down-cheap-iranian-drones",
+     "source_published": "2026",
+     "source_accessed": "2026-11-28",
+     "id": "cost-of-a-cheap-attack-drone"
+    },
+    {
+     "label": "Share of damaged Russian equipment hit by small drones in Ukraine",
+     "viz": "bar",
+     "wide": false,
+     "value": "60–70",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "RUSI field research credits small tactical drones with 60 to 70 percent of damaged and destroyed Russian systems in the war’s third year, an estimate drawn from Ukrainian units’ accounts.",
+     "detail": "The estimate comes from interviews with Ukrainian units, in a report its authors call “a series of field notes” and say “must be read in the appropriate context.” The same report finds that most small attack drones fail to reach their target, that Ukrainian officers “emphasised that UAVs alone were inadequate” and were most effective alongside artillery, and that brigades reported about half their own casualties were taken in rear areas, from drones, artillery and glide bombs together.",
+     "source_label": "RUSI, Jack Watling and Nick Reynolds, “Tactical Developments During the Third Year of the Russo–Ukrainian War,” p. 10",
+     "source_url": "https://static.rusi.org/tactical-developments-third-year-russo-ukrainian-war-february-2205.pdf",
+     "source_published": "2024–2025",
+     "source_accessed": "2026-11-28",
+     "id": "share-of-damaged-russian-equipment-hit"
+    },
+    {
+     "label": "Civilians killed by short-range drones in Ukraine",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "deaths",
+     "series": [
+      {
+       "label": "2024",
+       "value": "226",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "577",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "UN monitors verified 577 civilians killed and 3,288 injured by short-range drones in Ukraine in 2025, up from 226 killed and 1,528 injured in 2024.",
+     "detail": "Across all weapons, the mission verified 2,514 civilians killed and 12,142 injured in Ukraine in 2025, 31 percent more casualties than in 2024; long-range weapons, which it defines as missiles and loitering munitions, caused 35 percent of civilian casualties. Verified counts include only cases the mission could confirm. Short-range drone casualties are concentrated near the front line, which the mission examined in a dedicated 2025 report, “Deadly drones.” The figures count harm to civilians only; most deaths in the war are military, and the UN does not verify those.",
+     "source_label": "UN Human Rights Monitoring Mission in Ukraine, press release (January 12, 2026)",
+     "source_url": "https://ukraine.un.org/en/308241-2025-deadliest-year-civilians-ukraine-2022-un-human-rights-monitors-find",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "civilians-killed-by-short-range-drones"
+    },
+    {
+     "label": "Chinese military aircraft entering Taiwan’s air defense zone",
+     "viz": "bar",
+     "wide": false,
+     "value": "3,764",
+     "unit": "incursions",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Chinese military aircraft made 3,764 incursions into Taiwan’s air defense identification zone in 2025, 22.4 percent more than in 2024, by Taiwan’s defense ministry count.",
+     "detail": "An air defense identification zone is not sovereign airspace but a wider area in which Taiwan asks approaching aircraft to identify themselves. Analysts cite the flights as a standard example of gray-zone pressure: military activity that signals capability and wears on the other side’s forces without combat. Taiwan’s defense ministry data show activity eased in the second half of the year, with 2,479 incursions from May to December 2025, 5.4 percent fewer than in the same months of 2024.",
+     "source_label": "CSIS ChinaPower Project, “Tracking China’s Increased Military Activities in the Indo-Pacific in 2025”",
+     "source_url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "chinese-military-aircraft-entering-taiwan-s"
+    },
+    {
+     "label": "Russian sabotage attacks recorded in Europe",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "attacks",
+     "series": [
+      {
+       "label": "2023",
+       "value": "12",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "34",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "A CSIS database counted 34 sabotage and related attacks in Europe attributed to Russia in 2024, almost three times the 12 in 2023; Russia denies involvement, and other trackers count differently.",
+     "detail": "The database, compiled by Seth G. Jones for the Center for Strategic and International Studies, covers January 2022 to March 2025 and counts attacks its author judged attributable to Russia. Other counts differ in method and period: the Congressional Research Service cited one study in August 2026 finding that Russian hybrid attacks in Europe quadrupled from 2023 to 2024, and another investigation that compiled at least 151 incidents of reported Russian operations from February 2022 to March 2026. CRS notes that some attributions are clear and well documented while others rest on more circumstantial evidence, and that Russia routinely denies responsibility.",
+     "source_label": "Meduza, “There has to be a cost,” reporting CSIS (Seth G. Jones, “Russia’s Shadow War Against the West”)",
+     "source_url": "https://meduza.io/en/feature/2025/03/21/there-has-to-be-a-cost",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "russian-sabotage-attacks-recorded-in-europe"
+    },
+    {
+     "label": "Small attack drones delivered to Ukraine’s forces",
+     "viz": "bar",
+     "wide": false,
+     "value": "3 million",
+     "unit": "FPV drones",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Ukraine’s Ministry of Defence says its armed forces received a record 3 million small first-person-view (FPV) attack drones in 2025.",
+     "detail": "Defense Minister Denys Shmyhal said the 2025 total was almost 2.5 times the previous year’s and that “the vast majority of drones” were made in Ukraine (UNN, December 24, 2025). The figure counts deliveries of one class of drone to the military, not production of all drone types, for which official and independent estimates vary widely. Both sides of the argument over what drones mean cite numbers like this: one as proof that war has changed, the other as the newest form of the mass that has always decided long wars.",
+     "source_label": "Ministry of Defence of Ukraine, year-end review (December 27, 2025)",
+     "source_url": "https://mod.gov.ua/en/news/45-billion-from-partners-over-3-million-strike-drones-more-ukrainian-weapons-key-ministry-of-defence-highlights",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "small-attack-drones-delivered-to-ukraine"
+    },
+    {
+     "label": "US defense budget requests for autonomy and drones",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$ billion",
+     "series": [
+      {
+       "label": "FY2026 request",
+       "value": "13.4",
+       "highlight": false
+      },
+      {
+       "label": "FY2027 request",
+       "value": "53.6",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The Pentagon requested $53.6 billion for autonomy, drone platforms and contested logistics for fiscal 2027, about four times the $13.4 billion it sought for autonomous systems for 2026.",
+     "detail": "These are requests, not money appropriated by Congress, and the two years’ categories differ: the 2027 figure includes contested logistics. Officials put total drone and counter-drone spending in the 2027 request at roughly $70 billion. Fiscal 2026 was the first year autonomy had its own section in the budget (DefenseScoop, June 2025). Much of the money would go to the Defense Autonomous Warfare Group, set up in 2025 as successor to the Replicator initiative. The increase follows Defense Secretary Pete Hegseth’s July 2025 memo “Unleashing U.S. Military Drone Dominance.”",
+     "source_label": "DefenseScoop, Brandi Vincent, “DOD plans largest ever investment in drones, anti-drone weapons” (April 21, 2026)",
+     "source_url": "https://defensescoop.com/2026/04/21/dod-plans-largest-ever-investment-drones-anti-drone-weapons/",
+     "source_published": "FY2026–FY2027 requests",
+     "source_accessed": "2026-11-28",
+     "id": "us-defense-budget-requests-for-autonomy"
+    },
+    {
+     "label": "Countries backing a binding treaty on autonomous weapons",
+     "viz": "bar",
+     "wide": false,
+     "value": "130",
+     "unit": "countries",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The Stop Killer Robots coalition counts 130 countries that have said they support a legally binding instrument on autonomous weapons, a campaign tally rather than an official one.",
+     "detail": "The coalition tracks state statements through its research arm, Automated Decision Research, and its counts measure different things. The August 2026 briefing that gives the 130 figure also says over 70 states, including 66 parties to the CCW, had said they were ready to negotiate on a draft text. At the midpoint of the November 2026 review conference, the coalition counted 98 states backing a mandate to negotiate a binding instrument (Stop Killer Robots, November 19, 2026). The states most active in developing autonomous weapons, including the United States, Russia, Israel and the United Kingdom, are not among those calling for a binding treaty.",
+     "source_label": "Stop Killer Robots, briefing “Launching negotiations in 2026 for new law on autonomous weapons”",
+     "source_url": "https://stopkillerrobots.org/wp-content/uploads/2026/08/EN_SKR_LaunchingNegotiations2026_August2026.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-28",
+     "id": "countries-backing-a-binding-treaty-on"
+    },
+    {
+     "label": "Motives behind the cyberattacks Microsoft observed",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Financial gain",
+       "value": "52+",
+       "highlight": false
+      },
+      {
+       "label": "Espionage only",
+       "value": "4",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of cyberattacks with known motives that Microsoft observed in the year to June 2025, at least 52 percent sought financial gain and 4 percent were purely espionage.",
+     "detail": "The shares cover incidents seen by one large company whose motive it could identify, not the whole internet. Microsoft calls criminals the largest threat by volume, but says threats from states “are becoming more expansive and unpredictable” and that state actors are building AI into influence operations. The figure matters to the debate because, by this measure, most hostile activity online is crime or spying, while the rarer state operations aimed at disrupting infrastructure are the ones that shape military planning.",
+     "source_label": "Microsoft, Amy Hogan-Burney, “Extortion and ransomware drive over half of cyberattacks” (Digital Defense Report 2025)",
+     "source_url": "https://blogs.microsoft.com/on-the-issues/2025/10/16/mddr-2025/",
+     "source_published": "July 2024 to June 2025",
+     "source_accessed": "2026-11-28",
+     "id": "motives-behind-the-cyberattacks-microsoft-observed"
+    },
+    {
+     "label": "Non-state armed groups that have used drones in attacks",
+     "viz": "bar",
+     "wide": false,
+     "value": "469",
+     "unit": "armed groups",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "ACLED records 469 non-state armed groups, such as insurgents, militias and cartels, that have used drones in attacks at least once in the past five years, 58 of them first in 2025.",
+     "detail": "ACLED says the number has grown “exponentially” since 2020 and that non-state groups operated drones in at least 17 countries during 2025. The spread of cheap commercial and improvised drones to rebels, militias and criminal groups, in places such as Myanmar, Sudan and the Sahel, is cited as evidence that drones lower the cost of air power and erode the advantage of states. ACLED codes events from media and local reporting, so its totals depend on how widely a conflict is covered.",
+     "source_label": "ACLED, “What’s driving conflict today? A review of global trends” (December 11, 2025)",
+     "source_url": "https://acleddata.com/report/whats-driving-conflict-today-review-global-trends",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "non-state-armed-groups-that-have"
+    },
+    {
+     "label": "Countries operating armed long-endurance drones",
+     "viz": "bar",
+     "wide": false,
+     "value": "48",
+     "unit": "countries",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Drone Wars UK counts 48 states operating armed medium-altitude, long-endurance military drones, a number it says has grown hugely over the past decade.",
+     "detail": "The count covers only the larger armed drones of the kind the United States used for targeted killings after 2001, not small attack drones or one-way attack munitions, which many more states and groups use. Of the 48, 23 first acquired armed drones from Turkey, which the group calls the pre-eminent exporter; China is also a major supplier. Drone Wars UK is a British research and campaign group critical of armed drones, and it updates its list periodically.",
+     "source_label": "Drone Wars UK, “Armed drone proliferation: continued exports leading to civilian casualties” (March 3, 2025)",
+     "source_url": "https://dronewars.net/2025/03/03/armed-drone-proliferation-continued-exports-leading-to-civilian-casualties/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "countries-operating-armed-long-endurance-drones"
+    },
+    {
+     "label": "Countries signing the 2026 principles on military AI",
+     "viz": "radial",
+     "wide": false,
+     "value": "35",
+     "unit": "of 85 states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "At the February 2026 summit on responsible military AI in A Coruña, Spain, 35 of the 85 attending countries signed 20 non-binding principles; the United States and China did not.",
+     "detail": "The Responsible AI in the Military Domain (REAIM) process, begun at a summit in The Hague in 2023, is the main venue for non-binding military AI norms outside the UN. Dutch Defense Minister Ruben Brekelmans described governments as caught in a prisoner’s dilemma between responsible restrictions and not limiting themselves against rivals, and said “Russia and China are moving very fast.” Several delegates said strained relations between the United States and Europe made countries reluctant to sign joint texts. A separate UN General Assembly resolution on AI in the military domain passed 167 to 5 in December 2025, with the United States and Russia among the no votes (UN press release GA/12736).",
+     "source_label": "Reuters via Dawn, “US, China opt out of joint declaration on AI use in military” (February 6, 2026)",
+     "source_url": "https://www.dawn.com/news/1971411",
+     "source_published": "2026",
+     "source_accessed": "2026-11-28",
+     "id": "countries-signing-the-2026-principles-on"
+    },
+    {
+     "label": "Days Chinese government ships spent near the Senkaku Islands",
+     "viz": "range",
+     "wide": false,
+     "value": "357",
+     "unit": "days",
+     "series": [],
+     "range_min": "0 days",
+     "range_max": "365 days",
+     "note": "Chinese coast guard and other government vessels were in the contiguous zone around the Japanese-administered Senkaku Islands on 357 days of 2025, after 355 in 2024 and 352 in 2023.",
+     "detail": "Japan administers the islands; China claims them as the Diaoyu Islands, and Taiwan also claims them. Japan Coast Guard data show a record 1,380 Chinese government vessels in the contiguous zone in 2025, while entries into the islands’ territorial waters fell to 89, from 115 in 2024 and 129 in 2023. Analysts describe using coast guard ships rather than warships to press a claim as a central gray-zone tactic: it keeps up a continuous presence while making an armed response look like escalation.",
+     "source_label": "CSIS ChinaPower Project, “Tracking China’s Increased Military Activities in the Indo-Pacific in 2025”",
+     "source_url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "days-chinese-government-ships-spent-near"
+    },
+    {
+     "label": "Adults opposing lethal autonomous weapons, 28 countries",
+     "viz": "radial",
+     "wide": false,
+     "value": "61",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a 2020–21 Ipsos survey commissioned by the campaign to ban them, an average of 61 percent of adults across 28 countries opposed using lethal autonomous weapons in war.",
+     "detail": "The survey asked 20,505 adults, “How do you feel about the use of such lethal autonomous weapons systems in war?” Human Rights Watch, reporting the same survey, gives 62 percent opposed, 21 percent in support and 17 percent unsure, and says two-thirds of opponents cited the concern that such weapons would “cross a moral line because machines should not be allowed to kill.” France (47 percent opposed) and India (36 percent) were the only countries where a majority did not oppose. The poll predates the large-scale use of drones in Ukraine and of AI in targeting, and answers depend heavily on how the weapon is described.",
+     "source_label": "Ipsos, “Global survey highlights continued opposition to fully autonomous weapons”",
+     "source_url": "https://www.ipsos.com/en-us/global-survey-highlights-continued-opposition-fully-autonomous-weapons",
+     "source_published": "2021",
+     "source_accessed": "2026-11-28",
+     "id": "adults-opposing-lethal-autonomous-weapons-28"
+    },
+    {
+     "label": "World military spending",
+     "viz": "bar",
+     "wide": false,
+     "value": "2,887",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "World military spending reached $2,887 billion in 2025, 2.9 percent more than in 2024 in real terms and about 2.5 percent of world GDP.",
+     "detail": "It was the eleventh consecutive annual rise. The largest spenders were the United States at $954 billion, China at an estimated $336 billion, Russia at an estimated $190 billion, Germany at $114 billion and India at $92.1 billion. US spending fell 7.5 percent, which SIPRI links mainly to the absence of new US military aid for Ukraine, while spending in Europe rose about 14 percent. The money is the backdrop to the argument over the future of war: governments are choosing whether to put it into drones, autonomy and cyber capabilities, into traditional ships, aircraft and munitions, or both.",
+     "source_label": "SIPRI, “Trends in World Military Expenditure, 2025” (April 2026)",
+     "source_url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "world-military-spending"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Should a machine ever be allowed to decide, on its own, to kill a person?",
+    "kind": "value",
+    "why": "The dispute is not whether such weapons can be accurate but whether taking a life must be a human decision whatever the result. People who agree on every fact about reliability still split over what dignity and responsibility require.",
+    "detail": "One side holds that killing in war is lawful only because a person weighs it, answers for it and can be held to account. A machine that selects a person as a target reduces that person to a pattern in data and leaves no one who truly decided. On this view a line drawn now, around weapons that target people, is easier to hold than one drawn after they are common.\n\nThe other side holds that what matters morally is who dies and whether the attack was lawful, not whose finger was on the trigger. Frightened, exhausted or angry soldiers commit atrocities that a well-built system would not, and a system that can tell a military vehicle from a civilian one may discriminate better than a person under fire. The UK and US governments say humans stay responsible for deciding where, when and against what a weapon is used, so accountability moves earlier in the chain of decision rather than disappearing. If autonomy spares civilians and soldiers, refusing it on principle is not the more ethical choice.",
+    "lean_label_a": "Never a machine",
+    "lean_label_b": "Judge by results",
+    "id": "should-a-machine-ever-be-allowed"
+   },
+   {
+    "text": "If democracies restrict their own military AI and autonomous weapons, will rivals exploit the gap?",
+    "kind": "empirical",
+    "why": "Arms control works only when the main competitors join or are constrained by the norm. The leading developers of military AI have not accepted binding limits, and no one knows whether a treaty without them would change their conduct.",
+    "detail": "Those who expect rivals to exploit restraint note that China and Russia are investing heavily in military AI and autonomy, and that Russia, by the accounts of campaigners and diplomats, led the objections that kept the November 2026 CCW review conference from opening treaty talks. Autonomy is hard to verify, because the same drone can be flown by a person or by software, so a ban could bind only the states that comply. In a fast war, the side whose weapons act quicker could win before the other decides.\n\nThose who think norms bind rivals point to the bans on chemical weapons and blinding lasers, which shaped behavior well beyond their parties by making use costly to reputation, trade and alliances. The United States and China, which reject broad limits, still agreed in November 2024 on “the need to maintain human control over the decision to use nuclear weapons” (White House readout), which they take as proof that narrow shared limits are possible where both sides fear the same accident. An unconstrained race, on this view, would speed up crises and spread the weapons to armed groups, making accidental war likelier for everyone, including the race’s leaders.",
+    "lean_label_a": "Rivals gain edge",
+    "lean_label_b": "Norms bind all",
+    "id": "if-democracies-restrict-their-own-military"
+   },
+   {
+    "text": "Are drones and AI transforming war, or adding new tools to an old pattern?",
+    "kind": "empirical",
+    "why": "Ukraine is the largest test so far, and its evidence points both ways: drones do much of the damage at the front, yet the front lines have moved little since late 2022. The lesson drawn decides whether money goes to new systems or to traditional forces.",
+    "detail": "Those who see a revolution argue that cheap drones now reach ranges and targets once reserved for air forces, that expensive tanks, ships and aircraft are vulnerable to weapons costing a tiny fraction of their price, and that the armies that change their structure, buying and training fastest will win. “What began as a war with drones has become a war of drones,” Eric Schmidt and Greg Grant wrote in Foreign Affairs in 2025.\n\nThose who see an evolution argue that drones cannot seize or hold ground on their own. Stephen Biddle argued in Foreign Affairs in 2023 that the tools in Ukraine are new but the results, trench lines and attrition, mostly are not. On this reading the deciding factor is still the capacity to keep producing weapons and ammunition for years.",
+    "lean_label_a": "A revolution",
+    "lean_label_b": "An evolution",
+    "id": "are-drones-and-ai-transforming-war"
+   },
+   {
+    "text": "How should democracies answer sabotage and other attacks kept below the threshold of war?",
+    "kind": "value",
+    "why": "Gray-zone attacks are built so that a forceful response looks like escalation and a weak one looks like acceptance. Attribution is often uncertain, and the state blamed for most attacks in Europe is a nuclear power.",
+    "detail": "Those who would impose costs argue that attacks costing the attacker little will continue. The Congressional Research Service reported in August 2026 that Russia’s intelligence services have adapted to European sanctions and expulsions by running more aggressive operations. Visible, proportionate responses, such as seizing ships, expelling officers, counter-cyber operations and stronger patrols like NATO’s Baltic Sentry and Eastern Sentry missions, are meant to restore deterrence and show that staying under the threshold of war is no shield.\n\nThose who would build resilience answer that gray-zone pressure often aims to provoke overreaction, divide allies and justify escalation, so the better answer is redundant cables and grids, faster repair, prosecution and public attribution. Legal answers are slow and uncertain: in October 2025 a Finnish court dismissed the case against the officers of the tanker Eagle S, accused of cutting Baltic cables, for lack of jurisdiction, a ruling later overturned on appeal (The Record). Retaliating against a nuclear-armed state on uncertain evidence risks a spiral no one controls, and encouraging private companies to disrupt adversary networks, as the 2026 US cyber strategy proposes, could make escalation harder still to manage.",
+    "lean_label_a": "Impose costs",
+    "lean_label_b": "Build resilience",
+    "id": "how-should-democracies-answer-sabotage-and"
+   },
+   {
+    "text": "Can autonomous weapons follow the laws of war as well as human soldiers do?",
+    "kind": "empirical",
+    "why": "The laws of war require telling fighters from civilians, weighing expected civilian harm against military gain and taking precautions. Whether software can make those judgments on battlefields that change faster than its training has not been openly tested.",
+    "detail": "Those who think machines can comply point out that sensors and software already support many targeting judgments, and that errors by tired or frightened people are a major cause of civilian deaths. The UK government says autonomous systems “have the potential to support the better application of IHL” by improving the evidence and timeliness of decisions, and the roboticist Ronald Arkin argued in 2009 that machines could be built to refuse unlawful orders. Weapons can also be confined to narrow tasks where error is unlikely, such as defending a ship against incoming missiles, as navies have done for decades.\n\nSkeptics answer that systems that learn from data can behave in ways their makers cannot predict or explain, and that telling a surrendering soldier from a fighting one takes an understanding of context machines lack. They cite the first wartime uses of AI-assisted targeting: in 2024 the Israeli outlets +972 Magazine and Local Call reported, citing intelligence officers, that a system called Lavender had listed as many as 37,000 people as potential targets; the Israeli military denies using AI to identify militants and describes Lavender as a database that cross-references intelligence sources (Fortune, April 2024). A UN panel of experts reported a possible use of autonomous attack drones in Libya in 2021, without saying for certain that anyone was killed by them.",
+    "lean_label_a": "Can comply",
+    "lean_label_b": "Cannot comply",
+    "id": "can-autonomous-weapons-follow-the-laws"
+   },
+   {
+    "text": "Do cheap drones and cyber tools shift the advantage to attackers and weaker actors?",
+    "kind": "empirical",
+    "why": "Cheap drones and cyber intrusions let small states and armed groups strike targets that once needed an air force, at a fraction of the defender’s cost. Whether that gives attackers a lasting edge, or defenses catch up as they are mass-produced, is still open.",
+    "detail": "Those who see attackers gaining point to cost: a defender who must spend many times more per shot than the attacker, as Gulf states did against Iranian drones in 2026, can be worn down. Precision strike, once a monopoly of rich states, is now in the hands of militias and cartels, and cyber operations cost little, are hard to attribute and can reach infrastructure far from any front.\n\nThose who see defenders adapting say most incoming drones in the Gulf and in Ukraine have been intercepted, and that cheaper interceptors, guns, jamming and interceptor drones are already being fielded in quantity, so cost ratios that look decisive early in a war shift as defenses are mass-produced. On the Ukrainian front, they argue, drones have strengthened defense more than attack, making it very hard for either side to mass forces for an offensive. Well-defended networks are hard to break into, and the most damaging cyberattacks have needed the resources of large states.",
+    "lean_label_a": "Attackers gain",
+    "lean_label_b": "Defenders adapt",
+    "id": "do-cheap-drones-and-cyber-tools"
+   },
+   {
+    "text": "Should the companies that build military AI be able to limit how governments use it?",
+    "kind": "value",
+    "why": "Most frontier AI is built by private firms that armed forces now depend on. When a firm’s usage rules clash with what a defense ministry wants, the question is whether a supplier may set conditions on how a government uses what it buys.",
+    "detail": "Those who say only governments should decide argue that in a democracy, how the country is defended belongs to officials accountable to voters and legislatures, not to the executives of suppliers. If firms can veto lawful uses, a few unelected people shape matters of war and peace, and rivals whose firms have no such scruples gain an edge. Google dropped its pledge not to build AI for weapons in February 2025, saying it would follow international law and human rights instead (TechCrunch).\n\nThose who say builders may set limits argue that a company knows its own system’s limits best, that every supplier sets terms of use, and that declining to sell for a purpose the maker thinks unsafe is not a veto, since the government can buy elsewhere. Without law or treaty, company policies are among the few limits that exist.\n\nThe dispute reached US courts in 2026, when the Department of Defense sought access to AI models for all lawful purposes and designated Anthropic, which refused uses for fully autonomous weapons and mass domestic surveillance, a supply-chain risk. In August a federal district court in California ruled the designation unlawful; in September a divided D.C. Circuit panel found the department had “ample support” for its national-security conclusion. The Congressional Research Service, reporting both in October 2026, noted that “Congress has not legislated on DOD’s use of AI models or their reliability.”",
+    "lean_label_a": "Only governments",
+    "lean_label_b": "Builders too",
+    "id": "should-the-companies-that-build-military"
+   },
+   {
+    "text": "Do cyber operations make war more likely, or mostly substitute for it?",
+    "kind": "empirical",
+    "why": "Fears of a cyber Pearl Harbor date to the 1990s, yet the public record shows few cyberattacks with physical effects and none that started a war. Whether that reflects restraint, limited capability or luck is unknown.",
+    "detail": "Those who see a rising risk note that states now place access inside each other’s power, water and transport networks in peacetime for use in a crisis: in February 2024 US agencies warned that Chinese state-sponsored actors were seeking to “pre-position themselves on IT networks for disruptive or destructive cyberattacks” against US critical infrastructure (advisory AA24-038A). The Congressional Research Service records alleged Russian cyberattacks on a Norwegian dam in April 2025 and on 30 Polish energy facilities in December 2025. Because cyber operations are hidden and their effects can spread beyond the target, a crisis could escalate through misread signals, and access that might be discovered creates pressure to use it first.\n\nThose who see a substitute cite research by Thomas Rid (Cyber War Will Not Take Place, 2013) and by Brandon Valeriano and Ryan Maness (Cyber War versus Cyber Realities, 2015) finding that states have mostly used cyber tools for espionage, sabotage and signaling, and have rarely escalated in response to them. In Russia’s 2022 invasion of Ukraine, cyberattacks were widespread but did not decide the war. Cyber operations can give a state a way to answer provocation without killing anyone, which may make violent escalation less likely.",
+    "lean_label_a": "Raises the risk",
+    "lean_label_b": "A substitute",
+    "id": "do-cyber-operations-make-war-more"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Negotiate a treaty on autonomous weapons",
+    "color_key": "green",
+    "steelman": "Machines must never decide who lives and dies. Ban weapons that cannot be meaningfully controlled or that target people, and bind the rest by law before they spread.",
+    "detail": "The laws of war were written for human decision-makers. As Human Rights Watch puts it, international humanitarian law “was never designed to deal with weapons systems that can select and engage targets without meaningful human control.” In August 2026 the UN Secretary-General and the ICRC President warned together that the world is “dangerously close to crossing a moral red line: the autonomous targeting of humans by machines.” A treaty should prohibit systems whose effects cannot be understood, predicted and explained, and those designed to target people. It should limit all the others, in what they may target, where, for how long and on what scale, and require human supervision and the ability to intervene. Clear rules protect civilians, keep someone accountable for every killing and slow an arms race that leaves every country less safe.\n\nPrecedent is on our side. The CCW banned blinding laser weapons in 1995 before any army fielded them, and when landmine talks stalled there, states negotiated the Ottawa Convention outside it in 1997, changing the conduct even of states that never joined. A treaty can lose members under pressure, as Poland, Finland and the Baltic states moved to leave the landmine ban in 2025, but a norm survives a few exits; waiting for the great powers to agree has produced a decade of talks and no rules. A treaty would still allow autonomous systems that stay under meaningful human control. The issue is not accuracy but who answers for a death.",
+    "proponents": "International Committee of the Red Cross; UN Secretary-General António Guterres; Stop Killer Robots; Human Rights Watch; Government of Austria; Government of Mexico",
+    "id": "negotiate-a-treaty-on-autonomous-weapons"
+   },
+   {
+    "name": "Field drones, AI and cyber power fast",
+    "color_key": "blue",
+    "steelman": "War has changed and our rivals are not waiting. Cheap drones, autonomy and cyber power in mass are what deter an invasion now, and rules our rivals ignore only handicap us.",
+    "detail": "Drones are, in Defense Secretary Pete Hegseth’s words, “the biggest battlefield innovation in a generation.” China dominates the world’s commercial drone industry and could turn it to military production, and Russia already fields drones at scale. The answer is mass of our own: cheap drones in every unit, autonomous systems that keep working when communications are jammed, and AI that speeds up decisions, bought quickly from new suppliers instead of through decade-long procurement. An adversary who sees that an invasion of Taiwan or the Baltics would meet swarms of cheap weapons is less likely to try. The same logic holds in cyberspace and the gray zone, where the 2026 US cyber strategy commits to “deploy the full suite of U.S. government defensive and offensive cyber operations” and to “raise the costs for their aggression.”\n\nA race in these weapons is already under way, and the most dangerous outcome is one that authoritarian states lead; strength has kept the peace among great powers before, and weakness invites aggression. Accountability is not lost, because US law and policy already require appropriate human judgment over the use of force, and commanders answer for any weapon they use. As Anduril founder Palmer Luckey argues, there is no moral high ground in using weapons less able to tell a tank from a school bus.",
+    "proponents": "US Department of Defense; Palmer Luckey; Eric Schmidt; Greg Grant",
+    "id": "field-drones-ai-and-cyber-power"
+   },
+   {
+    "name": "Adopt military AI under existing law",
+    "color_key": "amber",
+    "steelman": "Adopt AI and autonomy quickly, but under the laws of war that already apply, with human involvement and shared standards that every major military can actually join.",
+    "detail": "International humanitarian law is technology-neutral. It already requires that every new weapon be legally reviewed, that attacks distinguish civilians from fighters and that someone answers for every use of force; in the UK government’s words, “there is no gap in the application of IHL in respect to autonomy in weapons systems.” What must be added is practice: “context-appropriate human involvement” in every system, testing and certification, and clear chains of accountability, because “it is not possible to transfer accountability to a machine.” Allies should set these standards together, as NATO did with its six principles of responsible use, and build norms every major developer can join.\n\nThe CCW’s consensus rule is a strength: rules that the states building these weapons have not agreed to would not bind them, and a treaty the main military powers reject would split democracies from the rest of the world without protecting anyone. Narrow agreements among rivals are worth pursuing where both sides fear the same accident. Responsible use is also a military advantage, because systems that are tested, predictable and legally reviewed earn the trust of commanders, allies and the public. Within the camp, some states reject any binding instrument, while France proposed a mix of binding and non-binding rules at the 2026 review conference.",
+    "proponents": "Government of the United Kingdom; NATO; Government of Japan; Government of South Korea; Government of the Netherlands",
+    "id": "adopt-military-ai-under-existing-law"
+   },
+   {
+    "name": "Rebuild industry for long wars",
+    "color_key": "rust",
+    "steelman": "Every generation hails a revolution, and long wars are still won by whoever can produce the most for the longest. Rebuild munitions and industry before betting on new technology.",
+    "detail": "“The winner in a prolonged war between two near-peer powers is still based on which side has the strongest industrial base,” as Alex Vershinin wrote for RUSI in 2022. Ukraine bears this out: drones are everywhere and do much of the killing, yet both armies still depend on artillery and infantry, and each drone advance has been met by jamming and other countermeasures. Drones are “transformative at the tactical level, but evolutionary and not revolutionary at the strategic level,” in Sandor Fabian’s words for West Point’s Modern War Institute in 2026, and fielding them at scale is itself an industrial undertaking. Even Anduril founder Palmer Luckey has said war games show the United States running out of munitions within eight days of a fight with China.\n\nWe do not oppose drones or AI; we oppose treating them as a substitute for mass, combined arms and industry. Rebuild munitions and defense production, invest in electronic warfare as much as in drones, keep conventional forces rather than hollowing them out to pay for new systems, and judge programs by sustained performance under attack, not by battlefield videos. Past predictions that a new technology would make tanks or ships obsolete were followed by adaptation, not disappearance. On treaties we are mostly agnostic, though we doubt that legal limits on autonomy would change the balance of power much.",
+    "proponents": "Alex Vershinin; Sandor Fabian; Stephen Biddle",
+    "id": "rebuild-industry-for-long-wars"
+   }
+  ],
+  "crux": {
+   "lead": "Do limits on new weapons make everyone safer, or only weaken the states that accept them?",
+   "lead_highlight": "make everyone safer, or only weaken the states that accept them",
+   "subtitle": "Every camp says it wants fewer wars and civilian deaths, and force someone answers for. They split over the greater danger: rivals who outbuild the democracies, or an unchecked race that makes war faster, wider and harder to stop for everyone.",
+   "empirical": "Part of this can be checked. Do weapons that choose targets on their own, used in real wars, kill more or fewer civilians than weapons people control? Can limits on them be verified, or at least made visible after the fact? Did past weapons bans change how major powers that never signed them behaved? And are wars still decided by new technology, or by factories and manpower?",
+   "values": "Other parts no data can close. Does human dignity require that a person, not a machine, decide each killing, even if a machine would decide more accurately? How much military advantage should a democracy give up to keep a moral or legal line? And should the rules come from agreement among the states that build these weapons, or from a large majority of the world’s states?"
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read the UN’s guide to lethal autonomous weapons",
+    "description": "The UN Office for Disarmament Affairs explains the CCW talks, the lack of an agreed definition and the texts states have negotiated, with links to UN background papers.",
+    "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/lethal-autonomous-weapon-systems",
+    "for_position": null,
+    "id": "read-the-un-s-guide-to"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your representative what limits you want on military AI",
+    "description": "Congress funds the Pentagon’s drone and autonomy programs each year and, CRS noted in October 2026, had not legislated on its use of AI models. Tell your House member what you think, whichever view you hold.",
+    "url": "https://www.house.gov/representatives/find-your-representative",
+    "for_position": null,
+    "id": "tell-your-representative-what-limits-you"
+   },
+   {
+    "kind": "policy",
+    "title": "Join the campaign for a treaty on autonomous weapons",
+    "description": "Stop Killer Robots invites people to sign its petition for new international law on autonomous weapons and to ask their elected representatives to pledge support.",
+    "url": "https://www.stopkillerrobots.org/take-action/",
+    "for_position": "Negotiate a treaty on autonomous weapons",
+    "id": "join-the-campaign-for-a-treaty"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read “The Dawn of Automated Warfare”",
+    "description": "Eric Schmidt and Greg Grant’s 2025 Foreign Affairs essay, reposted by CNAS, argues that cheap drones have transformed the war in Ukraine and now shape how battles are won.",
+    "url": "https://www.cnas.org/publications/commentary/the-dawn-of-automated-warfare",
+    "for_position": "Field drones, AI and cyber power fast",
+    "id": "read-the-dawn-of-automated-warfare"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read NATO’s strategy for adopting AI responsibly",
+    "description": "NATO’s 2024 summary of its revised AI strategy sets out the alliance’s six principles of responsible use and its plan to speed adoption while guarding against adversaries’ use of AI.",
+    "url": "https://www.nato.int/cps/en/natohq/official_texts_227237.htm",
+    "for_position": "Adopt military AI under existing law",
+    "id": "read-nato-s-strategy-for-adopting"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read “The Return of Industrial Warfare”",
+    "description": "Alex Vershinin’s 2022 RUSI essay argues that long wars between major powers are won by industrial capacity and mass, and that Western states have let theirs decline.",
+    "url": "https://www.rusi.org/explore-our-research/publications/commentary/return-industrial-warfare",
+    "for_position": "Rebuild industry for long wars",
+    "id": "read-the-return-of-industrial-warfare"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the CRS report on Russian hybrid warfare in Europe",
+    "description": "A nonpartisan August 2026 report for the US Congress on the sabotage, cable cutting, airspace violations and cyberattacks attributed to Russia, how firm the evidence is, and how NATO and the EU responded.",
+    "url": "https://www.everycrsreport.com/files/2026-08-11_R49134_05690c7a474ba03df9804937ab560b961eadee21.pdf",
+    "for_position": null,
+    "id": "read-the-crs-report-on-russian"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how China’s gray-zone pressure grew in 2025",
+    "description": "The CSIS ChinaPower Project tracks Chinese military and coast guard activity around Taiwan, Japan and the Philippines in 2025, with charts drawn from government data.",
+    "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+    "for_position": null,
+    "id": "see-how-china-s-gray-zone"
+   },
+   {
+    "kind": "local",
+    "title": "Make your own accounts and devices harder to hack",
+    "description": "The US Cybersecurity and Infrastructure Security Agency’s Secure Our World guide lists basic steps, such as multifactor authentication, a password manager and prompt updates, that make networks harder to exploit.",
+    "url": "https://www.cisa.gov/secure-our-world",
+    "for_position": null,
+    "id": "make-your-own-accounts-and-devices"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the ICRC’s work protecting people in war",
+    "description": "The International Committee of the Red Cross aids people affected by armed conflict, including drone and missile attacks, and promotes the laws of war; donations fund its humanitarian work.",
+    "url": "https://www.icrc.org/en/donate",
+    "for_position": null,
+    "id": "support-the-icrc-s-work-protecting"
+   }
+  ]
+ }
 }

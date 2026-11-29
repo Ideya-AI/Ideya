@@ -1,12 +1,14 @@
 {
  "slug": "future-of-money-crypto",
  "title": "Crypto & the Future of Money",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-28T03:11:30+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Cryptocurrency, stablecoins and central bank digital currency.",
  "primary_category": "economy",
+ "icon": "wallet",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large open leather billfold wallet standing upright at a slight angle as the dominant focal mass on the crest of a broad gently curved filled hill, a plain banknote with a blank oval and a plain bank card peeking out of its pockets; a medium round blank coin with a simple circuit-trace pattern leaning against the wallet's lower corner and overlapping it; a small classical bank building with a triangular pediment and three columns on the hill behind at a smaller scale; a chain of small linked cube blocks joined by short links runs in a gentle arc across the whole frame behind the wallet, passing over the bank roof.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b48f2c, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: people, hands, faces, coin stacks, bitcoin or any currency symbols, dollar or euro signs, letters or numbers on cards, notes or screens, rockets, moons, upward or crashing charts, graphs, padlocks, flags, smartphones, a globe, a frame or border, a second color",
  "categories": [
   "digital"
  ],
@@ -14,5 +16,659 @@
   "privacy-vs-surveillance",
   "government-debt-sustainability",
   "data-ownership-surveillance-capitalism"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Crypto, private stablecoins or central bank digital cash: who should issue the money people hold is the central argument.",
+   "scope_covered": "Bitcoin and other cryptocurrencies, dollar stablecoins and central bank digital currencies, and what each means for payments, privacy, crime, banks and the dollar.",
+   "scope_excluded": "Blockchain engineering, the investment merits of single tokens, blockchain uses that are not money, and financial surveillance as a wider question.",
+   "why_now": "In late October 2026, attackers stole more than $6 billion in crypto from Binance, the world’s largest crypto exchange, in what appears to be the largest crypto heist on record. The FBI tied it to North Korea’s TraderTraitor hackers; North Korea denied it.",
+   "why_now_source_label": "NBC News",
+   "why_now_source_url": "https://www.nbcnews.com/world/asia/north-korea-denies-involvement-binance-hack-rcna607168"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Bitcoin price at each year end",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$/BTC",
+     "series": [
+      {
+       "label": "2017",
+       "value": "13,921",
+       "highlight": false
+      },
+      {
+       "label": "2018",
+       "value": "3,687",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "7,167",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "29,023",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "46,355",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "16,524",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "42,217",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "93,390",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "87,517",
+       "highlight": false
+      },
+      {
+       "label": "Nov 26, 2026",
+       "value": "60,415",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Bitcoin closed at $60,415 on November 26, 2026, about 52 percent below its record close of $124,824 on October 6, 2025.",
+     "detail": "Each bar is the last daily close of the year, with the latest close standing in for 2026. The series shows the pattern both sides of the debate cite: since 2017 the price has more than halved repeatedly, and each earlier fall was followed by a new high. The lowest close since the October 2025 peak was $58,525 on June 30, 2026. Computed from the same daily series, the annualized volatility of bitcoin’s returns over the 365 days to November 26, 2026 was about 44 percent. Supporters read the long rise as growing adoption of a scarce store of value; critics read the drawdowns as proof that it cannot serve as money, since a unit that halves within a year cannot price goods or debts.",
+     "source_label": "Coin Metrics community data, reference rate (PriceUSD)",
+     "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2017-12-31&end_time=2026-11-26",
+     "source_published": "2017–2026",
+     "source_accessed": "2026-11-27",
+     "id": "bitcoin-price-at-each-year-end"
+    },
+    {
+     "label": "Total value of all cryptocurrencies",
+     "viz": "bar",
+     "wide": false,
+     "value": "2.11",
+     "unit": "$ trillion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The 21,219 cryptocurrencies CoinGecko tracks were worth about $2.11 trillion combined on November 27, 2026; bitcoin made up 58.8 percent of it.",
+     "detail": "Market value here is each token’s price times the number in circulation, summed across coins. It is not the money invested, and for thinly traded tokens it can overstate what holders could get by selling. Bitcoin alone was worth about $1.24 trillion at that snapshot’s price of $61,624. The total also counts stablecoins, which are designed not to move in price. For scale, US M2, the broad measure of dollars held as cash, bank deposits and retail money funds, was $23.53 trillion in October 2026 (Federal Reserve, H.6).",
+     "source_label": "CoinGecko, global market data",
+     "source_url": "https://api.coingecko.com/api/v3/global",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "total-value-of-all-cryptocurrencies"
+    },
+    {
+     "label": "Share of stablecoins pegged to the US dollar",
+     "viz": "radial",
+     "wide": false,
+     "value": "99.4",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "More than 99 percent of stablecoins by value are pegged to the US dollar; euro stablecoins total about $0.8 billion.",
+     "detail": "The near-total dominance of the dollar is the core of two opposite arguments. The US administration argues that dollar stablecoins extend the dollar’s reach and create new demand for Treasury bills. European officials, including the European Central Bank’s Piero Cipollone, read the same fact as a threat to monetary sovereignty and one of the reasons for a digital euro. The Treasury Borrowing Advisory Committee, which advises the US Treasury on borrowing, also put the dollar share above 99 percent in April 2025.",
+     "source_label": "DefiLlama, stablecoin circulating supply by peg",
+     "source_url": "https://stablecoins.llama.fi/stablecoins",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-stablecoins-pegged-to-the"
+    },
+    {
+     "label": "Supply of US-dollar stablecoins",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$ billion",
+     "series": [
+      {
+       "label": "2020",
+       "value": "27.1",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "162.5",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "137.4",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "130.4",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "202.9",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "303.0",
+       "highlight": false
+      },
+      {
+       "label": "May 2026 peak",
+       "value": "312.9",
+       "highlight": false
+      },
+      {
+       "label": "Nov 27, 2026",
+       "value": "281.9",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "About $282 billion in dollar stablecoins circulated on November 27, 2026, ten times the 2020 level but down from a peak of $313 billion in May 2026.",
+     "detail": "Year-end figures except the last two rows. Supply grew in the 2021 boom, shrank after the algorithmic stablecoin TerraUSD collapsed in May 2022 and US interest rates rose, then more than doubled from 2023 to the May 2026 peak, with a jump after the GENIUS Act, the US stablecoin law, was signed on July 18, 2025. The Block reported that the $14.2 billion fall in the month to November 11, 2026 was the largest contraction since the 2022 bear market. Forecasts differ widely: the Treasury Borrowing Advisory Committee’s April 2025 presentation cited estimates that stablecoins could reach about $2 trillion by 2028. For comparison, deposits at US commercial banks were $19.92 trillion in the week to November 18, 2026 (Federal Reserve, H.8).",
+     "source_label": "DefiLlama, stablecoin circulating supply",
+     "source_url": "https://stablecoins.llama.fi/stablecoincharts/all",
+     "source_published": "2020–2026",
+     "source_accessed": "2026-11-27",
+     "id": "supply-of-us-dollar-stablecoins"
+    },
+    {
+     "label": "US adults who used crypto in the past year",
+     "viz": "radial",
+     "wide": false,
+     "value": "10",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "One in ten US adults used cryptocurrency in 2025, almost all as an investment; 2 percent used it to buy something or make a payment.",
+     "detail": "The Federal Reserve’s survey, fielded in October 2025, separates uses: 9 percent of adults bought or held crypto as an investment and 1 percent used it to send money to friends or family. Any use stood at 12 percent in 2021, 10 percent in 2022, 7 percent in 2023 and 8 percent in 2024, while payment use stayed between 1 and 2 percent throughout. Payment use was higher among adults without a bank account: 6 percent of unbanked adults used crypto for transactions, against 2 percent of banked adults. Supporters see crypto reaching people banks do not serve; critics note that the unbanked are a small group and that payment use has not grown since 2021.",
+     "source_label": "Federal Reserve Board, Economic Well-Being of US Households in 2025, Table 33",
+     "source_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-banking.htm",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "us-adults-who-used-crypto-in"
+    },
+    {
+     "label": "Countries and currency unions exploring a central bank digital currency",
+     "viz": "bar",
+     "wide": false,
+     "value": "146",
+     "unit": "countries",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "As of May 2026, 146 countries and currency unions, with more than 98 percent of world GDP, were exploring one; 77 were at an advanced stage and three had launched.",
+     "detail": "The three launched retail currencies are in the Bahamas, Jamaica and Nigeria, and they have seen little use, which critics cite as weak demand and supporters put down to small scale and poor design. The tracker counts every G20 economy except the United States as exploring, with 18 G20 members at an advanced stage. The United States is the main outlier: President Trump’s executive order of January 23, 2025 bars federal agencies from establishing or promoting a central bank digital currency, and the House passed the Anti-CBDC Surveillance State Act 219 to 210 on July 17, 2025, then attached it to another bill in April 2026, according to the office of Rep. Tom Emmer. The Bank of England said it would decide in 2026 whether to build a digital pound and had announced no decision as of its April 2, 2026 update.",
+     "source_label": "Atlantic Council, Central Bank Digital Currency Tracker",
+     "source_url": "https://www.atlanticcouncil.org/cbdctracker/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "countries-and-currency-unions-exploring-a"
+    },
+    {
+     "label": "Crypto fraud losses reported to the FBI",
+     "viz": "bar",
+     "wide": false,
+     "value": "11.37",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Americans reported losing $11.37 billion to crimes involving cryptocurrency in 2025, up 22 percent from 2024 and more than half of all losses reported to the FBI’s internet crime center.",
+     "detail": "The center received 181,565 complaints involving crypto in 2025; the average reported loss was $62,604, and 18,589 people reported losing more than $100,000. Investment fraud, often run as “pig butchering” schemes in which scammers build a relationship before steering victims to fake trading sites, accounted for $7.23 billion across 61,559 complaints, and crypto ATM scams for $389 million across 13,460. All internet crime losses reported to the center totaled $20.88 billion across 1,008,597 complaints. These are losses victims chose to report, so the true total is higher, and they exclude hacks of exchanges.",
+     "source_label": "FBI Internet Crime Complaint Center, 2025 Internet Crime Report",
+     "source_url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "crypto-fraud-losses-reported-to-the"
+    },
+    {
+     "label": "Tether’s share of dollar stablecoin supply",
+     "viz": "radial",
+     "wide": false,
+     "value": "61",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Two issuers dominate: Tether’s USDT, $173.6 billion, is about 61 percent of dollar stablecoin supply and Circle’s USDC, $69.1 billion, about 24 percent.",
+     "detail": "No other dollar stablecoin tops $5 billion: next come Ethena’s USDe at $4.9 billion, DAI at $4.5 billion, Sky’s USDS at $3.1 billion, World Liberty Financial’s USD1 at $2.85 billion, Ripple’s RLUSD at $2.8 billion, Global Dollar’s USDG at $2.6 billion and PayPal’s PYUSD at $2.4 billion. Tether is registered in El Salvador and has historically operated outside US regulation; Circle is a US company that holds its reserves mainly in cash and short Treasury bills. The GENIUS Act requires issuers serving US users to be licensed and to hold one-for-one reserves in cash, deposits and short Treasuries, with a path for foreign issuers judged comparable. USD1’s issuer is tied to President Trump’s family, which is why Senate Democrats demanded ethics provisions in the market-structure bill (American Banker). USDe uses crypto collateral hedged with derivatives, and DAI and USDS are backed by on-chain collateral rather than bank reserves.",
+     "source_label": "DefiLlama, stablecoins by market capitalization",
+     "source_url": "https://stablecoins.llama.fi/stablecoins",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "tether-s-share-of-dollar-stablecoin"
+    },
+    {
+     "label": "Crypto received by illicit addresses",
+     "viz": "bar",
+     "wide": false,
+     "value": "154",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Addresses Chainalysis links to illicit activity received at least $154 billion in 2025, a record 162 percent above 2024, yet under 1 percent of the on-chain volume it can attribute.",
+     "detail": "Chainalysis says much of the rise came from sanctioned entities, whose receipts rose 694 percent, and that stablecoins made up 84 percent of illicit transaction volume. North Korean hackers stole about $2 billion in 2025, including about $1.5 billion from the exchange Bybit. The firm revised its 2024 estimate from $40.9 billion to $57.2 billion as it identified more addresses, so recent years tend to rise in later counts. The estimate counts only flows to known illicit addresses and leaves out fraud proceeds it cannot trace. Crypto’s defenders stress the under-1-percent share; critics stress the absolute size, the role of sanctions evasion and North Korea, and that stablecoins, not bitcoin, have become the main channel.",
+     "source_label": "Chainalysis, 2026 Crypto Crime Report introduction",
+     "source_url": "https://www.chainalysis.com/blog/2026-crypto-crime-report-introduction/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "crypto-received-by-illicit-addresses"
+    },
+    {
+     "label": "Tether’s holdings of US Treasury securities",
+     "viz": "bar",
+     "wide": false,
+     "value": "132.4",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Tether, the largest stablecoin issuer, reports $132.4 billion of direct and indirect exposure to US Treasury securities as of September 30, 2026, the main asset backing its tokens.",
+     "detail": "Tether reports total assets of $191.45 billion against liabilities of $183.50 billion, leaving $7.95 billion in excess reserves, and net operating profit of $1.5 billion in the third quarter of 2026 and $4.5 billion over nine months. The profit comes from earning interest on reserves while paying none to token holders, the business model behind the fight over whether stablecoins, or the exchanges that distribute them, may pay rewards. The figures are the company’s own, examined by an accounting firm in a quarterly attestation rather than a full audit.",
+     "source_label": "Tether, Q3 2026 attestation release",
+     "source_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "tether-s-holdings-of-us-treasury"
+    },
+    {
+     "label": "US bank deposits flagged as potentially at risk from stablecoins",
+     "viz": "bar",
+     "wide": false,
+     "value": "6.6",
+     "unit": "$ trillion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "A presentation by the US Treasury’s borrowing advisers labels about $6.6 trillion of transactional deposits, at the end of 2024, as the type potentially at risk of moving into stablecoins.",
+     "detail": "The $6.6 trillion is the sum of the two transactional bars in the presentation’s chart of US deposits, $5.7 trillion in demand deposits and $0.9 trillion in other transactional accounts; the chart also shows savings and time deposits. The presentation says the impact on banks “may depend on whether stablecoins are yield-bearing,” and that banks might have to raise deposit rates or rely more on wholesale funding. It is a scenario, not a forecast, and bank groups cite it in the fight over stablecoin rewards.",
+     "source_label": "Treasury Borrowing Advisory Committee, “Digital Money” presentation to the US Treasury",
+     "source_url": "https://home.treasury.gov/system/files/221/TBACCharge2Q22025.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "us-bank-deposits-flagged-as-potentially"
+    },
+    {
+     "label": "Share of in-store payments made in cash, euro area",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2016",
+       "value": "79",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "72",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "59",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "52",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Cash was still used for 52 percent of in-store payments in the euro area in 2024, down from 79 percent in 2016; by value its share was 39 percent.",
+     "detail": "The shares count transactions by number. The decline of cash is the European Central Bank’s main argument for a digital euro: if people stop using public money, the only money they hold will be bank deposits and the balances of payment companies. Yet 62 percent of respondents in the same survey said it is important to have the option to pay in cash, up from 60 percent in 2022, which digital euro skeptics cite as evidence that people value cash for reasons, such as privacy and offline use, that a digital currency would have to match.",
+     "source_label": "European Central Bank, Study on the payment attitudes of consumers in the euro area (SPACE) 2024",
+     "source_url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-in-store-payments-made"
+    },
+    {
+     "label": "Value of China’s digital yuan (e-CNY) transactions to date",
+     "viz": "bar",
+     "wide": false,
+     "value": "16.7",
+     "unit": "tn yuan",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "China’s central bank digital currency had processed 3.48 billion transactions worth 16.7 trillion yuan, about $2.37 trillion, by the end of November 2025.",
+     "detail": "The total is cumulative since pilots began. From January 1, 2026 the People’s Bank of China reclassified e-CNY held in commercial bank wallets as deposit money: banks pay interest on wallet balances under existing deposit rules, and balances are covered by deposit insurance. China Daily later reported 4.3 billion transactions worth about 31 trillion yuan by the end of September 2026, without naming a source. Supporters of public digital currencies elsewhere cite the e-CNY as proof that a large economy can run one; opponents, especially in the United States, cite it as the model of a state-monitored currency they want to prevent.",
+     "source_label": "People’s Bank of China, via Xinhua and the State Council website",
+     "source_url": "https://english.www.gov.cn/news/202512/29/content_WS69526d4ec6d00ca5f9a08511.html",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "value-of-china-s-digital-yuan"
+    },
+    {
+     "label": "Cost of sending a $200 remittance",
+     "viz": "range",
+     "wide": false,
+     "value": "6.36",
+     "unit": "%",
+     "series": [],
+     "range_min": "0",
+     "range_max": "10",
+     "note": "Sending $200 across borders cost an average of 6.36 percent of the amount in the third quarter of 2025, more than twice the UN target of 3 percent by 2030.",
+     "detail": "The global average was 9.3 percent in 2011, 7.52 percent in 2015, 6.75 percent in 2020, 6.18 percent in 2023 and 6.62 percent in 2024. Costs are higher to sub-Saharan Africa, 8.38 percent in 2025. Low- and middle-income countries received about $704 billion in personal remittances in 2025 (World Bank), so each percentage point of cost is worth about $7 billion a year to senders and their families. Crypto and stablecoin firms argue that stablecoin transfers can cut costs to near zero; central banks and the World Bank point to domestic instant payment systems linked across borders as a regulated route to the same end. Both depend on the cost of turning digital dollars into local cash at each end, which remittance prices include and stablecoin fees often do not.",
+     "source_label": "World Bank, Remittance Prices Worldwide, via the UN SDG Global Database (indicator 10.c.1)",
+     "source_url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_RMT_COST&areaCode=1&pageSize=50",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "cost-of-sending-a-200-remittance"
+    },
+    {
+     "label": "Monthly transactions on India’s Unified Payments Interface (UPI)",
+     "viz": "bar",
+     "wide": false,
+     "value": "25.47",
+     "unit": "billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "India’s public instant payment system handled a record 25.47 billion transactions worth 31.53 trillion rupees in October 2026, about 822 million a day.",
+     "detail": "Volumes rose 23 percent from October 2025. Brazil’s Pix, run by its central bank, is the other leading example: 154 million individuals, 89 percent of adults, used it as of October 2026, and it handled almost 80 billion transactions in 2025 (Agência Gov, 2026). Both are free or nearly free for consumers and move ordinary bank money instantly, which is why some central bankers and economists argue that public payment rails, not new currencies, answer slow and costly payments. Crypto supporters reply that these systems stop at national borders and remain under government control.",
+     "source_label": "National Payments Corporation of India data, reported by Inc42",
+     "source_url": "https://inc42.com/buzz/upi-transactions-rise-5-8-mom-to-record-25-47-bn-in-october/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "monthly-transactions-on-india-s-unified"
+    },
+    {
+     "label": "Adults with a financial account, worldwide",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2011",
+       "value": "51",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "74",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "79",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "79 percent of adults worldwide had a financial account in 2024, up from 51 percent in 2011; about 1.3 billion adults still had none.",
+     "detail": "An account here means one at a bank, another financial institution or a mobile money provider. The World Bank credits most of the growth to mobile phones and digital payments: in sub-Saharan Africa, 40 percent of adults had a mobile money account in 2024, and ownership in low- and middle-income economies reached 75 percent. Financial inclusion is a benefit claimed for all three forms of digital money: crypto advocates point to people shut out by banks or by failing currencies, supporters of central bank digital currencies to a free public payment option, and the World Bank to mobile money and instant payment systems.",
+     "source_label": "World Bank, Global Findex 2025, “Digital technology is unlocking financial inclusion”",
+     "source_url": "https://blogs.worldbank.org/en/developmenttalk/digital-technology-is-unlocking-financial-inclusion",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "adults-with-a-financial-account-worldwide"
+    },
+    {
+     "label": "Electricity used by bitcoin mining",
+     "viz": "bar",
+     "wide": false,
+     "value": "138",
+     "unit": "TWh a year",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Cambridge’s April 2025 report put bitcoin mining at about 138 terawatt-hours a year, 0.5 percent of world electricity; a preliminary December 2025 update put it near 190.",
+     "detail": "The 2025 survey of miners found that 52.4 percent of mining electricity came from sustainable sources (42.6 percent renewables, 9.8 percent nuclear), with natural gas at 38.2 percent and coal at 8.9 percent; it estimated emissions of about 39.8 million tonnes of carbon dioxide equivalent a year and found the United States hosted 75.4 percent of reported mining. The preliminary update, presented in December 2025 and reported by crypto.news rather than published, put the low-carbon share at 59.4 percent. Mining draws power in proportion to bitcoin’s price and the reward per block, not to the number of transactions, so energy use per payment is very high. Supporters argue miners can absorb surplus renewable power and steady grids; critics count the emissions as a cost with no offsetting public benefit.",
+     "source_label": "Cambridge Centre for Alternative Finance, Cambridge Digital Mining Industry Report",
+     "source_url": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "electricity-used-by-bitcoin-mining"
+    },
+    {
+     "label": "Assets in US spot bitcoin exchange-traded funds",
+     "viz": "bar",
+     "wide": false,
+     "value": "77.7",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "US spot bitcoin exchange-traded funds held about $77.7 billion on November 18, 2026, a three-month low after net outflows of more than $2.5 billion in 2026 to that date.",
+     "detail": "The funds let pension funds, advisers and ordinary brokerage customers hold bitcoin without managing keys, so their growth marks crypto’s absorption into mainstream finance and is also the channel by which bitcoin’s falls now reach ordinary portfolios. The largest corporate holder, Strategy, held 850,849 bitcoin as of November 16, 2026, about 4 percent of all the bitcoin that will ever exist, at an average cost of $75,452, above the market price (The Block, citing the company’s filing). The fund figures are a news report of a data aggregator’s numbers, not fund filings.",
+     "source_label": "SoSoValue data, reported by Cointelegraph",
+     "source_url": "https://cointelegraph.com/news/bitcoin-etf-assets-three-month-low-78-billion",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "assets-in-us-spot-bitcoin-exchange"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Does crypto have a lasting use as money, or is it mainly a speculative asset?",
+    "kind": "empirical",
+    "why": "Most holders treat tokens as investments, and the evidence on everyday use depends on where one looks: payments are rare in the United States, while use in high-inflation economies is harder to measure.",
+    "detail": "The case for real use starts with stablecoins, which advocates call the dollar account of the internet. They point to the growth of dollar tokens to about $282 billion, much of it, they say, held by people and firms in places such as Argentina, Turkey, Nigeria and Venezuela who want dollars their own banks cannot give them, to save, pay suppliers and receive remittances. Bitcoin, on this view, is money in the sense gold is: a bearer asset no government can freeze or print, useful even when it is held rather than spent. Low payment use in rich countries says little, because people there already have good money.\n\nThe case for speculation starts from the Federal Reserve’s survey, which finds that the share of US adults paying with crypto has not grown since 2021, and from the countries that tried to make bitcoin money. The IMF’s October 2026 review of El Salvador’s loan program lists as a priority to “Unwind state involvement in Bitcoin-related activities.” Skeptics add that stablecoins are used mainly to trade other tokens on exchanges, that crypto’s main product is price exposure, and that the decade’s real payment advances, such as India’s UPI and Brazil’s Pix, owe nothing to it.",
+    "lean_label_a": "Real monetary use",
+    "lean_label_b": "Mostly speculation",
+    "id": "does-crypto-have-a-lasting-use"
+   },
+   {
+    "text": "Should central banks issue digital cash directly to the public?",
+    "kind": "value",
+    "why": "A retail central bank digital currency would give every citizen a direct claim on the central bank, which today only banknotes do. Whether that is a public good or a risky expansion of state power turns on how one weighs sovereignty, privacy and banks.",
+    "detail": "Supporters argue that if the only money people hold is private, the public loses a free, risk-free and universal option, and countries lose control of their own payment systems. They say privacy can be designed in, holding limits can protect banks, and the real alternative is not freedom from the state but dependence on a handful of US card networks and stablecoin firms. Seventy European economists, including Thomas Piketty and Paul De Grauwe, wrote in January 2026 that a strong public digital euro is “an essential safeguard of European sovereignty, stability, and resilience” (Sustainable Finance Lab).\n\nOpponents answer that people already have digital money in bank deposits, cards and instant payment systems that work, so a central bank currency solves no problem better private products cannot. It would create new ones: a ledger the state can see, a tool that could be programmed to restrict spending, and a competitor that could drain deposits from banks in a crisis. The US executive order of January 2025 and the House’s anti-CBDC bill rest on this view; the White House working group urged Congress to pass the bill “to protect privacy and civil liberties.”",
+    "lean_label_a": "Yes, issue it",
+    "lean_label_b": "No, don’t issue it",
+    "id": "should-central-banks-issue-digital-cash"
+   },
+   {
+    "text": "Can regulation make crypto safe enough to sit inside the financial system?",
+    "kind": "empirical",
+    "why": "The crypto crashes of 2022 happened largely outside regulation, and new laws in the United States and the EU now bring parts of the industry inside. Whether rules fix the problems or carry them into banks and pension funds is the dispute.",
+    "detail": "Those who think rules can work point to the record of the 2022 failures: commingled customer funds, unbacked tokens and hidden leverage, the familiar failures that reserve requirements, segregation of client assets, audits and disclosure exist to stop. The GENIUS Act requires licensed stablecoin issuers to hold one-for-one high-quality reserves, and the Office of the Comptroller of the Currency issued its final rule implementing the law in October 2026. Keeping crypto out of regulated finance, they argue, pushed activity offshore, and bringing it onshore is how investors get protection; Circle calls the law “a federal digital payments framework” that should apply uniformly to every issuer.\n\nThose who think the risks are inherent point to fraud and theft growing as crypto goes mainstream: reported crypto fraud losses rose 22 percent in 2025, and the largest heist on record struck the biggest exchange in October 2026. The problem, they argue, is the product itself: irreversible transfers, anonymous counterparties and tokens with no underlying cash flows. Senator Elizabeth Warren said the market-structure bill “puts our financial system at risk by repeating the mistakes of 2008.” Wiring crypto into banks and retirement accounts, on this view, gives an unstable industry a path to deposit insurance and, eventually, to bailouts.",
+    "lean_label_a": "Rules can tame it",
+    "lean_label_b": "Risks are inherent",
+    "id": "can-regulation-make-crypto-safe-enough"
+   },
+   {
+    "text": "How private should digital payments be?",
+    "kind": "value",
+    "why": "Cash leaves no record; digital money always leaves one somewhere. Every design decides who can see a payment, and weighing privacy against stopping fraud and sanctions evasion is a choice, not a technical fix.",
+    "detail": "For privacy advocates, financial records reveal where people go, what they believe and whom they support, and governments have frozen the accounts of protesters and dissidents. The right to transact without permission is, on this view, a civil liberty, and digital money should keep what cash allowed. Alex Gladstein of the Human Rights Foundation warns that even stablecoins “can be and often are confiscated or censored.”\n\nFor those who favor traceability, crypto’s pseudonymity has made it a channel for scams and for North Korea’s thefts. The power Gladstein objects to is what froze about $2.85 billion of the proceeds of the October 2026 Binance hack on-chain, much of it by the stablecoin issuers Tether and Circle (The Hacker News). Regulators and law enforcement argue that money no one can trace will be used most by those who most need to hide, and that privacy is better protected by law, limiting who may look and why, than by making payments invisible.",
+    "lean_label_a": "Cash-like privacy",
+    "lean_label_b": "Traceable",
+    "id": "how-private-should-digital-payments-be"
+   },
+   {
+    "text": "Do dollar stablecoins strengthen the dollar, or create a new source of financial instability?",
+    "kind": "empirical",
+    "why": "Dollar stablecoins spread the dollar abroad and buy US Treasury bills; they also work like money market funds with no lender of last resort, and the largest issuer has operated outside US regulation. Which effect dominates as they grow is the question.",
+    "detail": "On the first reading, every stablecoin is a dollar held by someone, often abroad, and its reserves sit mostly in short Treasuries: Tether alone reports $132.4 billion of US Treasury exposure. The US administration argues that dollar stablecoins lock in the dollar’s role in the digital economy as China and Europe build rival public currencies, and that the GENIUS Act’s full-reserve rules make them safer than the bank deposits they compete with. Supporters see Europe’s push for a digital euro as confirmation that the strategy is working.\n\nOn the second, a stablecoin is a promise to redeem at par, backed by assets that can lose value or become hard to sell in a hurry. The Bank for International Settlements’ 2026 annual report says current designs “fall short in terms of the key properties that ensure trust in money.” A run on an issuer of Tether’s size would mean forced sales of Treasury bills into a stressed market. And a world in which emerging-market savers hold dollar tokens is one in which their own central banks lose control of monetary policy, which is why many of those countries resist stablecoins.",
+    "lean_label_a": "Extends the dollar",
+    "lean_label_b": "New run risk",
+    "id": "do-dollar-stablecoins-strengthen-the-dollar"
+   },
+   {
+    "text": "Would stablecoins or a central bank digital currency pull deposits out of banks and cut lending?",
+    "kind": "empirical",
+    "why": "Banks fund loans largely with deposits, and any digital money people prefer to hold could draw them away. How much depends on design choices still being made, such as yield and holding limits, and on where issuers put the money.",
+    "detail": "Those who expect deposits to flee cite the Treasury’s borrowing advisers, who flagged about $6.6 trillion of transactional deposits as the type potentially at risk and said the impact depends on whether stablecoins pay a return. If exchanges can pay rewards funded by the issuer’s interest income, a stablecoin becomes a deposit without capital rules, deposit insurance or local lending. A central bank currency is a sharper version of the same risk: in a panic, savers could move money from a bank to the central bank with one click, turning a slow run into an instant one, which is why the European Central Bank proposes holding limits.\n\nThose who expect banks to adapt reply that money moving into a regulated stablecoin does not leave the financial system: the issuer holds it as bank deposits or Treasury bills, which recycles the funding to banks and to the government. Banks already compete with money market funds without collapsing, and they can pay better rates or issue tokenized deposits of their own, as JPMorgan has begun to do with its JPMD token for institutional clients. Protecting bank margins, they argue, is no reason to deny savers a return.",
+    "lean_label_a": "Deposits will flee",
+    "lean_label_b": "Banks will adapt",
+    "id": "would-stablecoins-or-a-central-bank"
+   },
+   {
+    "text": "Should stablecoin holders be able to earn interest or rewards?",
+    "kind": "value",
+    "why": "Issuers earn interest on stablecoin reserves and the GENIUS Act bars them from passing it to holders, but exchanges pay rewards. Whether that is fair competition or a loophole that makes payment tokens uninsured deposits is a central fight in Congress.",
+    "detail": "Those who would let holders earn argue that banks pay little on checking accounts while earning interest on the money, and that rewards simply pass more of the return to the people whose money it is. Coinbase argues that it is not the issuer and pays rewards, not interest, so the ban does not apply, and that banks are lobbying to protect their margins. The federal bank regulator’s final rule under the act dropped a presumption that rewards paid by an issuer’s affiliates are prohibited interest and will weigh them case by case (CoinDesk, October 2026).\n\nThose who want payments only answer that a token that pays a return and can be redeemed on demand is a deposit, and deposits carry capital requirements, insurance and supervision for good reason. State bankers wrote in July 2026 that “payment stablecoins should serve as transaction tools, not store-of-value products,” warning that community banks’ local funding “could be weakened by hundreds of billions” (ABA Banking Journal). The Bank Policy Institute says the industry is offering “workarounds and backdoors to pay interest,” and notes that Congress banned issuer interest on purpose.",
+    "lean_label_a": "Let holders earn",
+    "lean_label_b": "Payments only",
+    "id": "should-stablecoin-holders-be-able-to"
+   },
+   {
+    "text": "Should governments hold bitcoin as a reserve asset?",
+    "kind": "value",
+    "why": "President Trump ordered a Strategic Bitcoin Reserve built from seized coins in March 2025, and Senator Cynthia Lummis’s BITCOIN Act would have the United States buy a million bitcoin. The case turns on whether bitcoin behaves like digital gold.",
+    "detail": "Advocates argue that bitcoin has a fixed supply, cannot be debased or frozen by another government, and has outperformed every major asset over a decade despite its crashes. Countries hold gold for the same reason, as insurance against a monetary system they do not control. Lummis calls holding it “a national imperative” and a way “to address our national debt while maintaining our competitive edge in the global economy.” The first large holders will gain most, they say, and a rival such as China accumulating first would be a strategic loss.\n\nCritics answer that reserves exist to be sold in a crisis, and bitcoin tends to fall hardest precisely then: it lost 52 percent from its October 2025 peak. A government buying a million coins, about 5 percent of supply, would move the price, enrich existing holders, including, critics note, the president’s family businesses, and expose taxpayers to losses with no income to offset them. El Salvador’s experiment ended in an IMF program whose October 2026 review says “No further Bitcoin accumulation is envisaged beyond the documented donations.”",
+    "lean_label_a": "Strategic reserve",
+    "lean_label_b": "No bitcoin reserve",
+    "id": "should-governments-hold-bitcoin-as-a"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Bring crypto and stablecoins into regulated finance",
+    "color_key": "green",
+    "steelman": "Digital dollars are coming either way. Bring the industry onshore under clear rules and full reserves, and dollar stablecoins will beat any government ledger.",
+    "detail": "Money is becoming software, and the real question is who writes the rules and whose currency it will be. Crypto networks move value across the world in seconds, at any hour, for a fraction of what banks and card networks charge, and stablecoins give people far outside the United States access to dollars their own banks cannot offer. Pushing this industry offshore, as US regulators did by enforcement for years, protected no one: it sent customers to FTX and Binance. So set full one-for-one reserves for stablecoins, licensing, disclosure and a clear line between securities and commodities, and let the industry compete. Done this way, dollar stablecoins carry the dollar into the digital economy, create steady demand for Treasury bills and outcompete China’s e-CNY and Europe’s digital euro, without the government ever building a payments database of its own. A government-issued digital currency is the wrong answer: it would put every citizen’s payments in one state ledger and crowd out private innovation.\n\nTo those who say the Binance hack and the price collapse show crypto was let in too early: the losses came at an offshore exchange and in volatile tokens, exactly the parts of the market clear US rules would discipline, while stablecoins held their peg and their issuers froze stolen funds. Bank deposits are risky without rules too; the answer to risk is regulation, not exclusion. As for the Trump family’s crypto ventures, that is a reason to pass conflict-of-interest rules, not to leave the whole industry without a law.",
+    "proponents": "President’s Working Group on Digital Asset Markets; Circle; Coinbase; Scott Bessent; Tim Scott; Cynthia Lummis; Blockchain Association",
+    "id": "bring-crypto-and-stablecoins-into-regulated"
+   },
+   {
+    "name": "Issue public digital currencies alongside cash",
+    "color_key": "blue",
+    "steelman": "As cash fades, people are left holding only private money. A central bank digital currency keeps a free public option that no foreign company or government can switch off.",
+    "detail": "Central bank money is the anchor of trust in every monetary system, the one form of money that cannot default, and today ordinary people can hold it only as banknotes. Cash fell from 79 percent of euro-area shop payments in 2016 to 52 percent in 2024, and online, where cash cannot go, payments run on American card schemes, which by the European Central Bank’s count carry two-thirds of euro-area card transactions. A digital currency issued by the central bank keeps a public option in the digital world: free for basic use, accepted everywhere, usable offline and without a bank account, with privacy protected by law. It also gives a country a payment rail of its own. Holding limits and no interest keep it from draining banks.\n\nTo the charge that this is a surveillance tool: the digital euro would be issued under EU law with privacy rules set by Parliament, the central bank would not see individual online payments, and offline payments would be as private as cash. The surveillance risk today comes from card networks, big tech and stablecoin issuers, who already see and monetize every transaction. To the charge that nobody needs it: the low use of the Bahamas’ and Nigeria’s currencies holds lessons in design, not proof of no demand. Public money is like a public road; its value is that it exists for everyone, whether or not a given person uses it every day.",
+    "proponents": "European Central Bank; Piero Cipollone; Thomas Piketty; Paul De Grauwe; European Commission; People’s Bank of China; Reserve Bank of India",
+    "id": "issue-public-digital-currencies-alongside-cash"
+   },
+   {
+    "name": "Keep crypto separate from mainstream finance",
+    "color_key": "amber",
+    "steelman": "Crypto’s record is fraud, theft and crashes. Regulate it strictly as the speculative market it is and keep it away from the deposits and savings ordinary people rely on.",
+    "detail": "Crypto has had seventeen years to show what it is for. Americans reported $11.37 billion in crypto fraud losses in 2025, more than half of all internet crime losses reported to the FBI, and North Korea funds its weapons programs in part by stealing crypto, including the record October 2026 heist. Very few people use it to pay for anything. The danger now is not that crypto stays a casino but that Washington wires the casino into the banking system: letting banks hold tokens, putting crypto in retirement accounts and letting stablecoins compete for deposits without the protections deposits carry. When that structure fails, as it did in 2022, the losses will land on households and, eventually, on taxpayers asked to rescue institutions too entangled to fail. And the president’s family profits from the industry Congress is being asked to deregulate.\n\nWe do not want crypto unregulated; we want it regulated as a securities market and kept apart from insured deposits and payments. That separation is why the 2022 crash stayed contained: banks had little exposure, so it never became a banking crisis. Senator Elizabeth Warren has said she still wants a crypto bill, one that stops political self-dealing. As for the unbanked, they need cheap accounts and instant payments, and mobile money, Pix and UPI already deliver those at scale.",
+    "proponents": "Americans for Financial Reform; Elizabeth Warren; Better Markets; Demand Progress; Hilary Allen",
+    "id": "keep-crypto-separate-from-mainstream-finance"
+   },
+   {
+    "name": "Adopt bitcoin as money no state controls",
+    "color_key": "rust",
+    "steelman": "Every state money has been debased and every account can be frozen. Bitcoin is the first money no one controls, and it matters most where governments fail their people.",
+    "detail": "Bitcoin’s supply is fixed at 21 million, its rules are enforced by a global network rather than an institution, and anyone with a phone can hold and send it without permission. That matters little to a comfortable saver in Zurich and enormously to the more than half of humanity living under authoritarian rule, or to anyone in Argentina, Turkey, Lebanon or Nigeria who has watched savings evaporate. Stablecoins and central bank currencies are digital versions of the old system: centrally issued, freezable and watched. Bitcoin’s volatility is the cost of a young asset being priced by the world, and its adoption by funds, companies and governments shows it maturing into a neutral reserve asset, digital gold. Governments that hold some, as the US reserve begins to do, hedge against the debasement of their own currencies.\n\nTo those who say a currency that halves in value cannot be money: bitcoin is in its monetization phase, its volatility falls as the holder base widens, and over the long run it has kept value better than the currencies of most of its users. Units of account come last in the history of money, after store of value and medium of exchange. On crime, Chainalysis attributes most illicit crypto volume to stablecoins, not bitcoin, and a public ledger makes bitcoin a poor tool for criminals next to cash. On energy, mining runs more and more on low-carbon power, renewables and nuclear, which Cambridge puts above half.",
+    "proponents": "Human Rights Foundation; Alex Gladstein; Cynthia Lummis; Michael Saylor; Bitcoin Policy Institute; Nayib Bukele",
+    "id": "adopt-bitcoin-as-money-no-state"
+   },
+   {
+    "name": "Build digital money on tokenized bank deposits",
+    "color_key": "purple",
+    "steelman": "Keep the money that already works, central bank reserves and regulated bank deposits, and put it on modern ledgers instead of building a parallel system of private tokens.",
+    "detail": "The two-tier system, central bank money at the core and regulated bank deposits on top, is what makes a dollar in one bank worth exactly a dollar in another, lets banks lend to households and businesses, and gives the central bank the tools to stop a panic. The useful part of crypto is the technology: programmable, always-on ledgers that settle instantly. Apply it to tokenized deposits and tokenized central bank reserves on a shared ledger, as the Bank for International Settlements’ Project Agorá is testing with eight central banks and more than 40 regulated firms, and you get instant, programmable, cross-border payments without private tokens that fail the tests of money. Instant payment systems such as UPI, Pix and FedNow already make domestic payments fast and nearly free. Stablecoins can serve as payment instruments under strict reserve rules, but they should not pay interest and compete for deposits without the capital, insurance and supervision deposits require; a retail central bank currency, where a country wants one, should be a limited complement, not a replacement for banks.\n\nThis is not incumbents protecting margins. Deposit funding pays for mortgages and small-business loans, especially at community banks, and stablecoin rewards would capture the interest on that money without making loans or carrying the risks. Banks welcome competition on payments and are issuing tokens of their own.",
+    "proponents": "Bank for International Settlements; American Bankers Association; Independent Community Bankers of America; Bank Policy Institute; JPMorgan; Bank of England",
+    "id": "build-digital-money-on-tokenized-bank"
+   }
+  ],
+  "crux": {
+   "lead": "As money goes digital, who should issue it: the state, regulated private firms, or no one at all?",
+   "lead_highlight": "the state, regulated private firms, or no one at all",
+   "subtitle": "Most arguments here come back to this. Each answer trusts someone different to keep money’s value, protect the people who use it and hold up in a crisis: a central bank, a licensed company holding reserves, or fixed rules enforced by an open network.",
+   "empirical": "Much of this half is becoming observable. Do regulated stablecoins keep their value and honor redemptions through a real run? How much money leaves banks, and does lending fall, as private tokens grow or public digital currencies launch with holding limits? Do well-designed public currencies find users? And does everyday crypto payment rise, fraud fall under regulation, and bitcoin’s price steady as more people hold it?",
+   "values": "No data settles how much privacy people are owed in their payments, or how much of it to trade for stopping fraud and sanctions evasion. Nor can data say whether issuing money belongs to democratic states, accountable but able to debase it and see into it, or should be shared with firms or taken from states altogether, or how much risk people should be free to take with their savings."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Track every country’s digital currency plans",
+    "description": "The Atlantic Council’s tracker follows the status of central bank digital currencies around the world, country by country, from early research through pilots to launch.",
+    "url": "https://www.atlanticcouncil.org/cbdctracker/",
+    "for_position": null,
+    "id": "track-every-country-s-digital-currency"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how Americans actually use crypto",
+    "description": "The Federal Reserve’s annual household survey reports who holds and uses cryptocurrency, for investing or for payments, alongside who lacks a bank account.",
+    "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-banking.htm",
+    "for_position": null,
+    "id": "see-how-americans-actually-use-crypto"
+   },
+   {
+    "kind": "policy",
+    "title": "Join the campaign for clear crypto rules",
+    "description": "Stand With Crypto, an advocacy group backed by Coinbase, rates lawmakers on crypto and helps supporters contact Congress in favor of market-structure legislation.",
+    "url": "https://www.standwithcrypto.org/",
+    "for_position": "Bring crypto and stablecoins into regulated finance",
+    "id": "join-the-campaign-for-clear-crypto"
+   },
+   {
+    "kind": "policy",
+    "title": "Sign the petition for a public digital euro",
+    "description": "WeMove Europe’s petition asks euro-area governments, the European Parliament and the Commission to adopt a strong, public digital euro. Open to EU residents.",
+    "url": "https://action.wemove.eu/sign/2026-02-digital-euro-petition-EN",
+    "for_position": "Issue public digital currencies alongside cash",
+    "id": "sign-the-petition-for-a-public"
+   },
+   {
+    "kind": "policy",
+    "title": "Urge senators to stop the CLARITY Act",
+    "description": "Americans for Financial Reform’s action page sends a message asking senators to reject the crypto market-structure bill as written, citing consumer protection and ethics concerns.",
+    "url": "https://ourfinancialsecurity.org/actions/tell-your-senators-to-stop-the-clarity-act/",
+    "for_position": "Keep crypto separate from mainstream finance",
+    "id": "urge-senators-to-stop-the-clarity"
+   },
+   {
+    "kind": "donate",
+    "title": "Fund bitcoin tools for human rights defenders",
+    "description": "The Human Rights Foundation’s Bitcoin Development Fund gives grants to developers and educators building bitcoin tools for people under repressive governments; it takes dollars and bitcoin.",
+    "url": "https://hrf.org/program/financial-freedom/bitcoin-development-fund/",
+    "for_position": "Adopt bitcoin as money no state controls",
+    "id": "fund-bitcoin-tools-for-human-rights"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the central banks’ case for tokenized bank money",
+    "description": "The BIS’s 2026 annual report chapter, “Anchoring trust in money: innovation beyond stablecoins,” explains its doubts about stablecoins and how a shared ledger of tokenized deposits could work.",
+    "url": "https://www.bis.org/publ/arpdf/ar2026e3.htm",
+    "for_position": "Build digital money on tokenized bank deposits",
+    "id": "read-the-central-banks-case-for"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your senators where you stand",
+    "description": "Find your senators’ contact details to tell them what you think of the CLARITY Act, the crypto market-structure bill, and of the rules for stablecoins.",
+    "url": "https://www.senate.gov/senators/senators-contact.htm",
+    "for_position": null,
+    "id": "tell-your-senators-where-you-stand"
+   },
+   {
+    "kind": "local",
+    "title": "Report a crypto scam",
+    "description": "The FBI’s Internet Crime Complaint Center takes reports of crypto fraud and theft, which feed investigations and the annual loss figures.",
+    "url": "https://www.ic3.gov/",
+    "for_position": null,
+    "id": "report-a-crypto-scam"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Check bitcoin’s energy use",
+    "description": "The Cambridge Bitcoin Electricity Consumption Index estimates the bitcoin network’s power demand and energy mix, updated close to real time.",
+    "url": "https://ccaf.io/cbnsi/cbeci",
+    "for_position": null,
+    "id": "check-bitcoin-s-energy-use"
+   }
+  ]
+ }
 }

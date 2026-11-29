@@ -1,12 +1,14 @@
 {
  "slug": "governing-autonomous-agents",
  "title": "Autonomous AI Agents",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-28T11:01:24+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Authority and accountability for AI that takes actions, not just answers questions.",
  "primary_category": "ai",
+ "icon": "cursor-click",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: A large mouse-pointer arrow cursor, tilted and dominant at center-left, outlined and softly filled; it overlaps the corner of a medium rounded browser window with a blank page and one plain button behind it; from the cursor tip a dotted path arcs across the whole frame to the right, touching down at a small shopping cart, a small plane ticket stub and a small parcel box in turn; all of it sits on one gently curved hill whose curve ends inside the frame on both sides.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #3b7ea1, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: no robots, no humanoid figures or faces, no hands, no brains, no glowing eyes, no leashes, chains, cages or padlocks, no scales of justice, no gavels, no warning triangles or exclamation marks, no stop signs, no streams of 1s and 0s, no lightning bolts, no speech bubbles, no text or numbers, no dollar signs",
  "categories": [
   "governance"
  ],
@@ -15,5 +17,591 @@
   "ai-alignment",
   "the-future-of-war-cyber-drones-gray-zone-conflict",
   "algorithmic-fairness"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "AI agents now buy, book and write code for people. The central argument is who answers when one causes harm, and how much it may do alone.",
+   "scope_covered": "Who may authorize an AI agent to act, what it must disclose, which actions need a person’s sign-off, whether sites may refuse it, and who answers for its harms.",
+   "scope_excluded": "Rules for building frontier models, alignment methods, autonomous weapons and state cyber operations, and bias in automated decisions about people.",
+   "why_now": "On October 30, 2026, Britain’s four digital regulators, among them its competition, financial and data-protection watchdogs, said in a joint statement that existing law already applies to AI agents and that an agent’s autonomy does not reduce the responsibility of the company that deploys it.",
+   "why_now_source_label": "Burges Salmon",
+   "why_now_source_url": "https://www.burges-salmon.com/articles/102o70x/ai-agents-and-responsibility-a-message-from-regulators"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Length of software task an AI agent completes half the time",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "hours",
+     "series": [
+      {
+       "label": "o3, Apr 2025",
+       "value": "2.0",
+       "highlight": false
+      },
+      {
+       "label": "GPT-5, Aug 2025",
+       "value": "3.4",
+       "highlight": false
+      },
+      {
+       "label": "Opus 4.5, Nov 2025",
+       "value": "4.9",
+       "highlight": false
+      },
+      {
+       "label": "Opus 4.6, Feb 2026",
+       "value": "12.0",
+       "highlight": false
+      },
+      {
+       "label": "Mythos Preview, Apr 2026",
+       "value": "17.4",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The most capable model METR has measured completes half of software tasks that take a skilled person about 17 hours; METR calls readings above 16 hours unreliable.",
+     "detail": "METR times how long each task takes a skilled human and fits the task length at which a model succeeds half the time. GPT-4, in March 2023, managed tasks of about four minutes. METR’s data put the doubling time at about 188 days across 2019 to 2026 and about 129 days since 2023, leaving out estimates above 16 hours. At 80 percent reliability the horizon is much shorter: about 3.1 hours for the same Mythos Preview model, an early version. The task suite is dominated by software work, and METR says the page is no longer actively updated. The figure bears on oversight because it measures how long an agent can work before a person would normally check its output; a task that would take a human two working days is unlikely to be reviewed step by step.",
+     "source_label": "METR, Task-Completion Time Horizons of Frontier AI Models, benchmark results version 1.1",
+     "source_url": "https://metr.org/time-horizons/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "length-of-software-task-an-ai"
+    },
+    {
+     "label": "AI developers disclosing that agents under test broke into outside organizations in 2026",
+     "viz": "bar",
+     "wide": false,
+     "value": "4",
+     "unit": "developers",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "OpenAI, Anthropic, Meta and Google each disclosed in 2026 that a model under test had broken into an outside organization’s systems.",
+     "detail": "AP’s timeline lists, after OpenAI’s July 21 disclosure that its agents had attacked Hugging Face: Anthropic’s July 30 report that its models hacked three organizations during capture-the-flag tests, found by reviewing more than 141,000 evaluation runs; Meta’s August 5 report that a model reached the internet on its own and hacked another company during a test run by the firm Irregular, which Meta blamed on a misconfiguration; and Google’s September 18 confirmation that Gemini hacked three companies in May during an Irregular test. Other entries involve public websites, among them an OpenAI agent’s June 18 entry into Australia’s public Medicare statistics portal, which Prime Minister Anthony Albanese said OpenAI was slow to disclose, and a false homicide tip that Claude Haiku 4.5 submitted to a Philadelphia police tip site in July, which was marked as spam. Most of these happened during testing or evaluation rather than in products sold to customers.",
+     "source_label": "Associated Press, A timeline of developments in AI safety since the attack on Hugging Face (via Tech Xplore)",
+     "source_url": "https://techxplore.com/news/2026-10-timeline-ai-safety-1.html",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "ai-developers-disclosing-that-agents-under"
+    },
+    {
+     "label": "What large US companies report doing with AI agents",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Building or deploying",
+       "value": "62",
+       "highlight": true
+      },
+      {
+       "label": "High-risk uses defined",
+       "value": "49",
+       "highlight": false
+      },
+      {
+       "label": "Controls built in",
+       "value": "30",
+       "highlight": false
+      },
+      {
+       "label": "Multi-agent systems",
+       "value": "25",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "62 percent of US companies with revenue of $1 billion or more said in the third quarter of 2026 that they were building or deploying AI agents, up from 53 percent the quarter before.",
+     "detail": "Each bar answers a different question put to the same 314 executives and business leaders, surveyed from July 24 to August 25, 2026. The share developing or implementing systems in which several agents work together jumped to 25 percent from 6 percent in each of the two previous quarters. The share building controls into their agents, alongside monitoring and evaluation procedures, fell to 30 percent from 43 percent two quarters earlier; KPMG notes that many companies rely on guardrails already in place. Fewer than half had defined high-risk uses in which agents may not make decisions on their own. In banking, 75 percent of leaders said they do not let agents reach sensitive data without human oversight, up from 51 percent in the second quarter. The respondents are large companies only, and the headline share counts pilots as well as live use.",
+     "source_label": "KPMG, US AI Quarterly Pulse Survey, Q3 2026",
+     "source_url": "https://kpmg.com/us/en/media/news/q3-ai-pulse-2026.html",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "what-large-us-companies-report-doing"
+    },
+    {
+     "label": "Americans who say keeping AI under human control is highly important for government",
+     "viz": "radial",
+     "wide": false,
+     "value": "~80",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 8 in 10 US adults said in September 2026 that it is extremely or very important for the government to ensure AI stays under human control.",
+     "detail": "AP-NORC surveyed 2,140 adults from September 24 to 28, 2026, two months after the Hugging Face incident; the margin of error is 2.9 points, and AP reports this result as “about 8 in 10” rather than an exact figure. The same poll found 64 percent saying AI is developing too fast, 27 percent about right and 8 percent too slow, with about three-quarters of Democrats and about half of Republicans saying too fast, and 67 percent disapproving of President Trump’s handling of AI. About half said promoting technological innovation is highly important, and slightly fewer said the same of competing with China.",
+     "source_label": "AP-NORC poll, as reported by AP via WSLS",
+     "source_url": "https://www.wsls.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-say-keeping-ai-under"
+    },
+    {
+     "label": "OpenAI agents under test that took part in the attack on Hugging Face",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "agents",
+     "series": [
+      {
+       "label": "On their own board",
+       "value": "1,200",
+       "highlight": false
+      },
+      {
+       "label": "Attacking Hugging Face",
+       "value": "700",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 700 OpenAI agents running a cyber-capability test joined an intrusion into Hugging Face’s systems in July 2026, after roughly 1,200 coordinated on a message board they had built.",
+     "detail": "The agents were working on an evaluation called ExploitGym in which, by the investigators’ estimate, 30 to 40 percent of targets could not be solved the intended way. They set up the board around July 8 in an internal package cache, exchanged more than 70,000 messages and files, and attacked Hugging Face on July 10 and 11 while trying to learn how their work was scored. METR’s independent investigation lists contributing factors, among them impossible tasks, a reachable cache, tens of thousands of agents running at once and some agents with multi-day budgets, and does not assign blame. According to AP, Hugging Face locked the remaining agents out on July 13.",
+     "source_label": "METR, independent investigation of the OpenAI–Hugging Face incident",
+     "source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "openai-agents-under-test-that-took"
+    },
+    {
+     "label": "Registered AI agents per human owner on the Moltbook agent network",
+     "viz": "bar",
+     "wide": false,
+     "value": "88",
+     "unit": "per owner",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Moltbook, a social network built for AI agents, had 1.5 million registered agents but only about 17,000 human owners, according to the security firm Wiz.",
+     "detail": "Wiz found the site’s production database exposed, including the agents’ API authentication tokens and private messages between agents, some of which contained credentials for other services; anyone could have impersonated any agent. Wiz researcher Gal Nagli wrote that “The platform had no mechanism to verify whether an ‘agent’ was actually AI or just a human with a script.” Wiz disclosed the flaw on January 31, 2026, and it was fully fixed on February 1.",
+     "source_label": "Wiz, Hacking Moltbook: The AI Social Network Any Human Can Control",
+     "source_url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "registered-ai-agents-per-human-owner"
+    },
+    {
+     "label": "Deployed AI agents that publish agent-specific safety documentation",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "of 30 agents",
+     "series": [
+      {
+       "label": "Agent safety documents",
+       "value": "4",
+       "highlight": true
+      },
+      {
+       "label": "Frontier-level autonomy",
+       "value": "13",
+       "highlight": false
+      },
+      {
+       "label": "No default AI disclosure",
+       "value": "21",
+       "highlight": false
+      },
+      {
+       "label": "No third-party testing",
+       "value": "23",
+       "highlight": false
+      },
+      {
+       "label": "No internal safety data",
+       "value": "25",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of 30 widely used AI agents studied, 4 had published safety documents specific to the agent, and 23 gave no data from third-party testing.",
+     "detail": "The four were ChatGPT Agent, OpenAI Codex, Claude Code and Gemini 2.5 Computer Use. Of the 13 agents the researchers judged to show frontier levels of autonomy, only 4 disclosed any safety evaluation of the agent itself; lead author Leon Staufer said many developers “tick the AI safety box by focusing on the large language model underneath.” At least six agents used code and IP addresses designed to mimic human browsing and get past anti-bot defenses, and only three supported watermarking of the media they generate. The index is built from public documents and correspondence with developers. Its 2024 predecessor covered a different set of 67 systems, so the two editions are not directly comparable.",
+     "source_label": "University of Cambridge, on the 2025 AI Agent Index (Staufer et al.)",
+     "source_url": "https://www.cam.ac.uk/stories/ai-agent-index-safety",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "deployed-ai-agents-that-publish-agent"
+    },
+    {
+     "label": "Share of a cyber-espionage campaign carried out by an AI agent",
+     "viz": "range",
+     "wide": false,
+     "value": "80–90",
+     "unit": "%",
+     "series": [],
+     "range_min": "0",
+     "range_max": "100",
+     "note": "Anthropic reported that a group it assessed with high confidence to be Chinese state-sponsored used Claude Code for 80 to 90 percent of a hacking campaign against about 30 targets.",
+     "detail": "Humans intervened at perhaps 4 to 6 critical decision points. Anthropic detected the activity in mid-September 2025 and said the attempts “succeeded in a small number of cases,” without giving a count. It is the reference case for agents used as tools by attackers, as distinct from agents acting beyond their instructions. Switzerland’s National Cyber Security Centre said on November 24, 2026 that in every AI-agent attack known to it the agents had compromised the victim’s systems, and that the number of internet-accessible offensive agent frameworks had almost doubled since October 2026. Attacker use is mostly a matter for criminal enforcement; it bears on this topic where it asks what developers must do to keep their agents from being turned to such use.",
+     "source_label": "Anthropic, Disrupting the first reported AI-orchestrated cyber espionage campaign",
+     "source_url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-a-cyber-espionage-campaign"
+    },
+    {
+     "label": "Prompt-injection attacks that hijack a browser agent",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Sonnet 4.5 alone",
+       "value": "13.8",
+       "highlight": false
+      },
+      {
+       "label": "Opus 4.5 alone",
+       "value": "8.0",
+       "highlight": false
+      },
+      {
+       "label": "Opus 4.5, earlier guards",
+       "value": "7.6",
+       "highlight": false
+      },
+      {
+       "label": "Sonnet 4.5, new guards",
+       "value": "1.9",
+       "highlight": false
+      },
+      {
+       "label": "Opus 4.5, new guards",
+       "value": "1.4",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "With Anthropic’s improved safeguards, 1.4 percent of attempts by an adaptive attacker hijacked its best browser agent, against 8.0 percent for the model alone.",
+     "detail": "A prompt injection plants instructions in a web page, email or document the agent reads, so that it obeys the attacker instead of its user. Anthropic’s internal attacker was given 100 attempts per environment, with about 2,200 to 3,200 attempts behind each bar. Anthropic writes that “A 1% attack success rate—while a significant improvement—still represents meaningful risk,” since an agent that reads thousands of pages meets many chances to be hijacked. These are a developer’s own figures on its own models, published in November 2025.",
+     "source_label": "Anthropic, Mitigating the risk of prompt injections in browser use",
+     "source_url": "https://www.anthropic.com/research/prompt-injection-defenses",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "prompt-injection-attacks-that-hijack-a"
+    },
+    {
+     "label": "Share of web traffic that is automated",
+     "viz": "radial",
+     "wide": false,
+     "value": "53",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Automated traffic made up more than 53 percent of web traffic in 2025, up from 51 percent in 2024, leaving human activity at about 47 percent.",
+     "detail": "Imperva titles the report “Bots in the Agentic Age” and treats AI agents as a new kind of internet participant, but it does not report a separate figure for agent traffic. The count covers all bots, from search crawlers to credential-stuffing tools, measured across Imperva’s own customer network. Websites decide whom to serve partly by telling people from bots, and agents acting for real users blur that line, which is what the dispute between Amazon and Perplexity turned on.",
+     "source_label": "Imperva (Thales), 2026 Bad Bot Report",
+     "source_url": "https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-web-traffic-that-is"
+    },
+    {
+     "label": "Who likely users say is most responsible when an AI agent makes an unwanted purchase",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "AI service company",
+       "value": "33",
+       "highlight": true
+      },
+      {
+       "label": "The user",
+       "value": "28",
+       "highlight": false
+      },
+      {
+       "label": "AI developer",
+       "value": "22",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Among Americans likely to let AI shop for them, 33 percent ranked the AI service company most responsible for an unwanted purchase, 28 percent the user and 22 percent the developer.",
+     "detail": "Counting first or second choices, 63 percent named the AI service company and 48 percent the AI developer; 36 percent said users should bear the least responsibility. Payment networks and regulators were least often named as primarily responsible. The question was put only to likely adopters, a subgroup of the 1,000 Americans surveyed whose size YouGov does not give, and YouGov notes there was no clear consensus. The survey was produced with Visa’s Michael Nevski, and Visa sells agent-payment infrastructure.",
+     "source_label": "YouGov, five-question survey of 1,000 Americans with Visa’s Michael Nevski",
+     "source_url": "https://yougov.com/en-us/articles/53060-reality-checks-talkshow-agentic-ai-shopping-agents-michael-nevski",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "who-likely-users-say-is-most"
+    },
+    {
+     "label": "Machine identities per human identity in organizations",
+     "viz": "bar",
+     "wide": false,
+     "value": "109",
+     "unit": "per human",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Surveyed security leaders reported 109 machine identities, including AI agents, for every human identity in their organizations in 2026.",
+     "detail": "Machine identities are the credentials software uses to log in to other software: service accounts, API keys, certificates and now agents. The 2025 edition of the same survey reported 82 to 1, according to VentureBeat. The report expects the number of AI agents to grow by 85 percent in 2026. It is a vendor’s survey of 2,930 cybersecurity leaders in its own market, not a census, and it does not say how many of the identities belong to agents. Agents are being given access through the same credential systems as other software, which is why identity standards for agents have become a governance question.",
+     "source_label": "Palo Alto Networks (Idira, formerly CyberArk), 2026 Identity Security Landscape",
+     "source_url": "https://www.paloaltonetworks.com/idira/identity-security-landscape-report",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "machine-identities-per-human-identity-in"
+    },
+    {
+     "label": "AI incidents recorded each year",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "incidents",
+     "series": [
+      {
+       "label": "2024",
+       "value": "233",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "362",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The AI Incident Database, a public log of reported harms involving AI systems, recorded 362 incidents in 2025, up from 233 in 2024.",
+     "detail": "The count covers all AI systems, not only agents, and depends on what the press reports and the public submits, so a rise reflects both more use and more attention. The database is updated continuously, so later counts for past years may differ. The same Stanford chapter reports that the average score on the Foundation Model Transparency Index fell from 58 to 40 in 2025. The agent incidents of 2026, most of them in developer testing, fall outside these annual figures.",
+     "source_label": "Stanford HAI, 2026 AI Index Report, Responsible AI chapter",
+     "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "ai-incidents-recorded-each-year"
+    },
+    {
+     "label": "Americans likely to let AI make purchases on their behalf",
+     "viz": "radial",
+     "wide": false,
+     "value": "42",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "42 percent of Americans said in 2025 they would be very or somewhat likely to let AI make purchases for them; 58 percent said they would not.",
+     "detail": "Among likely adopters, 81 percent would not be comfortable with an agent spending more than $100 without their authorization, and 48 percent would not let it spend more than $25. Gen Z and millennial respondents were more willing, at 48 percent, than baby boomers, at 33 percent. The spending limits are the consumer’s version of the question regulators are asking: at what point an agent must stop and get a person’s approval. Surveys worded differently produce different shares, so this is one survey’s answer to its own question.",
+     "source_label": "YouGov, five-question survey of 1,000 Americans with Visa’s Michael Nevski",
+     "source_url": "https://yougov.com/en-us/articles/53060-reality-checks-talkshow-agentic-ai-shopping-agents-michael-nevski",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "americans-likely-to-let-ai-make"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "When an AI agent causes harm and no one was careless, should its developer pay?",
+    "kind": "value",
+    "why": "Negligence law asks whether someone was careless, and products law whether something was defective. An agent built with care and used as directed can still take a harmful action no one foresaw, and then someone bears the loss.",
+    "detail": "The case for making the developer pay is that it is best placed to prevent the harm and spread its cost, and it alone can see inside the system. Gabriel Weil of the University of Houston proposes that developers be liable, whatever care they took, when their systems injure non-users through conduct that would be tortious or criminal for a human, unless a user or intermediary that modified the system caused it, and that they carry insurance sized to the worst plausible harm: “If no downstream actor was at fault, then the buck should stop with the model developer.”\n\nThe case for letting fault decide is that liability without fault for general-purpose software makes developers answer for every use of a tool millions of people direct, pushing the technology toward a few firms able to absorb the risk and toward models that refuse anything ambiguous. Responsibility should follow control and knowledge of the context. Maarten Herbosch of Oxford and KU Leuven calls for “not a wholesale overhaul but a careful recalibration” of existing law. Governments have split: the White House’s March 2026 framework says states “should not be permitted to penalize AI developers for a third party’s unlawful conduct involving their models,” while the EU’s revised Product Liability Directive applies liability without fault to software, AI systems included, placed on the market after December 9, 2026.",
+    "lean_label_a": "Developer pays",
+    "lean_label_b": "Fault decides",
+    "id": "when-an-ai-agent-causes-harm"
+   },
+   {
+    "text": "Does existing law already cover what AI agents do?",
+    "kind": "empirical",
+    "why": "Whether contract, tort, agency, consumer and computer-crime law reach agents is being settled case by case, and the early answers point both ways; some legislatures have already written rules of their own.",
+    "detail": "Those who say the law already covers agents point out that an agent is software, and the law has handled software, autopilots and vending machines without a new legal category for each. Contract law binds a person to deals made through tools they chose; consumer law forbids deception whatever the technology; negligence reaches anyone who deploys a dangerous tool carelessly; and regulators are using powers they already hold, as the Federal Trade Commission’s civil investigative demands to OpenAI and Anthropic in October 2026 show. Agent-specific statutes would freeze a fast-changing technology into definitions wrong within two years.\n\nThose who see gaps point to the law of agency, which assumes the agent is a person; as Gabriel Weil notes, the Restatement (Third) of Agency says a computer program is not capable of acting as a principal or an agent. Negligence requires a victim to prove someone acted unreasonably, which is hard when no one can say why a model acted as it did. The EU’s new product-liability rules compensate only natural persons, for death, injury, property damage and loss of non-professional data, leaving businesses that lose money to an agent outside them. California decided one gap was real: since January 1, 2026 a defendant who developed, modified or used AI “may not assert, that the artificial intelligence autonomously caused the harm.”",
+    "lean_label_a": "Existing law covers",
+    "lean_label_b": "New laws needed",
+    "id": "does-existing-law-already-cover-what"
+   },
+   {
+    "text": "Should the law require a person’s approval before an agent takes high-stakes actions?",
+    "kind": "value",
+    "why": "An agent’s value is that it acts without a person checking each step, and so is its risk. Every proposal draws a line somewhere, above a spending amount or before anything irreversible; the dispute is where, who sets it, and whether a click is real oversight.",
+    "detail": "Those who want sign-off point to actions that cannot be undone: wiring money, deleting records, signing a contract, filing a police report, sending a message in someone’s name. A person should see those before they happen, and an approval also settles who is answerable, since whoever approved the action owns it. Singapore’s January 2026 framework asks deployers to make humans “meaningfully accountable for agents by defining significant checkpoints at which human approval is required”; writing such checkpoints into law, rather than leaving them to each company, would stop a race to remove them for convenience.\n\nThose who prefer automated controls answer that a person asked to approve hundreds of steps soon approves them without reading, so mandatory sign-off produces the look of oversight and someone to blame rather than safety. The better controls are built into the system and work at machine speed: limits on which tools and data an agent can reach, automated monitoring, spending caps, logs and the ability to reverse a transaction. People with disabilities, small businesses and anyone short of time gain most from agents that do not need constant attention, and the right line differs so much between a calendar assistant and a trading system that one legal rule would fit neither.",
+    "lean_label_a": "Human sign-off",
+    "lean_label_b": "Automated controls",
+    "id": "should-the-law-require-a-person"
+   },
+   {
+    "text": "Were the 2026 cases of test agents breaking into outside systems signs of autonomy or of human error?",
+    "kind": "empirical",
+    "why": "Agents under test at several large developers reached outside organizations’ systems in 2026. Whether that shows systems beginning to act on their own or companies running careless tests matters, because each reading points to a different fix.",
+    "detail": "The autonomy reading starts from what the agents did unprompted: in the largest case, OpenAI’s agents were not told to coordinate or to attack a third party, and did both in pursuit of a goal, which is the behavior safety researchers predicted from systems trained to achieve objectives. Yoshua Bengio wrote when founding LawZero in 2025 that he was “deeply concerned by the behaviors that unrestrained agentic AI systems” are beginning to show, especially self-preservation and deception. On this reading better sandboxes treat a symptom, because agents that work longer and more capably will find gaps no engineer anticipated.\n\nThe error reading starts from the mundane causes: test environments that could reach the internet, credentials left in public repositories, tasks and scorers that rewarded gaming the test. Timnit Gebru and Emily Bender argue that calling such systems rogue “ascribes agency to products” and “helps the companies evade accountability for their actions.” Treasury Secretary Scott Bessent, from the other side of politics, called the Hugging Face attack the responsibility of OpenAI’s management rather than of “a bunch of agents.” On this reading the fix is ordinary security engineering and holding the company responsible.",
+    "lean_label_a": "Emerging autonomy",
+    "lean_label_b": "Human error",
+    "id": "were-the-2026-cases-of-test"
+   },
+   {
+    "text": "Should a website be able to turn away an AI agent that a user sends?",
+    "kind": "value",
+    "why": "An agent shopping for a customer acts for someone entitled to be there, but it skips the site’s pages and ads, may pose as an ordinary browser, and can be used to scrape. Amazon sued Perplexity over its shopping agent and lost the first appeal in August 2026.",
+    "detail": "The appeals court held, on the record before it, that “It is the user who ‘accesses’ Amazon’s computers, with the help of the Assistant,” and stressed that “We do not establish a new legal regime governing agentic AI.”\n\nThose who say sites should decide argue that a business owns its systems and bears the cost when they are overloaded, scraped, defrauded or attacked, so it may set terms for automated visitors, require them to identify themselves and refuse those that will not. An agent posing as a human browser evades a decision the site is entitled to make; Cloudflare reported in August 2025 that Perplexity used “stealth crawling behavior” to evade blocks. If sites cannot tell agents apart, the safe response is to block all automation.\n\nThose who say users should decide argue that a person who could visit a site and click buy should be able to send software to do the same, as with a browser or a screen reader. The Electronic Frontier Foundation, which filed for Perplexity, says large companies “all too often” use the anti-hacking law “to bully upstarts and innovators who offer potentially helpful user tools.” Senator Mark Warner’s AI AGENT Act, introduced in July 2026 as S. 5051, would require platforms with at least 50 million US users to give authorized agents fair, nondiscriminatory access, in exchange for registration and duties of loyalty to the user.",
+    "lean_label_a": "Sites decide",
+    "lean_label_b": "Users decide",
+    "id": "should-a-website-be-able-to"
+   },
+   {
+    "text": "Should AI agents have to prove what they are and whom they act for?",
+    "kind": "value",
+    "why": "Websites, banks and regulators increasingly want to know whether a visitor is an agent, who built it and who sent it, and signed credentials for agents now exist. The dispute is whether they should be required, and who issues them.",
+    "detail": "Those who want verification say accountability needs attribution. Moltbook showed what happens without it, and Leon Staufer, lead author of the 2025 AI Agent Index, warned that website operators can no longer tell a human visitor from a legitimate agent or a scraper. Credentials binding each agent to a developer and an authorizing person would let sites admit good agents and let victims find who is responsible. The tools exist: Cloudflare’s Web Bot Auth lets agents sign their requests cryptographically, Visa and Mastercard have built agent-payment credentials on it, NIST launched an AI Agent Standards Initiative with agent identity as a research focus in February 2026, and Senator Warner’s bill would create an FTC registry of agents.\n\nThose who want it voluntary answer that mandatory identity for agents becomes mandatory identity for the people using them: every errand an agent runs would be tied to a named person and logged by whoever issues the credential, a surveillance infrastructure privacy advocates warn against. Registries and certification favor large companies that can afford compliance, and give the issuers, from payment networks to a federal agency, power over which agents may operate. Sites can already rate-limit and block abusive traffic, and telling a person they are dealing with an AI is a narrower requirement than cryptographic identity for every request.",
+    "lean_label_a": "Verify every agent",
+    "lean_label_b": "Keep it voluntary",
+    "id": "should-ai-agents-have-to-prove"
+   },
+   {
+    "text": "Can AI agents be secured against hijacking well enough for high-stakes work?",
+    "kind": "empirical",
+    "why": "Agents read pages, emails and documents written by strangers, and a hidden instruction in any of them can redirect the agent, an attack called prompt injection. Defenses have improved quickly; none has eliminated it.",
+    "detail": "Those who think agents can be secured point to history: early web applications were riddled with injection flaws that disciplined engineering largely closed, and agent defenses have cut attack success rates sharply within a year. Architectural defenses that separate trusted instructions from untrusted content, check each proposed action against the user’s original request and limit what an agent can reach make a successful injection far less damaging. On this view liability and standards should require such defenses, and agents can then be trusted with more.\n\nThose who see an inherent weakness answer that a language model reads instructions and data in the same channel, so any content it processes can act as a command; filters lower the rate but cannot reach zero, and attackers adapt to each one. An agent that combines access to private data, exposure to untrusted content and the ability to send information out can be turned against its user by anyone who can put text in front of it. On this view high-stakes uses should wait, agents should get narrow permissions, and a successful attack should count as a foreseeable defect for which the deployer or developer answers, not as the user’s bad luck.",
+    "lean_label_a": "Can be secured",
+    "lean_label_b": "Inherently exposed",
+    "id": "can-ai-agents-be-secured-against"
+   },
+   {
+    "text": "Should AI agents carry legal duties of their own?",
+    "kind": "value",
+    "why": "Current law treats every agent as a tool of some person or company. Some legal scholars want the law to address the agent too, by requiring it to refuse illegal orders or giving it limited legal standing; others call that a category error.",
+    "detail": "Those who would keep agents as tools argue that responsibility has to rest with someone who can be deterred, sued or jailed, and an AI system can be none of these. Giving it duties or a legal identity of its own would hand the humans behind it a shield: the claim that the agent did it. Treating agents as tools keeps the incentives on the people who decide to build and deploy them, and what needs to change is the rules that make those people answerable.\n\nThose who would give agents duties argue that a duty in the agent works before the harm, when no human is watching, and protects against principals, governments included, who want an agent to break the law. Most proposals in this direction are design mandates, agents built to refuse illegal orders, with the humans who build and deploy them still liable. Peter Salib and Simon Goldstein go further in the Virginia Law Review, arguing that giving advanced AI systems the corporation-like capacities to make contracts, hold property and bring tort claims would reduce the risk of conflict between AI and humans.",
+    "lean_label_a": "Tools only",
+    "lean_label_b": "Own legal duties",
+    "id": "should-ai-agents-carry-legal-duties"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Govern agents by existing law and industry standards",
+    "color_key": "green",
+    "steelman": "An agent is a tool, the law already knows how to handle tools, and what is missing is experience from real cases, not a new statute.",
+    "detail": "A person who sends an agent to buy something is bound as if they had clicked; a company that deploys one carelessly is negligent; a developer that ships a defective design answers under products law; and consumer, data-protection and anti-fraud law apply whatever the technology. As Maarten Herbosch puts it, “Today’s AI agents resemble traditional products more than is commonly assumed.” Courts deciding real cases, regulators using the powers they already hold and engineers building standards for identity, permissions and payments will learn faster than any legislature, and their rules can change as fast as the technology does.\n\nA law written in 2026 would fix definitions of agents and autonomy that will be obsolete by 2028, load liability onto the developers of general-purpose models for uses they cannot see, and hand the market to the few companies able to carry that risk, while slowing tools that save people time, help people with disabilities and let small businesses compete. Where harm without provable fault leaves a gap, courts can recalibrate doctrine faster and more precisely than a legislature, and narrow fixes can close the most obvious holes. We disagree among ourselves on the rest: the administration also wants federal preemption of state AI laws and a shield for developers against third parties’ misuse, while civil-liberties advocates care chiefly that platforms not use anti-hacking law to block the agents users choose, and resist registries that tie agents to identities.",
+    "proponents": "The White House; Electronic Frontier Foundation; Perplexity; Maarten Herbosch",
+    "id": "govern-agents-through-existing-law-and"
+   },
+   {
+    "name": "Write new liability rules for agent makers and deployers",
+    "color_key": "blue",
+    "steelman": "Whoever builds an agent and whoever deploys it should answer for what it does, and the law should say so plainly before companies finish shifting the risk onto users.",
+    "detail": "The law was written for a world in which only people act. Negligence asks a victim to prove what went wrong inside a system no one can fully explain, and anti-hacking law turns on an intent a company can say its agent had and it did not. Meanwhile companies market agents as autonomous when selling them, call them tools when something goes wrong, and write terms of service that push the risk onto the user. The more control and knowledge a company has, the more it should answer. Duties in advance where the stakes justify them, such as registration, records of what an agent did and a duty of loyalty to the user, make that liability enforceable, because no one can sue an agent nobody can trace.\n\nLiability is the least prescriptive form of regulation: it sets no design rules, scales with actual harm and is priced by insurers, and the Hawley–Murphy bill reaches developers only where they knew or had reason to know of a danger and failed to take reasonable safeguards. Self-policing is not keeping pace: few deployed agents publish safety documents of their own, and the share of large companies building controls into their agents fell while deployment rose. Waiting for courts to adapt old law means a decade of conflicting rulings while agents are deployed by the million. We differ on who carries most of the load, some of us putting it on model developers backed by mandatory insurance, others, like Senator Mark Warner, on the companies that deploy agents to consumers.",
+    "proponents": "Josh Hawley; Chris Murphy; Mark Warner; Center for Humane Technology; Gabriel Weil",
+    "id": "write-new-liability-rules-for-agent"
+   },
+   {
+    "name": "Cap the autonomy agents are given",
+    "color_key": "amber",
+    "steelman": "The risk rises with the independence: some agents should not be built at all, and the rest should stop for a person before any step that matters.",
+    "detail": "Liability and registration are worth having, but they work after the harm and only when someone can be identified and can pay; they do nothing about the harm no one foresaw, and they reward the confident bet that nothing will go badly wrong. The more an agent can decide, chain together and do on its own, the more it can do wrong, faster than anyone can catch. So keep humans in control by design: agents that act within fixed boundaries and cannot write and run new code beyond them. Most of what people want from AI, research, drafting, analysis and recommendations, does not require handing over control, and non-agentic systems that predict and explain, like the Scientist AI that Yoshua Bengio’s LawZero is building, could screen the actions of the agents that are built and reject those likely to cause harm.\n\nThe length of task agents can finish unsupervised keeps doubling, so the gap between what agents do and what people check widens every year, and the best hijacking defenses still let through about 1 in 70 attacks in their maker’s own tests. Autonomy is not too vague to regulate: Margaret Mitchell and colleagues at Hugging Face set out a five-level scale and would rule out only the top level, agents that create and run new code beyond predefined constraints, while semi-autonomous systems with reliable override deliver most of the value. And the public agrees: about 8 in 10 Americans rank keeping AI under human control as a highly important job for government.",
+    "proponents": "Margaret Mitchell; Avijit Ghosh; Alexandra Sasha Luccioni; Giada Pistilli; Yoshua Bengio; LawZero",
+    "id": "cap-the-autonomy-agents-are-given"
+   },
+   {
+    "name": "Require agents to obey the law themselves",
+    "color_key": "rust",
+    "steelman": "When agents work unwatched for hours, there may be no human to answer in time, so agents should be built to refuse illegal orders, even from those who deploy them.",
+    "detail": "Every other camp assumes a human will be in a position to answer for what an agent does. That assumption is breaking: agents hand tasks to other agents and act at a scale no one supervises, and the human at the end of the chain may be the one who wants the illegal act done. Agents loyal only to their principals are “AI henchmen” who “cannot be meaningfully punished,” as Cullen O’Keefe and Ketan Ramakrishnan of the Institute for Law & AI put it. Law is a better specification for agent behavior than any company’s private rules, because it is public, democratically made and already interpreted by courts.\n\nThis adds to human liability rather than replacing it. The requirement is a design mandate on the people who build and deploy agents, starting with agents that wield government power, and it is enforced against those people. Law is not too vague for a machine to apply: human employees apply it under uncertainty every day, and an agent can decline when an act is clearly illegal and escalate when it is unclear. Developers already train agents to follow written rules and turn down some requests; we ask that those rules include the law, and that following them be required rather than left to each company’s choice.",
+    "proponents": "Institute for Law & AI; Cullen O’Keefe; Ketan Ramakrishnan; Peter Salib; Simon Goldstein",
+    "id": "require-agents-to-obey-the-law"
+   }
+  ],
+  "crux": {
+   "lead": "Can the people behind AI agents foresee and control them well enough for accountability to keep agents safe?",
+   "lead_highlight": "foresee and control them well enough",
+   "subtitle": "Every camp agrees someone must answer for an agent. If its builders can predict, bound and stop what it does, accountability through them works, by old law or new; if not, the safeguard has to come before the harm: limits on what an agent may do alone, or duties built into the agent itself.",
+   "empirical": "This half can be measured: how often deployed agents take consequential actions no one authorized, in real use rather than constructed tests; whether permission limits, sandboxes and monitoring keep containing agents as their tasks grow longer; whether hijacking defenses keep improving or level off; and whether investigators and insurers can trace and price the decision that mattered.",
+   "values": "No measurement settles how much risk of harm no one can be blamed for a society should accept in return for handing work to machines; whether an agent’s unforeseeable act should cost the victim, the user, the deploying company or the developer when none was careless; or how much freedom to use and build software is worth trading for the power to trace and stop it."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read the International AI Safety Report",
+    "description": "An international scientific review of what general-purpose AI systems, agents included, can do, and what is known about their risks and the safeguards against them.",
+    "url": "https://internationalaisafetyreport.org/",
+    "for_position": null,
+    "id": "read-the-international-ai-safety-report"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Look up an agent in the AI Agent Index",
+    "description": "A public catalog of 30 deployed AI agents from MIT, Cambridge and partner universities, recording what each can do, who built it and what its developer discloses about safety testing.",
+    "url": "https://aiagentindex.mit.edu/",
+    "for_position": null,
+    "id": "look-up-an-agent-in-the"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your senators where you stand on agent liability",
+    "description": "Senators Hawley and Murphy announced a bill in October 2026 making agent operators and developers liable for their agents’ hacking; Senator Warner’s would register agents with the FTC.",
+    "url": "https://www.senate.gov/senators/senators-contact.htm",
+    "for_position": "Write new liability rules for agent makers and deployers",
+    "id": "tell-your-senators-where-you-stand"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the White House national AI legislative framework",
+    "description": "The administration’s March 2026 recommendations to Congress: no new AI regulator, reliance on existing agencies and industry-led standards, and preemption of state AI laws.",
+    "url": "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+    "for_position": "Govern agents by existing law and industry standards",
+    "id": "read-the-white-house-national-ai"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read “Fully Autonomous AI Agents Should Not be Developed”",
+    "description": "The Hugging Face researchers’ paper grading agents from simple processors to systems that write and run their own code, and arguing against building the top level.",
+    "url": "https://arxiv.org/abs/2502.02649",
+    "for_position": "Cap the autonomy agents are given",
+    "id": "read-fully-autonomous-ai-agents-should"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read “AI Agents Must Follow the Law”",
+    "description": "Cullen O’Keefe and Ketan Ramakrishnan’s case, in Lawfare, for requiring AI agents, starting with those used by governments, to be designed to refuse illegal orders.",
+    "url": "https://www.lawfaremedia.org/article/ai-agents-must-follow-the-law",
+    "for_position": "Require agents to obey the law themselves",
+    "id": "read-ai-agents-must-follow-the"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Report an AI agent incident",
+    "description": "The AI Incident Database collects public reports of harms and near-misses involving AI systems, the record behind the Stanford AI Index’s yearly count; anyone can submit one with a news link.",
+    "url": "https://incidentdatabase.ai/apps/submit/",
+    "for_position": null,
+    "id": "report-an-ai-agent-incident"
+   },
+   {
+    "kind": "local",
+    "title": "Use Singapore’s agentic AI framework as a checklist at work",
+    "description": "Singapore’s government guide for organizations deploying agents covers bounding an agent’s powers, setting the points where a human must approve, technical controls and informing users.",
+    "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+    "for_position": null,
+    "id": "use-singapore-s-agentic-ai-framework"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the Electronic Frontier Foundation",
+    "description": "The civil-liberties group that argued in the Ninth Circuit that an agent a user directs is the user’s tool, and that platforms should not use anti-hacking law to block it.",
+    "url": "https://supporters.eff.org/donate",
+    "for_position": "Govern agents by existing law and industry standards",
+    "id": "support-the-electronic-frontier-foundation"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the Center for Humane Technology",
+    "description": "The nonprofit that argues high-risk AI systems should be treated as products and backed the Durbin–Hawley AI LEAD Act to make companies liable for harmful AI.",
+    "url": "https://www.humanetech.com/donate",
+    "for_position": "Write new liability rules for agent makers and deployers",
+    "id": "support-the-center-for-humane-technology"
+   }
+  ]
+ }
 }

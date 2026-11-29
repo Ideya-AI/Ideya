@@ -1,12 +1,14 @@
 {
  "slug": "land-sparing-vs-sharing",
  "title": "How to Farm",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-28T03:06:07+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "High-yield farming on a small footprint versus wildlife-friendly and regenerative farming across more land.",
  "primary_category": "food-land",
+ "icon": "tractor",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large farm tractor in clean side profile as the dominant focal mass, filled, working a field of curved crop rows on the crest of a broad gently rounded hill; just behind it a medium woodland of three or four round-crowned broadleaf trees, the tractor's big rear wheel overlapping the trunk of the nearest tree; a low hedgerow with a few small wildflowers runs along the field's edge between crops and trees; a small songbird flying above the trees; a winding farm track runs from the near field across the whole hill and into the wood, as the connective element.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #7d8a4e, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: skulls, dead animals, cracked dry earth, smokestacks, pesticide sprayers or spray clouds, chainsaws or felled stumps, bulldozers, dollar signs, price tags, scales or balances, a tug of war, protest signs, fists, globes, conifer forest stands, a symmetric left-right split, a dividing wall down the middle",
  "categories": [
   "climate-energy",
   "economy"
@@ -15,5 +17,655 @@
   "protected-areas-30x30",
   "meat-livestock-climate",
   "gm-crops"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Grow food on the least land and leave the rest wild, or farm gently across more of it? Whether higher yields really spare land is the central argument.",
+   "scope_covered": "High-yield land sparing against wildlife-friendly, organic, agroecological and regenerative farming: yields, species, the spread of farmland, pollution and who decides.",
+   "scope_excluded": "Protected-area targets and the rights of people inside them, diet change as a climate strategy, and GM crop safety, except where each bears on how much land farming needs.",
+   "why_now": "On September 30, 2026 the US Department of Agriculture raised its Regenerative Pilot Program, which pays farmers for whole-farm regenerative plans, to $1 billion for fiscal 2027, after its first year drew more than 5,100 contracts and more than $851 million obligated.",
+   "why_now_source_label": "DTN",
+   "why_now_source_url": "https://www.dtnpf.com/agriculture/web/AG/news/article/2026/09/30/usda-boosts-regenerative-ag-pilot"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Share of the world’s habitable land used for farming",
+     "viz": "radial",
+     "wide": false,
+     "value": "44",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Agriculture uses 44 percent of the world’s habitable land, about 48 million square kilometers, for crops and livestock.",
+     "detail": "Our World in Data counts as habitable all land that is not glacier, barren land or rock; forests cover most of the rest, and cities and built-up land about 1 percent. Measured against all land, deserts and ice included, FAO puts agricultural land at 4.8 billion hectares in 2023, more than a third of the world’s land area: 1.6 billion hectares of cropland and 3.2 billion of permanent meadows and pastures (FAO, Land statistics 2001–2023, 2025). Between 2001 and 2023, on FAO’s figures, cropland grew by about 80 million hectares while meadows and pastures shrank by about 150 million. At this scale, small changes in yields or diets move areas the size of continents.",
+     "source_label": "Our World in Data, “Global land for agriculture”",
+     "source_url": "https://ourworldindata.org/global-land-for-agriculture",
+     "source_published": "FAO data, latest year",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-the-world-s-habitable"
+    },
+    {
+     "label": "Land spared by cereal yield gains since 1961",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million ha",
+     "series": [
+      {
+       "label": "Extra at 1961 yields",
+       "value": "1570",
+       "highlight": true
+      },
+      {
+       "label": "Actually farmed",
+       "value": "745",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Growing the 2024 cereal harvest at 1961 yields would take about 1.57 billion more hectares than the 745 million used; studies that count price effects find far less spared.",
+     "detail": "The figure is a counterfactual: it divides each year’s cereal production by the 1961 yield and subtracts the area actually farmed. It assumes the same harvest would have been grown without the yield gains, which critics of the sparing argument reject: higher yields also lowered food prices and raised demand, so with lower yields people would likely have produced and eaten less, and some would have gone hungry. Stevenson and others (PNAS, 2013) estimated that crop area in 2004 would have been 18 to 27 million hectares larger without improved crop varieties since 1965, which they call support for the “Borlaug hypothesis” but of “much smaller magnitude than Borlaug proposed.” Hertel, Ramankutty and Baldos (PNAS, 2014) found the Green Revolution in Asia, Latin America and the Middle East “unambiguously land and emissions sparing.” Across all crops, Our World in Data puts land spared in 2024 at about 1.81 billion hectares against 1.08 billion farmed, on the same method.",
+     "source_label": "Our World in Data, “Land spared by cereal yield gains,” from FAO",
+     "source_url": "https://ourworldindata.org/grapher/cereal-land-spared",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "land-spared-by-cereal-yield-gains"
+    },
+    {
+     "label": "How much lower organic yields are than conventional",
+     "viz": "range",
+     "wide": false,
+     "value": "19.2",
+     "unit": "% lower",
+     "series": [],
+     "range_min": "0 no gap",
+     "range_max": "34 widest estimate",
+     "note": "Across 115 studies, organic yields averaged 19.2 percent below conventional ones; other estimates run from 5 to 34 percent, by crop and practice.",
+     "detail": "The average carries a margin of plus or minus 3.7 percent. Ponisio and others found the gap narrowed to 9 percent, plus or minus 4, where organic farms used multi-cropping and to 8 percent, plus or minus 5, with crop rotations, practices that diversify the farm. Seufert, Ramankutty and Foley (Nature, 2012) found gaps from 5 percent for rain-fed legumes and perennials on weak-acidic to weak-alkaline soils, to 13 percent under best organic practices, to 34 percent when the most comparable systems were compared. Gaps are generally larger for cereals than for legumes. The size of the gap matters because land sparing’s advantage depends on it: the larger the gap, the more extra land a lower-yield system needs to grow the same food.",
+     "source_label": "Ponisio and others, Proceedings of the Royal Society B",
+     "source_url": "https://royalsocietypublishing.org/doi/10.1098/rspb.2014.1396",
+     "source_published": "2015",
+     "source_accessed": "2026-11-27",
+     "id": "how-much-lower-organic-yields-are"
+    },
+    {
+     "label": "Cropland expansion worldwide, 2003–2019",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million ha",
+     "series": [
+      {
+       "label": "Gross gain, world",
+       "value": "218",
+       "highlight": false
+      },
+      {
+       "label": "Net gain, world",
+       "value": "102",
+       "highlight": true
+      },
+      {
+       "label": "Net gain, Africa",
+       "value": "53",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Satellite mapping finds a net 102 million hectares of cropland added from 2003 to 2019, more than half in Africa; FAO’s country reports show a smaller rise.",
+     "detail": "Potapov and others (Nature Food, 2022) mapped cropland from Landsat imagery and found expansion accelerating after 2003. Gross expansion was about twice the net figure because some cropland was abandoned elsewhere, and nearly half of it directly replaced natural ecosystems. In Africa cropland grew by 34 percent, and 79 percent of the gross gain there came at the expense of natural vegetation. The satellite figure, a net gain of about 9 percent of 2003 cropland according to the paper, is larger than the 5 percent gain FAO’s country-reported statistics show for 2001 to 2023, a gap that reflects different definitions and methods. The expansion came during a period of rising yields, which the two sides read differently: as proof that yields alone do not spare land, or as the cost of yields that stayed low where farmland spread.",
+     "source_label": "World Resources Institute, reporting Potapov and others, Nature Food",
+     "source_url": "https://www.wri.org/insights/cropland-expansion-impacts-people-planet",
+     "source_published": "2003–2019",
+     "source_accessed": "2026-11-27",
+     "id": "cropland-expansion-worldwide-2003-2019"
+    },
+    {
+     "label": "Share of global deforestation driven by farming",
+     "viz": "radial",
+     "wide": false,
+     "value": "88",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "FAO’s satellite survey attributes almost 90 percent of deforestation from 2000 to 2018 to farming: about half to cropland, almost 40 percent to grazing.",
+     "detail": "The survey’s leaflet gives the exact shares, 49.6 percent for cropland expansion and 38.46 percent for livestock grazing, which together come to about 88 percent (FAO, FRA 2020 Remote Sensing Survey). It used sample-based visual interpretation of satellite images, a different method from the country reports behind FAO’s headline deforestation rates. Both sides cite the figure: those who favor sparing as the cost of low-yield expansion, and those who favor sharing as evidence that yield gains so far have not stopped farmland spreading into forest.",
+     "source_label": "FAO, “COP26: Agricultural expansion drives almost 90 percent of global deforestation”",
+     "source_url": "https://www.fao.org/newsroom/detail/cop26-agricultural-expansion-drives-almost-90-percent-of-global-deforestation/en",
+     "source_published": "2000–2018",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-global-deforestation-driven-by"
+    },
+    {
+     "label": "Extra species on organic farms",
+     "viz": "bar",
+     "wide": false,
+     "value": "30",
+     "unit": "% more",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Organic farms host on average about 30 percent more species than conventional farms, across 94 studies.",
+     "detail": "Tuck and others pooled 184 observations from studies spanning 30 years. The effect was larger in intensively farmed landscapes, where organic fields stand out against simplified surroundings, and was consistent for plants, insects and birds, but the studies were concentrated in northern and western Europe and North America. Land-sparing researchers accept that organic fields hold more species per hectare but argue that the species gained are mostly common, widespread ones, and that the comparison that matters is per unit of food, counting the extra land a lower-yield system needs (Phalan and others, Science, 2011).",
+     "source_label": "Tuck and others, Journal of Applied Ecology",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/25653457/",
+     "source_published": "2014",
+     "source_accessed": "2026-11-27",
+     "id": "extra-species-on-organic-farms"
+    },
+    {
+     "label": "Threatened species with farming among their listed threats",
+     "viz": "radial",
+     "wide": false,
+     "value": "86",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Agriculture is a listed threat to about 24,000 of the 28,000 species the IUCN had assessed as at risk of extinction, about 86 percent.",
+     "detail": "The share is calculated from the counts in Chatham House’s report, published with the UN Environment Programme and Compassion in World Farming. The IUCN Red List records several threats per species, so the figure does not mean farming is the main threat to each one, only that it is among those listed. The report treats farming as the leading driver of biodiversity loss through land conversion. It notes that “a large number of studies have now shown that in principle land-sparing can be more effective for biodiversity conservation,” and asks: “Who will determine what land is shared and what is spared?”",
+     "source_label": "Chatham House, Benton and others, Food System Impacts on Biodiversity Loss",
+     "source_url": "https://www.unccd.int/sites/default/files/library/1664_2021-02-03-food-system-biodiversity-loss-benton-et-al_0.pdf",
+     "source_published": "2021",
+     "source_accessed": "2026-11-27",
+     "id": "threatened-species-with-farming-among-their"
+    },
+    {
+     "label": "Livestock’s share of farmland against its share of food",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Farmland used",
+       "value": "80",
+       "highlight": true
+      },
+      {
+       "label": "Protein supplied",
+       "value": "38",
+       "highlight": false
+      },
+      {
+       "label": "Calories supplied",
+       "value": "17",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Livestock uses about 80 percent of the world’s agricultural land, while meat, dairy and farmed fish supply 17 percent of its calories and 38 percent of its protein.",
+     "detail": "The farmland share counts grazing land plus cropland grown for animal feed, combining FAO land data with the feed and grazing shares estimated by Poore and Nemecek (2018). Chatham House’s 2021 report gives a similar figure, that animal farming “now occupies 78 per cent of agricultural land globally.” Much grazing land is too dry, steep or poor to crop, so the figure does not translate one for one into land that could grow crops instead. The gap between land and food is why almost every camp in this debate says diet matters; diet change as a strategy in its own right has its own page, Meat & Alternatives.",
+     "source_label": "Our World in Data, “Global land for agriculture”",
+     "source_url": "https://ourworldindata.org/global-land-for-agriculture",
+     "source_published": "FAO data, latest year",
+     "source_accessed": "2026-11-27",
+     "id": "livestock-s-share-of-farmland-against"
+    },
+    {
+     "label": "Extra farmland needed by 2050 on current trends",
+     "viz": "bar",
+     "wide": false,
+     "value": "593",
+     "unit": "million ha",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The World Resources Institute projects that, on current trends, 2050 food demand would need 593 million more hectares of farmland than in 2010; other studies differ.",
+     "detail": "That is an area nearly twice the size of India. WRI pairs this land gap with a 56 percent “food gap” between crop calories produced in 2010 and those needed in 2050, and an 11-gigaton greenhouse gas mitigation gap. The figure is a projection resting on assumptions about population, diets and yield growth, and other studies project smaller or larger needs. WRI’s proposed menu combines slowing demand growth through less waste, changed diets and fewer biofuels, raising production “without expanding agricultural land area via yield gains,” and protecting and restoring natural ecosystems. Searchinger and others (Nature, 2018) put land-use change and agricultural production at about 20 to 25 percent of global greenhouse gas emissions and project food demand to grow by more than 50 percent by 2050.",
+     "source_label": "World Resources Institute, Creating a Sustainable Food Future",
+     "source_url": "https://www.wri.org/news/release-new-research-outlines-5-course-menu-solutions-achieve-sustainable-food-future",
+     "source_published": "2019",
+     "source_accessed": "2026-11-27",
+     "id": "extra-farmland-needed-by-2050-on"
+    },
+    {
+     "label": "Decline in common bird populations in the EU, 1990–2023",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% decline",
+     "series": [
+      {
+       "label": "Farmland birds",
+       "value": "42",
+       "highlight": true
+      },
+      {
+       "label": "All common birds",
+       "value": "15",
+       "highlight": false
+      },
+      {
+       "label": "Forest birds",
+       "value": "4.5",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Common farmland birds in 26 EU countries declined 42 percent from 1990 to 2023, against 15 percent for all common birds and 4.5 percent for forest birds.",
+     "detail": "The index follows 39 farmland species, 34 forest species and 168 common species in all, from the Pan-European Common Bird Monitoring Scheme. The European Environment Agency names agricultural intensification, especially pesticide and fertilizer use, as the main pressure behind the farmland decline. That reading rests on Rigal and others (PNAS, 2023), who analyzed 170 common bird species at more than 20,000 sites in 28 European countries over 37 years and found agricultural intensification “the main pressure for most bird population declines, especially for invertebrate feeders.” Those who favor land sharing take this as the cost of intensive farming; those who favor sparing reply that these are species adapted to farmland, which targeted measures can protect, and that high-yield farming elsewhere is what keeps forest birds and rarer species in habitat at all.",
+     "source_label": "European Environment Agency, “Common bird index in Europe”",
+     "source_url": "https://www.eea.europa.eu/en/analysis/indicators/common-bird-index-in-europe",
+     "source_published": "1990–2023",
+     "source_accessed": "2026-11-27",
+     "id": "decline-in-common-bird-populations-in"
+    },
+    {
+     "label": "People facing hunger worldwide",
+     "viz": "bar",
+     "wide": false,
+     "value": "673",
+     "unit": "million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 673 million people, 8.2 percent of the world’s population, experienced hunger in 2024.",
+     "detail": "The estimate has a range of 638 to 720 million. The report projects 512 million people still chronically undernourished in 2030, most of them in Africa, where hunger is rising. What the number implies for farming is disputed: agroecologists and food-sovereignty movements argue that hunger today is driven mainly by poverty, conflict, prices and distribution rather than a global shortage of calories, so producing more does not solve it; intensification advocates reply that yields in the poorest regions remain low and that local supply and food prices still depend on them.",
+     "source_label": "FAO, IFAD, UNICEF, WFP and WHO, The State of Food Security and Nutrition in the World 2025",
+     "source_url": "https://www.who.int/news/item/28-07-2025-global-hunger-declines-but-rises-in-africa-and-western-asia-un-report",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "people-facing-hunger-worldwide"
+    },
+    {
+     "label": "World average cereal yield",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "t/ha",
+     "series": [
+      {
+       "label": "1961",
+       "value": "1.35",
+       "highlight": false
+      },
+      {
+       "label": "1980",
+       "value": "2.16",
+       "highlight": false
+      },
+      {
+       "label": "2000",
+       "value": "3.06",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "4.21",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The world’s average cereal harvest per hectare has roughly tripled since 1961, from 1.35 to 4.21 tonnes in 2024.",
+     "detail": "Improved varieties, synthetic fertilizer, irrigation and pesticides, the Green Revolution package that began in the 1960s, are the core of the land-sparing case: more food per hectare means less land for a given harvest. The pace has slowed, from gains of about 0.4 to 0.6 tonnes per decade before 1990 to about 0.3 per decade after 2000, and the average rose only from 4.11 to 4.21 tonnes between 2020 and 2024; whether yields can keep rising fast enough, and sustainably, is part of the dispute. Averages hide large gaps: cereal yields in much of sub-Saharan Africa remain far below the world average, which is where advocates of intensification see the largest potential to spare land, and where agroecologists argue lower-input methods suit poor farmers better.",
+     "source_label": "Our World in Data, “Cereal yield,” from FAO",
+     "source_url": "https://ourworldindata.org/grapher/cereal-yield",
+     "source_published": "1961–2024",
+     "source_accessed": "2026-11-27",
+     "id": "world-average-cereal-yield"
+    },
+    {
+     "label": "Tropical primary rainforest lost in 2025",
+     "viz": "bar",
+     "wide": false,
+     "value": "4.3",
+     "unit": "million ha",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The tropics lost 4.3 million hectares of primary rainforest in 2025, 36 percent less than in the record year of 2024.",
+     "detail": "Global Forest Watch counts tree cover loss inside humid tropical primary forest from satellite data; the 2025 figure is 10.6 million acres. Total tree cover loss worldwide was 25.5 million hectares in 2025, with fire accounting for 42 percent, and the release says that “agricultural expansion remains the leading driver of tree cover loss overall.” Because the satellite measure counts any loss of tree cover, including fire and temporary clearing, it is not comparable with FAO’s land-use-based deforestation figures.",
+     "source_label": "World Resources Institute and University of Maryland, Global Forest Watch",
+     "source_url": "https://www.wri.org/news/release-tropical-rainforest-loss-drops-36-2025-fires-threaten-global-progress",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "tropical-primary-rainforest-lost-in-2025"
+    },
+    {
+     "label": "World cereal production, population and cereal land since 1961",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "× 1961",
+     "series": [
+      {
+       "label": "Cereal production",
+       "value": "3.6",
+       "highlight": true
+      },
+      {
+       "label": "Population",
+       "value": "2.6",
+       "highlight": false
+      },
+      {
+       "label": "Cereal land",
+       "value": "1.15",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "World cereal production rose about 3.6 times from 1961 to 2024, and population 2.6 times to 2023, while land under cereals grew about 15 percent.",
+     "detail": "In absolute terms production went from 877 million to 3,133 million tonnes and cereal land from 648 million to 745 million hectares, while population rose from 3.06 billion to 8.09 billion. That is the headline fact behind the claim that intensification has spared land. Cereal land did not fall, though: it rose to about 717 million hectares by 1980, dipped to 673 million in 2000 and climbed again. Rudel and others, using FAO data on ten crops for 1970 to 2005 (PNAS, 2009), found that “paired increases in yields and declines in cropland occurred infrequently,” except in countries with grain imports and conservation set-aside programs, and concluded that sparing “cannot be assumed without explicit policy intervention.”",
+     "source_label": "Our World in Data, “Change in cereal production, yield, land use and population,” from FAO and UN data",
+     "source_url": "https://ourworldindata.org/grapher/index-of-cereal-production-yield-and-land-use",
+     "source_published": "1961–2024",
+     "source_accessed": "2026-11-27",
+     "id": "world-cereal-production-population-and-cereal"
+    },
+    {
+     "label": "Organic farmland in the EU against the 2030 target",
+     "viz": "range",
+     "wide": false,
+     "value": "10.9",
+     "unit": "%",
+     "series": [],
+     "range_min": "0",
+     "range_max": "25 target",
+     "note": "Organic farming covered 10.9 percent of EU farmland in 2024, less than halfway to the target of at least 25 percent by 2030; FiBL’s count is 11.1.",
+     "detail": "The European Environment Agency says reaching the target would take growth of 14.84 percent a year from 2024 to 2030, more than double the 5.27 percent a year achieved since 2012, when the share was 5.9 percent; at that pace the target would be reached only by 2041. The target was set in the 2020 Farm to Fork Strategy and repeated in the EU Biodiversity Strategy for 2030. FiBL, which compiles world organic statistics on its own basis, puts the EU share at 11.1 percent, or 18.1 million hectares, and the share for all of Europe, Russia and Ukraine included, at 3.9 percent (FiBL and AMI, 2026).",
+     "source_label": "European Environment Agency, “Agricultural area used for organic farming”",
+     "source_url": "https://www.eea.europa.eu/en/analysis/indicators/agricultural-area-used-for-organic",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "organic-farmland-in-the-eu-against"
+    },
+    {
+     "label": "Small farms’ share of farms, food and farmland",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Farms",
+       "value": "84",
+       "highlight": true
+      },
+      {
+       "label": "Food produced",
+       "value": "35",
+       "highlight": false
+      },
+      {
+       "label": "Farmland",
+       "value": "12",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Farms under 2 hectares are five of every six farms in the world, operate about 12 percent of farmland and grow roughly 35 percent of the food, by FAO’s estimate; others put it higher.",
+     "detail": "The 84 percent is FAO’s “five of every six” expressed as a percentage, from estimates by Lowder, Sánchez and Bertini (World Development, 2021). The same release says the largest 1 percent of farms operate more than 70 percent of the world’s farmland, much of it pasture, and that family farms of all sizes, more than 608 million, operate 70 to 80 percent of it. The figures cut two ways: small farms grow more food per hectare than their land share suggests, which agroecologists and peasant movements cite, while intensification advocates note that many smallholders’ yields are far below what their land could produce. A widely quoted claim that small-scale peasant farmers feed 70 percent of the world, from the ETC Group (Who Will Feed Us?, 2017), rests on different definitions and data.",
+     "source_label": "FAO, “Small family farmers produce a third of the world’s food”",
+     "source_url": "https://www.fao.org/newsroom/detail/small-family-farmers-produce-a-third-of-the-world-s-food/en",
+     "source_published": "2021",
+     "source_accessed": "2026-11-27",
+     "id": "small-farms-share-of-farms-food"
+    },
+    {
+     "label": "Share of world farmland that is certified organic",
+     "viz": "radial",
+     "wide": false,
+     "value": "2.1",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 99 million hectares were farmed organically in 2024, roughly 2 percent of the world’s agricultural land.",
+     "detail": "The share is calculated from FiBL’s area, 98.9 million hectares, and FAO’s total for world agricultural land in 2023. More than half the organic area, 53.0 million hectares, is in Australia, most of it extensive grazing land. There were 4.8 million organic producers, and retail sales reached €145.0 billion, led by the United States at €60.4 billion, then Germany and China. Certified organic is only one form of wildlife-friendly farming; agroecological, regenerative, agroforestry and traditional systems without certification are not counted, and no comparable global statistic exists for them.",
+     "source_label": "FiBL and IFOAM – Organics International, The World of Organic Agriculture 2026",
+     "source_url": "https://www.fibl.org/fileadmin/documents/en/news/2026/MR-WORLD-2026-02-10-ENGLISH-final.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-world-farmland-that-is"
+    },
+    {
+     "label": "Annual forest loss worldwide",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million ha",
+     "series": [
+      {
+       "label": "Gross, 1990–2000",
+       "value": "17.6",
+       "highlight": false
+      },
+      {
+       "label": "Gross, 2015–2025",
+       "value": "10.9",
+       "highlight": true
+      },
+      {
+       "label": "Net, 1990–2000",
+       "value": "10.7",
+       "highlight": false
+      },
+      {
+       "label": "Net, 2015–2025",
+       "value": "4.12",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The world cleared about 10.9 million hectares of forest a year in 2015–2025, down from 17.6 million a year in the 1990s.",
+     "detail": "Net forest loss, which subtracts regrowth and planting, fell from 10.7 million hectares a year in the 1990s to 4.12 million in 2015–2025. Forests covered 4.14 billion hectares, 32 percent of the world’s land, in 2025. Gross and net figures answer different questions: a new plantation in one place counts against net loss but does not restore old-growth forest cleared in another. The fall in net loss partly reflects forest expansion in temperate and boreal countries where farmland has been abandoned or replanted, the pattern the forest-transition model describes.",
+     "source_label": "FAO, Global Forest Resources Assessment 2025",
+     "source_url": "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en",
+     "source_published": "1990–2025",
+     "source_accessed": "2026-11-27",
+     "id": "annual-forest-loss-worldwide"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Do higher yields spare land for nature, or make farming more profitable and pull in more land?",
+    "kind": "empirical",
+    "why": "Sparing depends on more food per hectare meaning fewer hectares farmed. That holds if demand is fixed; if higher yields cut prices or raise profits, demand and clearing can grow instead.",
+    "detail": "The case that yields spare land starts from the global record: cereal harvests have grown far faster than the area sown, and studies that model price and demand effects still find the Green Revolution saved land, if less than simple arithmetic implies. Where farmland keeps spreading, this side argues, it is because yields there are low, as across much of sub-Saharan Africa, not because they are high.\n\nThe case that yields drive expansion looks at the frontier rather than the average. Soybean and oil-palm booms in Brazil, Indonesia and Malaysia show how a more profitable, higher-yielding crop raises the return on each newly cleared hectare. Hertel, Ramankutty and Baldos (PNAS, 2014), whose work supports sparing in Asia and Latin America, found that an African Green Revolution’s effect on global land use would be “potentially ambiguous,” because cheaper food can raise demand and production elsewhere through world markets. Both sides agree the outcome depends on scale, crop and governance; they disagree about which conditions are typical where forests are still being cleared.",
+    "lean_label_a": "Yields spare land",
+    "lean_label_b": "Yields pull in land",
+    "id": "do-higher-yields-spare-land-for"
+   },
+   {
+    "text": "For the same food, do more species survive with intensive farms and wild land, or gentler farms on more land?",
+    "kind": "empirical",
+    "why": "Both sides accept that wildlife-friendly farms hold more species per hectare. They dispute the comparison that counts: per hectare or per tonne of food, which species are counted, and whether studies from a few regions generalize.",
+    "detail": "Sparing researchers survey species across a range of farming intensities and ask which arrangement keeps the largest populations for a fixed amount of food. Phalan and others (Science, 2011) found most species did better under sparing in Ghana and India, and a Cambridge-led review by Balmford and colleagues (Philosophical Transactions B, 2025) reports that across almost 2,000 species on five continents, high-yield sparing “consistently outperforms land sharing, particularly for species of highest conservation concern.” Most species, they conclude, and the rarest above all, need intact habitat and cannot persist even in gentle farmland.\n\nSharing researchers answer that these are static snapshots of a few landscapes, often comparing today’s wildlife-friendly farms with an idealized high-yield one. Species persist by moving among habitat patches, so the farmed matrix decides whether populations in reserves survive over decades; Perfecto and Vandermeer (PNAS, 2010) call it “integral” to conservation. Beillouin and others (Philosophical Transactions B, 2025) reply that the sparing evidence focuses on yields and neglects farm biodiversity, leakage and whether spared land is really protected. Pollinators, soil life and natural pest enemies live in the farmed landscape, and animal pollination alone accounts for 5 to 8 percent of global crop production (IPBES, 2016).",
+    "lean_label_a": "Sparing saves more",
+    "lean_label_b": "Sharing saves more",
+    "id": "for-the-same-food-do-more"
+   },
+   {
+    "text": "Can organic, agroecological and regenerative farming feed a growing world without much more land?",
+    "kind": "empirical",
+    "why": "Organic yields run lower on average, but the gap varies widely by crop and practice, and how much food the world needs depends on diets, waste and biofuels as much as on population.",
+    "detail": "Those who doubt it note that the gaps are largest for the cereals that supply most calories, and that organic systems need nitrogen from manure or legumes, which take land of their own. Scaled up, even modest gaps would mean tens or hundreds of millions of extra hectares on top of the land a growing population already needs. They point to Sri Lanka, whose 2021 ban on chemical fertilizers brought severe losses in rice and plantation crops and food insecurity before it was lifted that November (Drechsel and others, Food Security, 2025).\n\nThose who think it can argue that the gap narrows sharply with rotations and multi-cropping, which suggests it reflects how little organic methods have been researched rather than a fixed ceiling. They add that the world already produces more calories than its people need, so cutting waste and grain-fed meat would free far more land than a yield gap consumes, and that an overnight ban with no support for farmers shows how not to transition, not whether a planned one can work. Modeling cited by the Soil Association suggests “an agroecological farming transition could feed a growing population a healthy diet.”",
+    "lean_label_a": "Needs more land",
+    "lean_label_b": "Can feed the world",
+    "id": "can-organic-agroecological-and-regenerative-farming"
+   },
+   {
+    "text": "Should land use follow global conservation priorities, or be decided by the people who farm and live on it?",
+    "kind": "value",
+    "why": "Sparing at scale means someone deciding which land is farmed hard and which is set aside, often where land rights are insecure and Indigenous and peasant communities already live. At issue is who decides and who bears the cost.",
+    "detail": "Those who put conservation priorities first say extinction is irreversible and global, and that the places where most threatened species live are also where farmland is spreading fastest. Leaving land use to local markets and individual farmers, on this view, is what produced the losses so far; coordinated planning, zoning and protected-area networks backed by international finance are how the remaining habitat can be kept, and they can be designed with communities rather than against them.\n\nThose who put local control first point to a long record of plans drawn by distant conservation groups, governments and investors displacing the people who lived there, a pattern they see repeating in the demand for land for carbon offsets and biodiversity credits. IPES-Food’s Land Squeeze report (2024) warns that “Huge swathes of farmland are now being snapped up for carbon offsets and other forms of ‘green grabbing’.” The people who farm and live on land, especially Indigenous peoples, have rights to it, this side argues, and often manage it well.",
+    "lean_label_a": "Global priorities",
+    "lean_label_b": "Local control",
+    "id": "should-land-use-follow-global-conservation"
+   },
+   {
+    "text": "Will land freed by higher yields be kept as habitat, or farmed, logged or degraded anyway?",
+    "kind": "empirical",
+    "why": "Sparing helps nature only if land not needed for food stays wild, and that depends on governance, enforcement and property rights that vary hugely between countries.",
+    "detail": "Sparing’s advocates say they have never claimed yields spare land on their own; they argue for pairing yield gains with active protection and point to cases where it worked. In a 2016 Science policy paper, Phalan and colleagues described how zoning in Costa Rica halved the clearance of mature forest and how irrigating lowland rice in the Philippines halved upland deforestation. Brazil’s Amazon clearing fell sharply in periods of strong enforcement.\n\nSkeptics answer that these are exceptions. Perfecto and Vandermeer (PNAS, 2010) found “little to suggest that the forest transition model is useful for tropical areas, at least under current sociopolitical structures.” Where governments cannot or will not enforce protection, more profitable farming raises the incentive to clear. Leakage across borders compounds it: protecting land in one country while importing food from another can move clearing rather than stop it.",
+    "lean_label_a": "Protection holds",
+    "lean_label_b": "Land gets used",
+    "id": "will-land-freed-by-higher-yields"
+   },
+   {
+    "text": "Does the world need to grow more food, or mainly to use and share what it already grows differently?",
+    "kind": "value",
+    "why": "Hunger persists alongside vast harvests, much of them fed to animals, burned as fuel or wasted. Whether the remedy is more production or less waste, less meat and fairer access shapes how much land farming needs.",
+    "detail": "Those who say grow more point to projections of a large gap between today’s harvests and what 2050 will demand as population and incomes rise. Diets have historically shifted toward more meat as people grow richer, and moving food across borders to where it is needed has limits. Yields in the poorest regions are far below their potential, and raising them lifts farmers’ incomes and lowers local food prices for the poor.\n\nThose who say use it better argue that hunger is concentrated where poverty and conflict block access, not where food is scarce globally, and that projections of rising demand simply assume diets and waste will follow past trends. Policy can change those trends, which would ease the pressure on land under any farming model. Chatham House’s 2021 report puts the trade-off this way: “maximizing pristine ecosystems requires significant intensive farming, but a world of nature-friendly farming and significant pristine ecosystems can occur only with reduced dietary demand.”",
+    "lean_label_a": "Grow more food",
+    "lean_label_b": "Use food better",
+    "id": "does-the-world-need-to-grow"
+   },
+   {
+    "text": "Which nature matters most: the rarest wild species, or the everyday nature of farmed land?",
+    "kind": "value",
+    "why": "Sparing and sharing favor different species, so the choice of what to measure tends to decide the result. Conservation science weights extinction risk; others weight pollinators, soil, cultural landscapes and daily contact with nature.",
+    "detail": "Those who put rare species first say extinction is the one loss that cannot be reversed, and the species most at risk are forest and grassland specialists with small ranges that cannot live in farmland at all. Common farmland species can be helped with targeted measures; a forest-dependent bird cannot be saved by a hedgerow. Conservation money is scarce and should go where it prevents the most irreversible loss.\n\nThose who put everyday nature first say most people live in or near farmed landscapes, not wilderness, and the birds, pollinators, wildflowers and healthy soil there are what they experience and what farming itself depends on. Animal pollinators contribute to more than three-quarters of the world’s food crop types (IPBES, 2016). Crop varieties, livestock breeds and traditional farming systems are biodiversity too, and a strategy that writes off the farmed half of the habitable world, on this view, concedes too much.",
+    "lean_label_a": "Rare wild species",
+    "lean_label_b": "Everyday nature",
+    "id": "which-nature-matters-most-the-rarest"
+   },
+   {
+    "text": "How much should the pollution and soil costs of high-yield farming weigh against the land it saves?",
+    "kind": "value",
+    "why": "High-yield farming usually uses more fertilizer, pesticide and water per hectare, with harms that reach rivers, coasts and air; counted per tonne of food, the comparison can favor it. Which harms count is partly a choice.",
+    "detail": "Those who put the land footprint first say habitat loss from expanding farmland is the leading driver of biodiversity loss. Pollution on an intensive farm can be cut with precision fertilizing, better pesticides and new crop varieties; a cleared forest cannot be recovered on any human timescale. The Cambridge group’s 2025 review names developing less harmful high-yield systems as one of the two main challenges for sparing, so they count the harms as part of the program rather than something to ignore.\n\nThose who put on-farm harms first say intensification has already done measurable damage where it has gone furthest, pointing to Europe’s farmland bird declines, which the European Environment Agency attributes mainly to pesticides and fertilizer. Nitrogen runoff creates dead zones far from the farm, and soil erosion and compaction undermine the very yields sparing depends on. A strategy that counts only the land footprint, they argue, treats the loss of farmland ecosystems as an acceptable cost.",
+    "lean_label_a": "Land saved first",
+    "lean_label_b": "Farm harms first",
+    "id": "how-much-should-the-pollution-and"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Raise yields and spare land for nature",
+    "color_key": "green",
+    "steelman": "Most wild species cannot live in any farmland, however gentle, so the way to save them is to grow our food on the fewest hectares and protect the rest.",
+    "detail": "The biggest thing farming does to nature is take its habitat. So the question is not which farm is kindest to wildlife per hectare, but how to grow the food the world needs on the least land and keep the rest wild. When researchers count species across the whole range of farming intensities, most do better when food comes from high-yield land beside intact habitat, and those closest to extinction do best of all. Lowering yields in the name of nature, however well meant, guarantees that more land must be farmed somewhere.\n\nHigher yields do not spare land by themselves, which is why we pair them with zoning, protected areas, supply-chain deforestation rules and payments for keeping habitat. Yields matter most in the tropics, where farmland is pushing into the richest forests and savannas and where many smallholders harvest a fraction of what their land could give; raising those harvests is also a route out of poverty. We take the pollution of intensive farming seriously, and less harmful high-yield systems are part of the program; counted per tonne of food rather than per hectare, the harms often favor high-yield farming. Some of us stress improved crops and precision agriculture; others, such as the World Resources Institute, put equal weight on cutting waste, biofuels and meat among the heaviest consumers.",
+    "proponents": "World Resources Institute; Andrew Balmford; Ben Phalan; Breakthrough Institute",
+    "id": "raise-yields-and-spare-land-for"
+   },
+   {
+    "name": "Farm with nature across the landscape",
+    "color_key": "blue",
+    "steelman": "Farmland covers nearly half the habitable world, so nature is won or lost on farms; islands of wilderness in a sea of sterile fields will not hold.",
+    "detail": "Wild species need to move, disperse and recolonize, and the farmed land between reserves decides whether they can. Farming itself depends on pollinators, soil life and natural pest control that intensive farming destroys, and Europe’s vanishing farmland birds show what that costs. Organic and agroecological methods, diverse rotations, hedgerows, agroforestry and fewer chemicals bring birds, insects and plants back within a generation while protecting soil and water. The studies that favor sparing compare snapshots, set real wildlife-friendly farms against idealized high-yield ones, and assume that spared land stays protected and that clearing does not simply move elsewhere.\n\nYields can be lower, but the gap narrows with good practice and with the research conventional farming has always had. And the land question turns far more on diets, waste and biofuels than on the yield gap: the world already grows enough food, and much farmland feeds animals and engines rather than people. Our movement runs from certified organic, through agroecology rooted in farmers’ own knowledge, to the regenerative farming the US government and large food companies now back, which focuses on soil health and often keeps some synthetic inputs.",
+    "proponents": "Soil Association; Ivette Perfecto; John Vandermeer; Damien Beillouin; IFOAM – Organics International; Rodale Institute",
+    "id": "farm-with-nature-across-the-landscape"
+   },
+   {
+    "name": "Mix sparing and sharing to fit each landscape",
+    "color_key": "amber",
+    "steelman": "Every real landscape needs both large protected areas and farmland gentle enough for wildlife to live in and cross, and the right mix depends on the place.",
+    "detail": "Sparing against sharing is a false choice. Some species cannot live with farming at all and need large, well-protected areas; others, and the pollinators, soils and water farms depend on, need a farmed matrix friendly enough to live in and move through. Where the balance falls depends on which species live there, how productive the soil is, how strong protection can be and what local people need, so a single rule, whether maximize yields or farm organically, will be wrong in many places. A 2026 Rothamsted and UK Centre for Ecology & Hydrology study of 11 regions of Great Britain found that all 24,412 of its best-performing land-use scenarios combined the two and beat business as usual, and that plans tailored to each region beat a uniform national one. England’s first Land Use Framework, published in March 2026, takes the same mixed approach.\n\nWe agree that sparing often wins for the most threatened species, which is why protected areas stay at the center. But where land is already mostly farmed, as in much of Europe, the matrix is where conservation has to happen, and some high-yield farming on the best land is what makes room for gentler farming and habitat elsewhere. Demand matters as much as supply: eating less meat in rich countries and wasting less food would let the world have both more wild land and gentler farming.",
+    "proponents": "Chatham House; Claire Kremen; Adina Merenlender; UK Department for Environment, Food & Rural Affairs",
+    "id": "mix-sparing-and-sharing-to-fit"
+   },
+   {
+    "name": "Put farmers and communities in control",
+    "color_key": "rust",
+    "steelman": "The real question is who owns the land and who decides; secure rights for small farmers and Indigenous peoples protect food and nature better than plans from above.",
+    "detail": "The sparing-sharing debate asks a technical question, which yields on which hectares, and leaves out the political one. Both answers, framed from above, can serve the powerful. Sparing in practice means agribusiness farming intensively on one side and conservation areas, carbon-offset projects and biodiversity credits on the other, and both push peasants, pastoralists and Indigenous peoples off land they have farmed and protected for generations. Corporate regenerative and sustainable-intensification programs borrow the language of agroecology while keeping the industrial food system intact. As La Via Campesina’s 2015 Nyéléni declaration put it, “Agroecology is political; it requires us to challenge and transform structures of power in society.”\n\nSmall farms already grow a large share of the world’s food on little land, and where they fall short it is for lack of land, credit, roads and research, not because of how they farm. Communities with secure rights guard their land: FAO and FILAC reported in 2021 that deforestation rates in Indigenous and Tribal territories of the Bolivian, Brazilian and Colombian Amazon with formally recognized collective rights “were only one half to one third” of those in similar forests elsewhere. So the answer is food sovereignty: secure land rights, agrarian reform, support for small-scale agroecological farmers and conservation led by the people who live in the landscape.",
+    "proponents": "La Via Campesina; IPES-Food; ETC Group; GRAIN",
+    "id": "put-land-and-food-under-farmers"
+   }
+  ],
+  "crux": {
+   "lead": "Does more food per hectare, or gentler farming on more land, leave more nature standing?",
+   "lead_highlight": "more food per hectare, or gentler farming on more land",
+   "subtitle": "Almost every other dispute here feeds this one. It turns on what happens where farms are still spreading, under the governments, markets and land rights that exist there: whether higher yields free land that stays wild, or simply make clearing pay.",
+   "empirical": "Much of this can be measured. Satellite records of clearing, set against yield trends and protection policies country by country, can show when yield gains slow the spread of farmland and when they speed it. Decades-long counts of wildlife across farms of every intensity, per unit of food, can show which landscapes hold more species, and fair trials can show how far gentler farming’s yield gap closes.",
+   "values": "No measurement settles which nature counts most: the rare wild species that cannot live with farming, or the birds, pollinators and soils of farmed land. Nor does it settle how to weigh habitat saved far away against pollution on the farm, or who should decide which land is farmed hard, farmed gently or left wild, and who bears the cost."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "See how the world’s land is used for food",
+    "description": "Our World in Data’s explainer and charts on how much land farming uses, how much goes to livestock and how yields have changed, with downloadable FAO data.",
+    "url": "https://ourworldindata.org/global-land-for-agriculture",
+    "for_position": null,
+    "id": "see-how-the-world-s-land"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Track forest loss anywhere in the world",
+    "description": "Global Forest Watch, run by the World Resources Institute with the University of Maryland, maps tree cover loss by satellite in near real time, by country and driver.",
+    "url": "https://www.globalforestwatch.org/",
+    "for_position": null,
+    "id": "track-forest-loss-anywhere-in-the"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case for higher yields paired with forest protection",
+    "description": "The World Resources Institute’s Creating a Sustainable Food Future sets out a menu for feeding the world in 2050 without clearing more land: curb demand growth, raise yields, protect ecosystems.",
+    "url": "https://www.wri.org/research/creating-sustainable-food-future",
+    "for_position": "Raise yields and spare land for nature",
+    "id": "read-the-case-for-higher-yields"
+   },
+   {
+    "kind": "donate",
+    "title": "Support organic and agroecological farming in the UK",
+    "description": "The Soil Association campaigns for nature-friendly and organic farming, certifies organic food and runs farmer-led research and training.",
+    "url": "https://www.soilassociation.org/support-us/",
+    "for_position": "Farm with nature across the landscape",
+    "id": "support-organic-and-agroecological-farming-in"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the three-lever case: diets, land for nature, gentler farming",
+    "description": "Chatham House’s Food System Impacts on Biodiversity Loss (2021), with UNEP and Compassion in World Farming, argues that diet change, protecting land and nature-friendly farming are needed together.",
+    "url": "https://www.unccd.int/sites/default/files/library/1664_2021-02-03-food-system-biodiversity-loss-benton-et-al_0.pdf",
+    "for_position": "Mix sparing and sharing to fit each landscape",
+    "id": "read-the-three-lever-case-diets"
+   },
+   {
+    "kind": "donate",
+    "title": "Support La Via Campesina and peasant agroecology",
+    "description": "Grassroots International funds La Via Campesina and allied peasant, Indigenous and food-sovereignty movements working on land rights and agroecology.",
+    "url": "https://grassrootsonline.org/partner/la-via-campesina/",
+    "for_position": "Put farmers and communities in control",
+    "id": "support-la-via-campesina-and-peasant"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Count birds for the North American Breeding Bird Survey",
+    "description": "Volunteer birders run roadside routes each spring for the US Geological Survey and Canadian Wildlife Service, tracking the farmland and forest bird trends both sides cite.",
+    "url": "https://www.pwrc.usgs.gov/bbs/",
+    "for_position": null,
+    "id": "count-birds-for-the-north-american"
+   },
+   {
+    "kind": "donate",
+    "title": "Support higher yields on small African farms",
+    "description": "One Acre Fund supplies smallholders in sub-Saharan Africa with seed, fertilizer, training and credit to raise harvests and income on the same land.",
+    "url": "https://oneacrefund.org/donate",
+    "for_position": "Raise yields and spare land for nature",
+    "id": "support-higher-yields-on-small-african"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Help bring pollinator habitat back to farmland",
+    "description": "The Xerces Society works with farmers to plant and protect wildflower and hedgerow habitat for bees and other beneficial insects on working farms, with guides for growers.",
+    "url": "https://www.xerces.org/pollinator-conservation/farmland",
+    "for_position": "Farm with nature across the landscape",
+    "id": "help-bring-pollinator-habitat-back-to"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case against “green grabbing”",
+    "description": "IPES-Food’s Land Squeeze report (2024) on how carbon offsets, conservation finance and investment drive up land prices and push small farmers off land, with proposals for agrarian reform.",
+    "url": "https://ipes-food.org/report/land-squeeze/",
+    "for_position": "Put farmers and communities in control",
+    "id": "read-the-case-against-green-grabbing"
+   }
+  ]
+ }
 }

@@ -1,0 +1,26 @@
+# Religion in Public Life — topic art brief
+
+Deliverable: `static/img/topics/religion-in-public-life.png`, 1035x690 on white.
+
+## Scene
+one compact town scene grouped in the center with wide white margins, nothing touching the edges: a cluster of three houses of worship of different traditions standing close together and overlapping as one dominant focal mass on the crest of a broad gently curved hill, filled: a chapel with a slim steeple, a building with a large round dome and one slender minaret, and a hall with a tiered sweeping pagoda roof, all with plain tops carrying no symbols on them, no one of them in the middle or larger than the others; at the foot of the hill at medium scale a small public schoolhouse and a low town hall with a blank round clock on its gable, the schoolhouse overlapping the hill's edge; a small rounded tree; one road that winds from the foreground past the schoolhouse and the town hall and up between the houses of worship, as the connective element; the ground is a broad gently curved hill, never a flat line.
+
+## Negatives
+human figures, silhouettes, crowds, faces, hands, praying hands, crosses, crescents, stars of David, any religious symbol on a rooftop, halos, rays of light from the sky, doves, open holy books, candles, gavels, balance scales, columns with pediments, walls, fences, barriers, chains, signs, protest placards, ballot boxes, flags with designs, cracks, ruins.
+
+## Prompt
+> A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact town scene grouped in the center with wide white margins, nothing touching the edges: a cluster of three houses of worship of different traditions standing close together and overlapping as one dominant focal mass on the crest of a broad gently curved hill, filled: a chapel with a slim steeple, a building with a large round dome and one slender minaret, and a hall with a tiered sweeping pagoda roof, all with plain tops carrying no symbols on them, no one of them in the middle or larger than the others; at the foot of the hill at medium scale a small public schoolhouse and a low town hall with a blank round clock on its gable, the schoolhouse overlapping the hill's edge; a small rounded tree; one road that winds from the foreground past the schoolhouse and the town hall and up between the houses of worship, as the connective element; the ground is a broad gently curved hill, never a flat line.
+>
+> Composition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.
+>
+> Style: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.
+>
+> Color: a single hue, two tones only. Draw all lines in solid #9459a2, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.
+>
+> Important: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: human figures, silhouettes, crowds, faces, hands, praying hands, crosses, crescents, stars of David, any religious symbol on a rooftop, halos, rays of light from the sky, doves, open holy books, candles, gavels, balance scales, columns with pediments, walls, fences, barriers, chains, signs, protest placards, ballot boxes, flags with designs, cracks, ruins.
+
+## Selection
+Round 1, scene A (clock-tower town hall in front of a skyline of a steepled chapel, a domed building with minaret and a pagoda-roofed hall) and scene B (the same three houses of worship as the dominant cluster on a hill, schoolhouse and town hall below), two samples each. Picked r1-d: three traditions overlap as one mass with none centered or symbol-topped, civic buildings below, road ties them; r1-b put a crescent on the dome (one faith's symbol), r1-a and r1-c rest the front buildings on a flat shelf and leave the hill unfilled.
+Round 2, edit of r1-d (hill unfilled, road closed in a loop, plain house instead of a school), two samples. r2-a fixed fill, road and bell cupola but dropped the town hall clock; r2-b kept the clock but cut the fill into a box with stray road stubs. Incumbent r2-a.
+Round 3, edit of r2-a (restore clock on town hall, close the hill bottom with a curve), two samples. Picked r3-b: clock back, hill a closed filled mound, road runs to its edge; r3-a stops the road short. Normalized; at 40px the steeple, dome-and-minaret and pagoda silhouettes still read as a skyline of several faiths.
+Spend $1.13 over 8 images. Glyph: hands-praying (prayer common to many faiths; church, mosque, synagogue would each favor one; unused in society).

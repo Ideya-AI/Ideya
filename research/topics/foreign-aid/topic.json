@@ -1,12 +1,14 @@
 {
  "slug": "foreign-aid",
  "title": "Foreign Aid",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-27T10:54:29+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Government aid to poorer countries: how much to give, what for, and whether it works. Not private philanthropy.",
  "primary_category": "economy",
+ "icon": "package",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: A pallet holding three upright grain sacks with tied gathered necks and one wooden crate as the dominant focal mass in the foreground, standing on a broad gently curved filled rise, never a flat line; behind it and partly overlapped by it, a medium stone arch bridge with one filled arch spanning a river between two banks, a small construction crane beside it; the river winds across the whole frame from the foreground under the arch to a distant hill; a small cargo plane crosses the sky above at a much smaller scale.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b48f2c, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: people, hands, faces, handshakes, hearts, flags, national emblems, currency signs, money bags, coin jars, text, letters or numbers on sacks or crates, red crosses, parachutes, military markings, weapons, ruins or rubble, starving or suffering imagery, charts or graphs, a globe, a frame or border, a second color",
  "categories": [
   "governance",
   "ethics"
@@ -15,5 +17,757 @@
   "effective-altruism-vs-traditional-systemic-philanthropy",
   "economic-inequality",
   "liberal-order-vs-multipolarity"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "The central argument is what government aid achieves in poorer countries, and whether it should follow need or the donor’s interest.",
+   "scope_covered": "Official development assistance from governments, given directly or through multilateral bodies: how much to give, for what, through which channels, and whether it works.",
+   "scope_excluded": "Private philanthropy and the effective-altruism debate, military aid, and remittances except as a comparison.",
+   "why_now": "On October 1, 2026 the United States began running its global health aid through five-year agreements in which each country’s own share of the cost rises as US funding declines. Ghana, Namibia and Zimbabwe declined to sign; Ghana’s president, John Dramani Mahama, said of the US offer, “It was humiliating.”",
+   "why_now_source_label": "NPR via KPBS",
+   "why_now_source_url": "https://www.kpbs.org/news/health/2026/10/02/october-1-ushered-in-a-new-era-in-u-s-foreign-aid-whats-the-plan-will-it-work"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Aid from DAC donors, at 2024 prices",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "2018",
+       "value": "172.1",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "179.7",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "194.4",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "227.0",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "229.2",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "215.1",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "165.5",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The OECD reports that aid from its 34 DAC donors fell 23.1 percent in real terms in 2025, to $165.5 billion at 2024 prices ($174.3 billion in current dollars), its largest one-year fall.",
+     "detail": "At 2024 prices the 2025 total sits below the 2018 level, erasing the rise of the pandemic years and the 2022 to 2023 surge driven by aid to Ukraine and the cost of hosting Ukrainian refugees. The OECD’s April 2026 release attributes 75.1 percent of the drop to the United States and 95.7 percent to the five largest providers. Bilateral aid fell 26.4 percent, to $126.4 billion, and aid through multilateral bodies 12.7 percent, to $47.9 billion; core contributions to the UN system fell 27.0 percent, the largest drop on record, with US contributions to the UN down 87.2 percent. The ONE Campaign’s summary of the OECD’s June 2026 projections reports a further 6.9 percent fall in 2026, the third annual decline in a row. Since 2018 the OECD counts only the gift element of loans, which is why the series starts there. The figures leave out providers outside the DAC, such as China, Saudi Arabia, Qatar and the United Arab Emirates.",
+     "source_label": "OECD DAC1 dataset; OECD release of 9 April 2026",
+     "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/DAC..11010..1160..?startPeriod=2018&endPeriod=2025&format=csvfilewithlabels",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "aid-from-dac-donors-at-2024"
+    },
+    {
+     "label": "Aid as a share of donor national income, DAC average",
+     "viz": "range",
+     "wide": false,
+     "value": "0.26",
+     "unit": "% of GNI",
+     "series": [],
+     "range_min": "0",
+     "range_max": "0.7 UN target",
+     "note": "DAC donors gave 0.26 percent of their combined national income as aid in 2025, down from 0.34 percent in 2024, against the 0.7 percent target the UN set in 1970.",
+     "detail": "According to the OECD’s history of the target, the 0.7 percent figure came from the Pearson Commission’s 1969 report Partners in Development and was adopted in UN General Assembly Resolution 2626, which set it for the mid-1970s; donors have reaffirmed it since, including at the 2002 Monterrey conference, but the DAC average has never come close. In the OECD series the ratio was 0.54 percent in 1961 and fell to a low of 0.22 percent in 2000, before the Millennium Development Goals, the US global AIDS program and debt relief drove a decade of increases, to 0.31 percent in 2010 and 0.37 percent in 2023. The 2025 ratio equals the 1995 level. Because the average is a sum over donors, the largest economies dominate it. Values to 2017 are net disbursements; from 2018 they are grant equivalents.",
+     "source_label": "OECD DAC1 dataset, “ODA as percent of GNI” (DAC countries total)",
+     "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/DAC.....PT_B5G.?startPeriod=1960&endPeriod=2025&format=csvfilewithlabels",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "aid-as-a-share-of-donor"
+    },
+    {
+     "label": "Deaths averted by USAID funding, and projected from its cuts",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million",
+     "series": [
+      {
+       "label": "Averted, 2001–21",
+       "value": "91.8",
+       "highlight": true
+      },
+      {
+       "label": "Under-5s averted",
+       "value": "30.4",
+       "highlight": false
+      },
+      {
+       "label": "Added by 2030",
+       "value": "14.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "A Lancet study estimates USAID funding averted about 92 million deaths from 2001 to 2021 and that the 2025 cuts could add about 14 million by 2030; the estimates are disputed.",
+     "detail": "The study used panel data from 133 countries and territories and found higher USAID funding associated with a 15 percent lower all-cause death rate and a 32 percent lower death rate among children under 5. Its 2030 projection has an uncertainty interval of 8.5 to 19.7 million deaths, 4.5 million of them children under 5. These are associations in observational data, not experimental estimates. As reported by CIDRAP, a senior State Department official dismissed The Lancet as a failed journal, and Lee Crawfurd of the Center for Global Development said the precise numbers should be treated with caution. Using program cost-effectiveness rather than regressions, Charles Kenny and Justin Sandefur of the Center for Global Development estimated in December 2025 that the fall in US aid outlays may have cost 500,000 to 1,000,000 lives in 2025, and stressed that “any estimates of lives lost remain guesswork.”",
+     "source_label": "Daniella Cavalcanti and colleagues, The Lancet (published online 30 June 2025)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274115/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "deaths-averted-by-usaid-funding-and"
+    },
+    {
+     "label": "USAID awards terminated, January 2025 to March 2026",
+     "viz": "radial",
+     "wide": false,
+     "value": "90",
+     "unit": "% of awards",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 6,780 of USAID’s 7,510 awards active in or after January 2025 had been terminated by March 2026, and its staff fell from about 13,600 to 241 by April 2026.",
+     "detail": "GAO reports that the terminated and surviving awards together carried $131.2 billion in cumulative obligations since their start dates, $79.1 billion of it on awards that were terminated, and cautions that obligations on terminated awards are not savings. USAID stopped implementing aid on July 1, 2025. The surviving awards, about a tenth of the total but about 40 percent of the obligations, are now managed by the State Department, where about 4,280 of 17,200 foreign assistance awards, about a quarter, were also terminated. GAO found that State lacked guidance on how decisions such as terminations were made, and that its data listed about 10,000 terminated awards as still active. Food for Peace, the largest US food aid program, moved to the Department of Agriculture, which Congress funded at $1.2 billion for it in fiscal 2026.",
+     "source_label": "US Government Accountability Office, GAO-26-108607 (30 September 2026)",
+     "source_url": "https://www.gao.gov/assets/gao-26-108607.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "usaid-awards-terminated-january-2025-to"
+    },
+    {
+     "label": "Aid as a share of national income, by donor",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% of GNI",
+     "series": [
+      {
+       "label": "Norway",
+       "value": "1.03",
+       "highlight": false
+      },
+      {
+       "label": "Luxembourg",
+       "value": "0.99",
+       "highlight": false
+      },
+      {
+       "label": "Sweden",
+       "value": "0.85",
+       "highlight": false
+      },
+      {
+       "label": "Denmark",
+       "value": "0.72",
+       "highlight": false
+      },
+      {
+       "label": "Germany",
+       "value": "0.56",
+       "highlight": false
+      },
+      {
+       "label": "United Kingdom",
+       "value": "0.43",
+       "highlight": false
+      },
+      {
+       "label": "Japan",
+       "value": "0.35",
+       "highlight": false
+      },
+      {
+       "label": "DAC average",
+       "value": "0.26",
+       "highlight": false
+      },
+      {
+       "label": "United States",
+       "value": "0.09",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Four donors, Norway, Luxembourg, Sweden and Denmark, met the 0.7 percent target in 2025; the United States gave 0.09 percent, the lowest share of any large donor.",
+     "detail": "The United States ranked 33rd of the DAC members by this measure. In OECD data, several European donors cut sharply between 2023 and 2025: Germany from 0.82 to 0.56 percent, the United Kingdom from 0.58 to 0.43 and Ireland from 0.67 to 0.42, while Sweden, Spain and Italy rose. Among providers outside the DAC that report to the OECD, the United Arab Emirates gave 0.61 percent, Türkiye 0.50 and Qatar 0.43. Ranked by amount rather than share, the order changes: in the same OECD data Germany became the largest donor for the first time in 2025, at $29.1 billion, narrowly ahead of the United States, followed by the United Kingdom at $17.2 billion, Japan at $16.2 billion and France at $14.5 billion. Germany’s own aid is falling, from $37.9 billion in 2023, and The Local reported in July 2026 that its development ministry’s budget is set to fall again in 2027, from about €10.05 billion to €9.47 billion, the fifth cut since 2023.",
+     "source_label": "OECD DAC1 dataset, “ODA as percent of GNI, grant equivalent”",
+     "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/._Z.11002._Z.1160.PT_B5G.V?startPeriod=2024&endPeriod=2025&format=csvfilewithlabels",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "aid-as-a-share-of-national"
+    },
+    {
+     "label": "People living in extreme poverty",
+     "viz": "radial",
+     "wide": false,
+     "value": "10.1",
+     "unit": "% of people",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About one person in ten, some 824 million people, lived on less than $3.00 a day in 2024; the World Bank’s nowcast for 2026 is 9.8 percent.",
+     "detail": "The World Bank raised its international poverty line from $2.15 to $3.00 a day in June 2025, when it moved to 2021 prices, which raised the count of people in extreme poverty; figures on the old and new lines are not comparable. The UN’s 2026 Sustainable Development Goals report puts the 2026 figure at about 10 percent, some 826 million people, only three percentage points below 2015, and finds that 71 percent of the world’s extreme poor now live in sub-Saharan Africa. It projects that about 9 percent of the world will still be in extreme poverty in 2030, the deadline for the goal of ending it. Poverty is increasingly concentrated in sub-Saharan Africa and in fragile and conflict-affected states, the places with the least domestic revenue and, for many, the heaviest reliance on aid.",
+     "source_label": "World Bank, September 2026 Global Poverty Update (22 September 2026)",
+     "source_url": "https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "people-living-in-extreme-poverty"
+    },
+    {
+     "label": "US official development assistance",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "2023",
+       "value": "64.6",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "65.5",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "29.0",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "US aid fell from $65.5 billion in 2024 to $29.0 billion in 2025, a real-terms cut of 56.9 percent, the largest by any donor.",
+     "detail": "The cut followed the January 20, 2025 executive order pausing foreign development assistance for review and the termination of most USAID awards. In OECD data, about $5.5 billion of the 2025 total, 19 percent on a net-disbursement basis, was the cost of hosting refugees inside the United States, which donors may count as aid in a refugee’s first year. Official development assistance is narrower than what the US budget calls foreign assistance: the Congressional Research Service counted $99.9 billion in US foreign assistance from all sources in fiscal 2023, including military aid and aid to Ukraine, about 1.5 percent of the federal budget (CRS, August 2025). GAO puts appropriations for the State Department and other foreign affairs agencies and programs, foreign assistance included, at about $56 billion in fiscal 2025 and $50 billion in fiscal 2026.",
+     "source_label": "OECD DAC1 dataset; OECD release of 9 April 2026",
+     "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/USA._Z.11010._Z.1160.USD.V?startPeriod=2023&endPeriod=2025&format=csvfilewithlabels",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "us-official-development-assistance"
+    },
+    {
+     "label": "Americans’ estimate of the federal budget share spent on foreign aid",
+     "viz": "range",
+     "wide": false,
+     "value": "26",
+     "unit": "% of budget",
+     "series": [],
+     "range_min": "0",
+     "range_max": "100",
+     "note": "On average, Americans guessed that foreign aid takes 26 percent of the federal budget; KFF puts it at about 1 percent, and 11 percent of adults guessed that low.",
+     "detail": "KFF surveyed 1,322 US adults from February 18 to 25, 2025. Asked whether the United States was spending too much on foreign aid before President Trump took office, 58 percent said yes; after being told the actual share, 34 percent did. The same poll found that 67 percent thought getting rid of USAID would likely lead to more illness and death in low-income countries, and 47 percent thought it would significantly reduce the budget deficit. In KFF’s 2026 poll, 58 percent of adults were aware of cuts to foreign aid, and 58 percent of Democrats, 42 percent of independents and 35 percent of Republicans said the United States should play at least a major role in improving health in developing countries.",
+     "source_label": "KFF Health Tracking Poll, February 2025: The Public’s Views on Global Health and USAID",
+     "source_url": "https://www.kff.org/global-health-policy/kff-health-tracking-poll-february-2025-the-publics-views-on-global-health-and-usaid/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "americans-estimate-of-the-federal-budget"
+    },
+    {
+     "label": "Aid received as a share of the recipient’s national income",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% of GNI",
+     "series": [
+      {
+       "label": "Somalia",
+       "value": "20.4",
+       "highlight": false
+      },
+      {
+       "label": "Afghanistan",
+       "value": "17.8",
+       "highlight": false
+      },
+      {
+       "label": "Mozambique",
+       "value": "15.3",
+       "highlight": false
+      },
+      {
+       "label": "Malawi",
+       "value": "13.1",
+       "highlight": false
+      },
+      {
+       "label": "Low-income countries",
+       "value": "8.2",
+       "highlight": true
+      },
+      {
+       "label": "Ethiopia",
+       "value": "4.0",
+       "highlight": false
+      },
+      {
+       "label": "Sub-Saharan Africa",
+       "value": "3.1",
+       "highlight": false
+      },
+      {
+       "label": "Kenya",
+       "value": "2.5",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Aid equaled about 8 percent of national income in the average low-income country in 2023 and over 13 percent in Somalia, Afghanistan, Mozambique and Malawi.",
+     "detail": "In large lower-middle-income countries aid is a far smaller share: net aid received was 1.3 percent of national income in Bangladesh, 0.9 percent across lower-middle-income countries, 0.8 percent in Nigeria and 0.07 percent in India. Aid dependence has fallen as economies have grown: the low-income average was 11.3 percent in 2020, and Kenya’s share fell from 4.0 to 2.5 percent between 2020 and 2023. The spread is why the same cut means very different things in different places: a 30 percent cut in aid is a rounding error for India’s economy but a large shock for Malawi’s or Somalia’s, where aid pays for a large share of health services and humanitarian relief. Figures for South Sudan, among the most aid-dependent countries, are not available because its national income is not estimated.",
+     "source_label": "World Bank, World Development Indicators, “Net ODA received (% of GNI)” (DT.ODA.ODAT.GN.ZS)",
+     "source_url": "https://data.worldbank.org/indicator/DT.ODA.ODAT.GN.ZS",
+     "source_published": "2023",
+     "source_accessed": "2026-11-27",
+     "id": "aid-received-as-a-share-of"
+    },
+    {
+     "label": "Britons in favor of raising defense spending at the expense of aid",
+     "viz": "radial",
+     "wide": false,
+     "value": "65",
+     "unit": "% in favor",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In March 2025, 65 percent of Britons favored raising defense spending at the expense of overseas aid, and 20 percent opposed it.",
+     "detail": "The poll followed the UK government’s February 2025 decision to cut aid from 0.5 to 0.3 percent of national income by 2027 to pay for higher defense spending. Support was 91 percent among Reform UK voters, 83 percent among Conservatives, 62 percent among Liberal Democrats and 61 percent among Labour voters. The Foreign, Commonwealth & Development Office reports that UK aid fell to £13,036 million in 2025, 0.43 percent of national income and 7.4 percent less than in 2024. In OECD data the United Kingdom met the 0.7 percent target every year from 2013 to 2020, having written it into law in 2015, before cutting to 0.5 percent from 2021.",
+     "source_label": "YouGov, “Britons support cutting overseas aid to increase defence spending” (3 March 2025)",
+     "source_url": "https://yougov.com/en-gb/articles/51691-britons-support-cutting-overseas-aid-to-increase-defence-spending",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "britons-in-favor-of-raising-defense"
+    },
+    {
+     "label": "America First global health agreements, 2026 to 2030",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "US funding",
+       "value": "15.9",
+       "highlight": true
+      },
+      {
+       "label": "Partner co-investment",
+       "value": "10.3",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "By October 8, 2026, 36 countries had signed five-year health agreements with the United States: $15.9 billion in US funding, 34 percent less than before, and $10.3 billion from partners.",
+     "detail": "KFF puts the total change in five-year US global health funding among the signing countries at minus $8.1 billion, and the partners’ share of the combined funding at 39 percent. The strategy, released on September 18, 2025, says about 40 percent of US health aid had gone to commodities and frontline health workers, and promises to keep funding those at current levels through fiscal 2026, with less after that. NPR reported that in Zambia’s agreement, signed October 8, 2026, the United States would pay $1.5 billion over five years and Zambia would raise its own health spending by $975 million, and that a link between the deal and US access to critical minerals was dropped after public outcry. Rwanda will receive $157 million and contribute $70 million, against more than $200 million in US health funding in 2024 alone, and has agreed to share patient data. The agreements are memoranda of understanding, not treaties; Congress still has to appropriate the money.",
+     "source_label": "KFF, “KFF Tracker: America First MOU Bilateral Global Health Agreements” (data as of 8 October 2026)",
+     "source_url": "https://www.kff.org/global-health-policy/kff-tracker-america-first-mou-bilateral-global-health-agreements/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "america-first-global-health-agreements-2026"
+    },
+    {
+     "label": "Development assistance for health",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "2021 peak",
+       "value": "80.3",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "49.6",
+       "highlight": true
+      },
+      {
+       "label": "2025 estimate",
+       "value": "38.4",
+       "highlight": false
+      },
+      {
+       "label": "2030 forecast",
+       "value": "36.2",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Health aid to poorer countries fell from $80.3 billion in 2021 to $49.6 billion in 2024; IHME’s July 2025 estimate for 2025 is steeper than its researchers’ later analysis.",
+     "detail": "Development assistance for health counts health aid from governments, multilateral agencies and private philanthropy, so it is wider than government aid alone. IHME’s July 2025 estimate for 2025, a level last seen in 2009, ranged from $36.8 billion to $40.0 billion depending on the depth of US cuts. An October 2026 analysis by IHME researchers on Think Global Health reports a smaller 12 percent cut in 2025, leaving health financing at its lowest level since 2012, and a further 5 percent fall in 2026, led by the United Kingdom (down 37 percent) and the United States (down 8 percent), with UN agencies down 18 percent and Gavi down 15 percent, while the regional development banks rose 32 percent and the Gates Foundation 4 percent. The same analysis finds that in low-income countries total health spending per person fell about 3 percent a year from 2024 to 2026, while government health spending per person grew about 8 percent a year.",
+     "source_label": "Angela Apeagyei and colleagues (IHME), The Lancet (July 2025)",
+     "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12439094/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "development-assistance-for-health"
+    },
+    {
+     "label": "Humanitarian funding through UN-coordinated appeals",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "Received, 2025",
+       "value": "12",
+       "highlight": true
+      },
+      {
+       "label": "2026 core ask",
+       "value": "23",
+       "highlight": false
+      },
+      {
+       "label": "2026 full ask",
+       "value": "33",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The UN’s humanitarian appeal received $12 billion in 2025, its lowest in a decade; for 2026 it asked for $33 billion, with $23 billion as the lifesaving core.",
+     "detail": "According to UN News, the shortfall meant aid reached 25 million fewer people in 2025 than in 2024. The 2026 appeal covers 50 countries; the full requirement would reach 135 million people and the prioritized core 87 million. The UN emergency relief coordinator, Tom Fletcher, described humanitarians as “overstretched, underfunded and under attack.” How much need was met depends on the measure: ALNAP’s State of the Humanitarian System 2026 reports that 35 percent of requirements in OCHA-coordinated plans and appeals were met in 2025, ranging from 7 to 78 percent across appeals. Across DAC donors, the OECD reports that humanitarian aid fell 35.8 percent in 2025, to $15.5 billion, faster than aid overall.",
+     "source_label": "UN News, Global Humanitarian Overview 2026 coverage (8 December 2025)",
+     "source_url": "https://news.un.org/en/story/2025/12/1166526",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "humanitarian-funding-through-un-coordinated-appeals"
+    },
+    {
+     "label": "Cost of hosting refugees in donor countries, counted as aid",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "2010",
+       "value": "3.4",
+       "highlight": false
+      },
+      {
+       "label": "2015",
+       "value": "12.1",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "8.7",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "31.1",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "32.7",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "28.0",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "23.0",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Donors counted $23.0 billion spent on refugees inside their own borders as aid in 2025, about one dollar in eight of DAC aid, down from $32.7 billion in 2023.",
+     "detail": "OECD rules let donors report the cost of supporting refugees during their first year in the donor country as official development assistance. The share of DAC aid spent this way, computed from the OECD totals, was about 14.7 percent in 2022 and 14.6 percent in 2023, when European donors counted the cost of hosting Ukrainians; the OECD reports a 22.1 percent fall in 2025. For some donors the share is higher: the UK Foreign, Commonwealth & Development Office reports that the United Kingdom spent £2,395 million, 18.3 percent of its 2025 aid, on refugee costs at home. Advocates who want aid kept for poor countries argue these costs inflate the headline figures; donors reply that refugee support is genuine humanitarian spending.",
+     "source_label": "OECD DAC1 dataset, “Refugees in donor countries” (DAC countries total, net disbursements)",
+     "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/DAC..1820....?startPeriod=2010&endPeriod=2025&format=csvfilewithlabels",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "cost-of-hosting-refugees-in-donor"
+    },
+    {
+     "label": "Remittances compared with aid",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "Remittances",
+       "value": "728.6",
+       "highlight": true
+      },
+      {
+       "label": "DAC aid",
+       "value": "174.3",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Migrants sent $728.6 billion home to low- and middle-income countries in 2025, by IFAD’s count, more than four times the aid DAC donors gave, by the OECD’s.",
+     "detail": "IFAD says remittances to these countries grew 94 percent between 2016 and 2025, exceeded foreign direct investment, and reached $124.2 billion in Africa, with about $233 billion reaching rural areas. The two rows come from different sources and cover different recipients: the aid row is the OECD’s total for all recipients of DAC aid, in current dollars. Remittances are private transfers to families and do not pay for public services such as vaccination or clinics. The comparison is cited both by those who note that aid is now a small share of the money reaching poor countries and by those who argue that migration and trade policy may matter more than aid budgets.",
+     "source_label": "IFAD, “Remittances nearly doubled in a decade to reach US$729 billion in 2025” (14 September 2026)",
+     "source_url": "https://www.ifad.org/en/w/news/remittances-nearly-doubled-in-a-decade-to-reach-us-729-billion-in-2025-new-ifad-report-finds",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "remittances-compared-with-aid"
+    },
+    {
+     "label": "Aid compared with world military spending",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$bn",
+     "series": [
+      {
+       "label": "World military",
+       "value": "2887",
+       "highlight": false
+      },
+      {
+       "label": "DAC aid",
+       "value": "174.3",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "SIPRI puts world military spending at $2,887 billion in 2025, about 17 times the aid that DAC donors gave that year by the OECD’s count.",
+     "detail": "SIPRI says world military expenditure rose 2.9 percent in real terms in 2025 and that the global military burden rose to 2.5 percent of world GDP, its highest level since 2009. The rows come from different sources and differ in coverage: military spending is a world total, while the aid row, in current dollars, covers DAC donors only. NATO members agreed at The Hague on June 25, 2025 to spend 5 percent of GDP on defense and security by 2035, at least 3.5 percent of it on core defense. Defenders of aid cite the ratio to argue that aid is cheap next to the security problems it helps prevent; those who favor cuts reply that defense is a core duty of the state and aid is not.",
+     "source_label": "SIPRI, “Global military spending rise continues as European and Asian expenditures surge” (27 April 2026)",
+     "source_url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-asian-expenditures-surge",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "aid-compared-with-world-military-spending"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Are the aid cuts costing lives on the scale the models project?",
+    "kind": "empirical",
+    "why": "The death tolls are projections from cost-effectiveness figures or cross-country associations, not counts, and the systems that would record the deaths often lost funding too. How far others fill the gap is also unknown.",
+    "detail": "Those who expect losses near the projections point out that the programs cut are among the best measured in development: antiretroviral therapy, malaria nets and drugs, vaccines and treatment for severe malnutrition have known effects from trials and decades of program data, so the step from dollars to deaths is not speculative. Program data already show disruption: KFF’s analysis of PEPFAR results finds that in the last quarter of fiscal 2025 HIV testing fell 17 percent, new enrollments on treatment 16 percent and new starts on HIV-prevention drugs 41 percent from a year earlier. Deaths from interrupted treatment and lapsed vaccination arrive with a lag, so a quiet first year is not evidence of safety.\n\nThose who expect far fewer reply that cross-country regressions cannot separate aid from everything that tends to come with it, and that model tallies assume every lost dollar was saving lives at the average rate and that nobody fills the gap. In PEPFAR’s data the number of people on HIV treatment held roughly steady, at about 20.3 million against 20.4 million a year earlier; many lifesaving awards were kept, other donors and foundations stepped in for some programs, and recipient governments raised their own health budgets. On this view the real toll is still to be measured.",
+    "lean_label_a": "Near projections",
+    "lean_label_b": "Far fewer deaths",
+    "id": "are-the-aid-cuts-costing-lives"
+   },
+   {
+    "text": "Should aid serve the donor’s national interest or the greatest need?",
+    "kind": "value",
+    "why": "Aid has always mixed motives, from the Marshall Plan to the Cold War. Taxpayers fund it and can claim a return, while the people it serves have no vote in the donor country, and allocating by strategic value can send money away from the poorest.",
+    "detail": "Those who put the donor’s interest first argue that aid is public money raised from citizens who did not consent to charity abroad, and that a government’s first duty is to its own people. Aid that advances security, trade, disease control at the source and influence against rivals is easier to defend politically, and therefore more durable. Interests and values often align anyway, as in stopping epidemics before they travel, and a donor that now judges security threats more urgent is entitled to move money toward them.\n\nThose who put need first answer that a dollar saves far more lives in a poor country than in a middle-income strategic partner, and that allocating by geopolitical value produced the Cold War aid to dictators that gave aid its bad name. Aid shaped by donor interest, they say, tends to be tied to donor contractors, short-lived and conditional on things unrelated to development, while a stable, need-based commitment is what earns trust and influence in the long run. On this view the poorest people should not be bargaining chips.",
+    "lean_label_a": "Donor’s interest",
+    "lean_label_b": "Greatest need",
+    "id": "should-aid-serve-the-donor-s"
+   },
+   {
+    "text": "Does aid raise long-run economic growth in the countries that receive it?",
+    "kind": "empirical",
+    "why": "Aid flows to countries that are poor, in crisis or strategically important, so simple comparisons confuse cause and effect, and fifty years of studies have found positive, zero and negative effects depending on method and sample.",
+    "detail": "Those who find a positive effect rely on the better-identified studies. Sebastian Galiani, Stephen Knack, Lixin Colin Xu and Ben Zou use the sharp fall in aid when a country’s income crosses the World Bank’s eligibility threshold for its concessional lending as a natural experiment, and estimate in an NBER working paper that aid worth one more percentage point of national income raises annual growth per person by about 0.35 percentage points, mainly through investment. Michael Clemens, Steven Radelet, Rikhil Bhavnani and Samuel Bazzi found in 2012 that once the lag between aid and results is respected, aid is followed by modest growth. Aid’s main returns, healthier and better-educated people, also reach GDP slowly.\n\nThose who find little effect cite Raghuram Rajan and Arvind Subramanian, who in 2008 found no robust relationship between aid and growth across countries, and note that the earlier finding that aid works where policies are good did not survive later tests with more data. Decades of high aid to sub-Saharan Africa coincided with stagnation in many countries, while the largest poverty reductions in history, in China, India and Vietnam, came with little aid relative to the size of their economies. William Easterly and Angus Deaton argue that growth depends on institutions that outsiders cannot install.",
+    "lean_label_a": "It raises growth",
+    "lean_label_b": "Little or no effect",
+    "id": "does-aid-raise-long-run-economic"
+   },
+   {
+    "text": "Does aid strengthen recipient governments or make them dependent?",
+    "kind": "empirical",
+    "why": "Aid that pays for services a government would otherwise provide can free money for other uses and shift accountability from citizens to donors, but it can also train staff and build systems. Which effect wins seems to vary by country.",
+    "detail": "Those who see aid building capacity point to health systems now run largely by their own governments, from Rwanda’s community health workers to Ethiopia’s health extension program, both built with aid, and to former recipients such as South Korea, Botswana and Chile that no longer receive it. Aid dependence also falls as economies grow. On this view the danger is abrupt withdrawal, not aid itself, and countries step up when given clear timelines and rising co-financing.\n\nThose who see dependency follow Angus Deaton’s argument that governments funded by donors rather than taxpayers answer to donors, weakening the contract between states and citizens, and Dambisa Moyo’s that aid fosters corruption and crowds out the bond markets and investment that would discipline governments. They point to studies of fungibility suggesting that when donors fund health, some governments cut their own health budgets in response, so that donor money partly replaces their own spending rather than adding to it.",
+    "lean_label_a": "Builds capacity",
+    "lean_label_b": "Dependency",
+    "id": "does-aid-strengthen-recipient-governments-or"
+   },
+   {
+    "text": "Do rich countries owe poorer ones aid on the scale of the 0.7 percent target?",
+    "kind": "value",
+    "why": "The target came from a rough estimate of poor countries’ capital needs, and few donors have met it. Whether there is a duty to give at all, and how large, turns on obligations to strangers, historical responsibility and the claims of citizens at home.",
+    "detail": "Those who say rich countries owe at least that much note that the donors meeting the target are among the richest and best-governed countries in the world, which shows it is affordable. Philosophers from Peter Singer to the global justice tradition argue that if you can prevent great suffering at small cost you should, and that national borders do not change that. Many in poorer countries add that rich countries built their wealth partly through colonialism and now cause most of the climate damage that falls on the poor.\n\nThose who say far less answer that governments are trustees of their citizens’ money, not of humanity’s, and that 0.7 percent is an arbitrary input target that says nothing about results. Donor countries face record debt, aging populations, war in Europe and voters who back moving money to defense. Charity by individuals is a virtue, they argue, but transfers compelled through the tax system are a different matter, and the most generous thing rich countries can do is open their markets and grow.",
+    "lean_label_a": "Owe that or more",
+    "lean_label_b": "Owe far less",
+    "id": "do-rich-countries-owe-poorer-ones"
+   },
+   {
+    "text": "Should aid focus on a few proven programs or on building systems and tackling root causes?",
+    "kind": "value",
+    "why": "The most rigorously measured interventions, such as bed nets, vaccines and cash transfers, are narrow, while institutions, governance, climate resilience and growth are hard to measure. A cost-effectiveness rule favors what can be counted.",
+    "detail": "Those who favor focus argue that randomized evaluations show large differences in cost per result between programs, so moving money from the weakest to the strongest saves more lives with a smaller budget. Projects spread across many goals in many countries, they say, dilute both results and accountability, and simple, measurable programs are easier to defend to skeptical taxpayers.\n\nThose who favor systems answer that health gains last only if countries have the clinics, staff, supply chains and tax revenue to sustain them, built through slow, unglamorous support that trials rarely capture. Poverty is concentrated in fragile and conflict-affected states, where the obstacles are governance and violence rather than a lack of bed nets, and narrowing aid to a short list of commodities risks leaving countries permanently dependent on donors for them, while dropping democracy support, girls’ education, climate adaptation and economic reform. What is easy to measure, they argue, is not the same as what matters most.",
+    "lean_label_a": "Proven programs",
+    "lean_label_b": "Systems",
+    "id": "should-aid-focus-on-a-few"
+   },
+   {
+    "text": "Is aid or a change in global rules the bigger lever against poverty?",
+    "kind": "empirical",
+    "why": "Aid is the most visible transfer from rich to poor countries, but trade, debt, tax, migration and climate policy move far larger sums, and their effects on poverty are harder to attribute.",
+    "detail": "Those who see aid as the bigger lever note that it reaches the poorest people and places directly, including fragile states that investors and lenders avoid, while debt relief, trade preferences and tax reform mainly help middle-income countries with something to export or tax. Aid has paid for the largest global health gains of the past quarter-century, from AIDS treatment to vaccine coverage, through bodies such as the Global Fund and Gavi, and rules reform is slow and uncertain.\n\nThose who see the rules as bigger point to remittances several times larger than aid, and to the figure Barbados’s prime minister, Mia Mottley, cited in December 2025: in 2023 developing countries had $68 billion in net debt outflows, with more leaving in repayments and interest than arrived in new financing. Michael Clemens and others argue that letting more people work in rich countries would do more against poverty than any feasible increase in aid.",
+    "lean_label_a": "Aid budgets",
+    "lean_label_b": "Global rules",
+    "id": "is-aid-or-a-fairer-set"
+   },
+   {
+    "text": "Does aid buy donors security and influence?",
+    "kind": "empirical",
+    "why": "Influence is hard to measure and has many causes at once. The deep US cuts of 2025, made while China remained a large lender, put the claim that aid wins friends to a practical test.",
+    "detail": "Those who say it does cite a 2014 study by Benjamin Goldsmith, Yusaku Horiuchi and Terence Wood that linked PEPFAR spending to more favorable views of the United States in recipient countries, and note that global health aid stops epidemics such as Ebola and mpox before they reach donor countries. AidData reports that China lent about $140 billion in 2023, more than twice as much as the United States. Gallup’s world poll found median approval of US leadership fell from 39 percent in 2024 to 31 percent in 2025, below China’s 36 percent, though Gallup does not attribute the change to aid.\n\nThose who say it does not cite Secretary of State Marco Rubio’s figure that sub-Saharan African countries voted with the United States only 29 percent of the time on key UN resolutions in 2023, despite decades of aid, and William Ruger’s Senate testimony in February 2025 that aid does not reliably keep states on a donor’s side and that fears of a vacuum filled by China are overstated. AidData also finds that more than three-quarters of China’s current overseas lending goes to upper-middle-income and high-income countries rather than the poorest.",
+    "lean_label_a": "Buys influence",
+    "lean_label_b": "Not reliably",
+    "id": "does-aid-buy-donors-security-and"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Restore and expand aid budgets",
+    "color_key": "green",
+    "steelman": "Aid is one of the best things rich countries do with public money; the cuts stopped medicines mid-supply, and the first task is to stop the dying by restoring the money.",
+    "detail": "For less than half of one percent of national income, aid has helped cut deaths of children under 5 to 4.6 million in 2024, kept millions of people on HIV treatment, nearly eradicated polio and fed millions through famines. The cuts of 2025 and 2026 were not a considered reform but a demolition: clinics closed and the humanitarian system was left badly short at a time of record need in Sudan, Gaza, Yemen and the Sahel. The Gates Foundation projects that child deaths rose in 2025 for the first time this century, and the authors of the Lancet study of USAID join us in calling for the cuts to be reversed. Donors promised to give 0.7 percent of their income, and the countries that keep the promise show it is affordable. Restoring budgets serves donors too: pandemics, famines and state collapse do not stay where they start, and the goodwill decades of aid earned is being spent down fast. Where budgets are tight, there are other ways to find tens of billions of dollars, such as taxing wealth hidden in tax havens.\n\nTo the charge that aid fails to produce growth and breeds dependency, we reply that most aid was never meant to drive GDP: it pays for health, food and relief, where the results are measured in lives. Countries do graduate from aid, and the path to self-reliance is a planned transition with rising domestic financing, not an overnight cutoff. We support reform and transparency, but the cure for imperfect programs is fixing them, not ending the ones that work. As the ONE Campaign’s president, Ndidi Okonkwo Nwuneli, put it, “the answer is not retreat – it is stronger partnership.”",
+    "proponents": "ONE Campaign; Oxfam",
+    "id": "restore-and-expand-aid-budgets"
+   },
+   {
+    "name": "Tie aid to the donor’s national interest",
+    "color_key": "blue",
+    "steelman": "Aid is a tool of foreign policy paid for by taxpayers, so it should be smaller, targeted and time-limited, and judged by what it does for the country that gives it.",
+    "detail": "For decades aid was run as an open-ended charity by an industry of contractors and international NGOs, with high overheads, little accountability and programs that promoted the causes of their staff rather than the interests of the people paying. Development goals were rarely met, and the countries that received the most did not reliably stand with us. The answer is aid that is smaller, targeted, time-limited and transactional: bilateral agreements with governments that commit their own money, benchmarks that end support as countries become self-reliant, and a shift from grants to trade and investment, which is what actually lifts countries out of poverty. As Secretary of State Marco Rubio put it when USAID closed, the guide is “trade over aid, opportunity over dependency, and investment over assistance.” The America First Global Health Strategy applies the model: keep funding medicines and frontline workers, cut the overhead, and require partners to pay a rising share.\n\nTo the charge that the cuts are killing people, we reply that funding for lifesaving commodities and frontline workers has been kept, that the number of people on HIV treatment has held up, and that model-based death tolls assume no one steps in when the whole point is that partner governments must. Open-ended aid has costs too, in dependency and in money that never reached patients, and a program the public supports will save more lives over time than a larger one that loses public consent. Some of us, like the Heritage Foundation’s Max Primorac, would cut the aid budget by at least half; others want to keep larger health and humanitarian budgets under State Department control.",
+    "proponents": "US Department of State; Marco Rubio; Heritage Foundation; Max Primorac",
+    "id": "tie-aid-to-the-donor-s"
+   },
+   {
+    "name": "Concentrate aid on proven, cost-effective programs",
+    "color_key": "amber",
+    "steelman": "The same budget can save far more lives if it moves to the few programs rigorous evidence shows work; with money falling, triage is no longer optional.",
+    "detail": "The fight over how much aid to give has crowded out the more important question of what it buys. Aid has been spread across too many countries, sectors and objectives; as Rachel Glennerster and Siddhartha Haria of the Center for Global Development put it, projects are “far too complicated, resembling a Christmas tree weighed down with everyone’s pet cause.” The gap in cost per life saved between the best and the average program is very large, so money does far more good when it moves to what rigorous evidence shows works: vaccines, bed nets and malaria drugs, HIV treatment, treatment for severe malnutrition, structured teaching and cash transfers. In a Kenyan experiment published in 2022 by Egger and colleagues, cash transfers of about $1,000 to poor households generated local economic activity of about 2.5 times the amount, without meaningful inflation. PEPFAR and the Global Fund, which concentrated on a few diseases and measured results, show what focus can do.\n\nDone well, triage could protect most of the lives at stake even with less money, and measurable programs are the ones that can win back public trust, because their results can be shown. To the charge that we neglect health systems and long-run development, we reply that we oppose funding them by default without evidence, not the goals themselves; where system-building has been shown to work, it belongs on the list. Nor do we accept the cuts: we argue for larger budgets for proven programs, and some of us, like the Gates Foundation, pair the call to “target scarce resources where they save the most lives” with calls to protect funding.",
+    "proponents": "Gates Foundation; Rachel Glennerster; Dean Karlan; Siddhartha Haria",
+    "id": "concentrate-aid-on-proven-cost-effective"
+   },
+   {
+    "name": "Reform global finance to end aid dependency",
+    "color_key": "rust",
+    "steelman": "Aid on donors’ terms comes and goes with donor politics; poor countries need fair debt terms, affordable capital and a voice in the rules, so that aid becomes unnecessary.",
+    "detail": "Asking how much rich countries should give misframes the problem. Aid is small next to the flows their rules shape: debt payments that take more out of developing countries than new lending brings in, tax rules and illicit flows that let profits escape, credit ratings and lending terms that make borrowing for roads, power and climate resilience prohibitively expensive, trade rules that keep poor countries exporting raw materials, and climate damage caused mostly by rich countries. As Barbados’s prime minister, Mia Mottley, says, we call “for the rules of the game to change through more inclusive governance and decision-making.” Aid on donors’ terms shifts accountability from citizens to foreign agencies, and 2025 showed how quickly it can vanish. Ghana’s president, John Dramani Mahama, said at Davos of Africa’s reliance on donors for health and education: “This isn’t sovereignty. It is a trap.”\n\nWhat poor countries need is fair access to capital, debt terms that pause in disasters, a voice in the World Bank and IMF, value from their own minerals, and the domestic revenue to pay for their own health systems; IHME researchers find that 49 of 54 African countries have raised health spending. We do not oppose emergency aid, but the speed of the 2025 cuts shows why poor countries cannot build their health systems on donor money. Reform is already moving through the G20, the multilateral development banks and the 2025 Seville financing conference, and every year spent debating aid budgets rather than debt and tax rules prolongs the dependency that donors and recipients both say they want to end.",
+    "proponents": "Bridgetown Initiative; Mia Mottley; John Dramani Mahama",
+    "id": "reform-global-finance-to-end-aid"
+   },
+   {
+    "name": "Phase out government development aid",
+    "color_key": "purple",
+    "steelman": "Sixty years of development aid have not delivered the growth promised; it props up rulers rather than citizens, so keep disaster relief and wind the rest down.",
+    "detail": "The countries that escaped poverty, in East Asia and elsewhere, did it through markets, trade, property rights and investment, while many of those that received the most aid relative to their economies stagnated. Aid flows to governments, so it strengthens rulers rather than citizens, rewards poor policy with more money, fuels corruption and conflict, and relieves governments of the need to raise taxes and answer to their people. It also sustains a self-interested industry of agencies and contractors in donor capitals. As Dambisa Moyo put it, “Until we get rid of the aid culture and the aid system, we will not get good leadership.” Disaster relief is different and can continue, but government-to-government development aid should be wound down, the money left with taxpayers, and rich countries’ markets opened to poor countries’ exports.\n\nTo the charge that ending aid will kill people who depend on aid-funded medicines, we reply that we support emergency and humanitarian relief, and that health programs that genuinely save lives can be funded by philanthropy and by recipient governments, which can pay more when donors stop paying for them. The death projections assume aid works as advertised, which is the very thing in question, and the long-run cost of dependency, in weaker governments and slower growth, falls on far more people. Moyo would move African governments toward bond markets, investment and trade within a few years; the Cato Institute would end US government development aid while keeping disaster relief.",
+    "proponents": "Cato Institute; Ian Vásquez; Dambisa Moyo",
+    "id": "phase-out-government-development-aid"
+   }
+  ],
+  "crux": {
+   "lead": "Does aid achieve what would not happen without it, and what do donors owe people abroad?",
+   "lead_highlight": "what would not happen without it",
+   "subtitle": "Most arguments here come down to two things: how much good aid does beyond what poor countries’ governments, markets, families and other donors would do anyway, and how much weight a government should give that good against the claims of its own citizens and interests.",
+   "empirical": "This half can be measured. A large cut in aid is, in effect, a natural experiment: household surveys, death records and program data in the countries that lose the most show how many deaths and how much lasting harm follow, how far local governments and other donors fill the gap, and whether countries made to carry more of the cost end up with stronger health systems or weaker ones.",
+   "values": "No data settles how much a government owes people who are not its citizens; whether aid is charity, a duty, repayment for past and present harms, or an investment that must pay the donor back; or who should decide how it is used. A reader sure that aid saves lives cheaply can still hold that it is not the state’s job, and a doubter of its record can still back it as a duty or as reparation."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Explore the OECD’s official aid data",
+    "description": "The OECD Data Explorer holds the official figures on how much each donor gives, as a share of income, by sector and by recipient, back to 1960.",
+    "url": "https://data-explorer.oecd.org/",
+    "for_position": null,
+    "id": "explore-the-oecd-s-official-aid"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your members of Congress where you stand on foreign aid funding",
+    "description": "Congress sets foreign aid funding each year in its State and foreign operations bill; find your representative to tell them where you stand.",
+    "url": "https://www.house.gov/representatives/find-your-representative",
+    "for_position": null,
+    "id": "tell-your-members-of-congress-where"
+   },
+   {
+    "kind": "policy",
+    "title": "Email Congress to protect foreign assistance",
+    "description": "The ONE Campaign’s action page sends a prewritten message urging lawmakers to protect foreign assistance in the coming funding bill. Open to US residents only.",
+    "url": "https://act.one.org/letter/congress-foreign-assistance-response-email-2025-us",
+    "for_position": "Restore and expand aid budgets",
+    "id": "email-congress-to-protect-foreign-assistance"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case for aid that serves American interests",
+    "description": "Secretary of State Marco Rubio’s statement on closing USAID sets out the trade-over-aid, time-limited model that the America First Global Health Strategy applies to health.",
+    "url": "https://statedept.substack.com/p/making-foreign-aid-great-again",
+    "for_position": "Tie aid to the donor’s national interest",
+    "id": "read-the-case-for-aid-that"
+   },
+   {
+    "kind": "donate",
+    "title": "Fund the most cost-effective programs",
+    "description": "GiveWell recommends charities, such as malaria and vaccination programs, that its research finds save the most lives per dollar.",
+    "url": "https://www.givewell.org/charities/top-charities",
+    "for_position": "Concentrate aid on proven, cost-effective programs",
+    "id": "fund-the-most-cost-effective-programs"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Learn about the Bridgetown Initiative",
+    "description": "Barbados’s initiative sets out proposals to reform debt, lending rules and the international financial architecture for vulnerable countries.",
+    "url": "https://www.bridgetown-initiative.org/",
+    "for_position": "Reform global finance to end aid dependency",
+    "id": "learn-about-the-bridgetown-initiative"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case for ending government development aid",
+    "description": "The Cato Institute’s handbook chapter on foreign aid and economic development argues for abolishing USAID and ending government-to-government aid.",
+    "url": "https://www.cato.org/cato-handbook-policymakers/cato-handbook-policymakers-9th-edition-2022/foreign-aid-economic-development",
+    "for_position": "Phase out government development aid",
+    "id": "read-the-case-for-ending-government"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Track the new US global health agreements",
+    "description": "KFF’s tracker lists every America First health agreement with its US funding, partner co-investment and change from previous US funding.",
+    "url": "https://www.kff.org/global-health-policy/kff-tracker-america-first-mou-bilateral-global-health-agreements/",
+    "for_position": null,
+    "id": "track-the-new-us-global-health"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Compare donors’ aid policies",
+    "description": "Donor Tracker profiles each major donor’s aid budget, priorities and recent cuts, updated as governments announce them.",
+    "url": "https://donortracker.org/",
+    "for_position": null,
+    "id": "compare-donors-aid-policies"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read GAO’s audit of the US aid overhaul",
+    "description": "The Government Accountability Office’s September 2026 report documents what happened to USAID’s awards and staff and how the decisions were made.",
+    "url": "https://www.gao.gov/assets/gao-26-108607.pdf",
+    "for_position": null,
+    "id": "read-gao-s-audit-of-the"
+   }
+  ]
+ }
 }

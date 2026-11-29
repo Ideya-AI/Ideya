@@ -1,12 +1,14 @@
 {
  "slug": "free-speech-hate-speech-law",
  "title": "Free Speech & Hate Speech",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-27T11:20:24+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Legal limits on hate speech: US First Amendment against European models. Law, not platform moderation.",
  "primary_category": "governance",
+ "icon": "chat-text",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact public-square scene grouped in the center with wide white margins, nothing touching the edges: a large empty wooden soapbox crate standing on the crest of a small rounded park mound as the dominant focal mass, filled; one large blank rounded speech bubble with no text rising above the crate; a thick closed law book lying flat at the foot of the crate, overlapping its lower corner, a ribbon bookmark hanging from its pages; a medium old-fashioned street lamp on the right behind the mound; a winding park path curving across the whole frame from the foreground past the crate to a small round tree in the distance.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #6a62b0, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: people, hands, faces, mouths, megaphones, microphones, loudspeakers, lecterns, smartphones, screens, a stack of speech bubbles, tape over a mouth, padlocks, chains, gags, handcuffs, scissors, flames, burning books, crossed-out symbols, red or warning signs, scales of justice, gavels, flags, religious symbols, text, letters, numbers or the section sign on the book, a frame or border, a second color",
  "categories": [
   "digital",
   "society"
@@ -15,5 +17,696 @@
   "content-moderation-free-speech",
   "democratic-backsliding-populism",
   "money-in-politics"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Most democracies criminalize stirring up hatred against groups; the US does not. At issue is whether such laws protect minorities more than they chill debate.",
+   "scope_covered": "Criminal and civil laws against hateful expression, how they are enforced, the international human rights standard between the US and European models, and fights over writing or repealing them.",
+   "scope_excluded": "How platforms moderate their services and the laws on platform liability, such as Section 230 and the EU’s Digital Services Act, and hate crime laws that punish biased conduct rather than expression.",
+   "why_now": "On November 24, 2026 Alberta’s government announced a Sovereignty Act motion to shield religious and political speech from Canada’s Combatting Hate Act, which took effect on July 18, 2026, wrote a definition of hatred into the Criminal Code and repealed a defense for good-faith religious opinion.",
+   "why_now_source_label": "Medicine Hat News",
+   "why_now_source_url": "https://medicinehatnews.com/news/local-news/2026/11/25/alberta-invokes-symbolic-sovereignty-act-over-federal-hate-law/"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Maximum prison term for the main offense of stirring up or inciting hatred",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "years",
+     "series": [
+      {
+       "label": "England and Wales",
+       "value": "7",
+       "highlight": true
+      },
+      {
+       "label": "Scotland",
+       "value": "7",
+       "highlight": false
+      },
+      {
+       "label": "Germany",
+       "value": "5",
+       "highlight": false
+      },
+      {
+       "label": "Canada",
+       "value": "2",
+       "highlight": false
+      },
+      {
+       "label": "United States (none)",
+       "value": "0",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The main hatred offense carries up to seven years in England and Wales and in Scotland, five in Germany and two in Canada; the US has no such offense. Each row is from that country’s statute.",
+     "detail": "England and Wales raised the maximum for its stirring-up offenses under Part 3 of the Public Order Act 1986 from two years to seven in 2001, and no prosecution may begin without the Attorney General’s consent. Scotland’s 2021 hate crime law sets the same maximum and requires courts, in judging whether conduct was reasonable, to have particular regard to the right to express ideas that “offend, shock or disturb.” Germany’s Criminal Code punishes incitement to hatred under section 130(1) with three months to five years, and Holocaust denial under section 130(3) with up to five years. Canada’s willful promotion of hatred, section 319(2) of its Criminal Code, also requires the Attorney General’s consent to prosecute. The United States has no criminal offense for hateful expression as such: speech can be punished only if it falls into a narrow unprotected category such as incitement, true threats or harassment.",
+     "source_label": "Public Order Act 1986, s. 27 (legislation.gov.uk), and each country’s criminal statute",
+     "source_url": "https://www.legislation.gov.uk/ukpga/1986/64/section/27",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "maximum-prison-term-for-the-main"
+    },
+    {
+     "label": "Supreme Court justices in the majority in Snyder v. Phelps",
+     "viz": "radial",
+     "wide": false,
+     "value": "8",
+     "unit": "of 9",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2011 the US Supreme Court ruled 8 to 1 that the Westboro Baptist Church could not be held liable for picketing a soldier’s funeral with signs attacking gay people and the military.",
+     "detail": "Chief Justice John Roberts wrote that “this Nation has chosen to protect even hurtful speech on public issues to ensure that public debate is not stifled”; Justice Samuel Alito dissented. The case is one of several that define the American model. Brandenburg v. Ohio (1969) held that the state may not punish advocacy of force “except where such advocacy is directed to inciting or producing imminent lawless action and is likely to incite or produce such action.” In Matal v. Tam (2017), striking down a ban on registering disparaging trademarks, Justice Alito wrote for four justices that “the proudest boast of our free speech jurisprudence is that we protect the freedom to express ‘the thought that we hate.’”",
+     "source_label": "Snyder v. Phelps, 562 U.S. 443 (2011), Legal Information Institute, Cornell Law School",
+     "source_url": "https://www.law.cornell.edu/supremecourt/text/09-751",
+     "source_published": "2011",
+     "source_accessed": "2026-11-27",
+     "id": "supreme-court-justices-in-the-majority"
+    },
+    {
+     "label": "People who say speech offensive to minorities should be allowed",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "United States",
+       "value": "67",
+       "highlight": true
+      },
+      {
+       "label": "Spain",
+       "value": "57",
+       "highlight": false
+      },
+      {
+       "label": "Australia",
+       "value": "56",
+       "highlight": false
+      },
+      {
+       "label": "United Kingdom",
+       "value": "54",
+       "highlight": false
+      },
+      {
+       "label": "Canada",
+       "value": "52",
+       "highlight": false
+      },
+      {
+       "label": "France",
+       "value": "51",
+       "highlight": false
+      },
+      {
+       "label": "Poland",
+       "value": "41",
+       "highlight": false
+      },
+      {
+       "label": "Italy",
+       "value": "32",
+       "highlight": false
+      },
+      {
+       "label": "Germany",
+       "value": "27",
+       "highlight": false
+      },
+      {
+       "label": "Japan",
+       "value": "14",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In Pew’s 2015 survey of 38 countries, 67 percent of Americans and 27 percent of Germans said people should be free to make statements offensive to minority groups in public.",
+     "detail": "Respondents chose between two statements: people should be able to make such statements publicly, or the government should be able to prevent them. The United States had the highest share choosing free expression, and the 38-country median was 35 percent, according to Pew’s November 2015 summary of the survey. That summary also reports a median of 49 percent across the six EU countries surveyed favoring government prevention, against 28 percent of Americans, and that within the US 40 percent of Millennials, 35 percent of Democrats and 18 percent of Republicans took the government side. Pew has not repeated the question across countries. A 2024 YouGov survey of 33 countries for the Future of Free Speech project found support for free speech in general ranging from 54 to 88 percent, lower and more divided support for statements offensive to minorities or religion, and the United States among the three countries with the largest drops since 2021; it publishes no comparable country table for this item.",
+     "source_label": "Pew Research Center, “People should be able to make statements that __ publicly” (spring 2015 survey)",
+     "source_url": "https://www.pewresearch.org/global/feature/free-speech/",
+     "source_published": "2015",
+     "source_accessed": "2026-11-27",
+     "id": "people-who-say-statements-offensive-to"
+    },
+    {
+     "label": "Americans who say hate speech should not be protected by the First Amendment",
+     "viz": "radial",
+     "wide": false,
+     "value": "45",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In FIRE’s 2022 survey, 45 percent of Americans said hate speech should not be protected; 57 percent correctly said the First Amendment does protect it.",
+     "detail": "The two figures answer different questions: whether people know the current law, under which hate speech is protected from government regulation, punishment or censorship, and whether they think it should be. FIRE, which campaigns against restrictions on hate speech, conducted the survey. Older polls with other wording show a partisan split: a 2015 YouGov poll found Americans narrowly in favor, 41 to 37 percent, of making it a crime to make public statements that would stir up hatred against particular groups, with Democrats in favor 51 to 26 percent (YouGov, May 2015).",
+     "source_label": "FIRE, “Video Lesson: What About Hate Speech?” (reporting FIRE’s 2022 survey)",
+     "source_url": "https://www.fire.org/research-learn/video-lesson-what-about-hate-speech",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-say-hate-speech-should"
+    },
+    {
+     "label": "Politically motivated incitement-to-hatred offenses recorded by German police",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "offenses",
+     "series": [
+      {
+       "label": "2019",
+       "value": "3,245",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "4,124",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "4,814",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "4,649",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "7,665",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "9,122",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "German police recorded 9,122 politically motivated incitement-to-hatred offenses in 2024, nearly triple 2019; the government reads this as rising hatred, critics as harsher enforcement.",
+     "detail": "The figures count offenses registered in the police system for politically motivated crime, not convictions. They come from the explanatory memorandum of the government’s 2026 bill to toughen the incitement offense, which gives the rise as the reason for the bill. The jump came in 2023, the year of the Hamas attack on Israel of October 7. Germany’s Federal Agency for Civic Education reports that antisemitic offenses rose from 2,641 in 2022 to 6,236 in 2024 and that hate postings online more than tripled over the same period. Jacob Mchangama and Jeff Kosseff of the Future of Free Speech project argue that German enforcement has itself grown steadily more aggressive, so that the count measures policing as well as hatred.",
+     "source_label": "German federal government bill, Bundesrat printed paper 588/26 (October 9, 2026), citing police crime reporting",
+     "source_url": "https://dserver.bundestag.de/brd/2026/0588-26.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "politically-motivated-incitement-to-hatred-offenses"
+    },
+    {
+     "label": "States party to the International Covenant on Civil and Political Rights",
+     "viz": "bar",
+     "wide": false,
+     "value": "175",
+     "unit": "states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "By 2026, 175 states had joined the ICCPR, whose Article 20(2) requires a ban on advocacy of hatred that incites discrimination, hostility or violence; the US joined with a reservation.",
+     "detail": "The US reservation, entered when it ratified on June 8, 1992, reads in part: “That article 20 does not authorize or require legislation or other action by the United States that would restrict the right of free speech and association protected by the Constitution and laws of the United States.” The United Kingdom, Australia, New Zealand and Malta reserved the right not to introduce further legislation under Article 20, on the ground that their existing law already covered it. Belgium, Denmark, Finland, Iceland, Luxembourg, the Netherlands, Norway and Switzerland entered reservations or declarations concerning only the ban on war propaganda in Article 20(1).",
+     "source_label": "United Nations Treaty Collection, ICCPR status (chapter IV.4)",
+     "source_url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "states-party-to-the-international-covenant"
+    },
+    {
+     "label": "People convicted of incitement to hatred in Germany",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "people",
+     "series": [
+      {
+       "label": "2019",
+       "value": "807",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "1,113",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "1,773",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "German courts convicted 1,773 people of incitement to hatred in 2024, more than double the 807 convicted in 2019.",
+     "detail": "The same government memorandum gives the number of people tried as well: 1,000 in 2019, 1,462 in 2023 and 2,231 in 2024. These are court outcomes for section 130 of the Criminal Code as a whole, which covers incitement to hatred, assaults on the dignity of groups, Holocaust denial and glorifying Nazi rule. The gap between about 9,100 politically motivated offenses recorded by police and about 2,200 people tried reflects unidentified suspects, discontinued cases and differences in how police and court statistics count.",
+     "source_label": "German federal government bill, Bundesrat printed paper 588/26 (October 9, 2026)",
+     "source_url": "https://dserver.bundestag.de/brd/2026/0588-26.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "people-convicted-of-incitement-to-hatred"
+    },
+    {
+     "label": "Hate crimes recorded by police in England and Wales",
+     "viz": "bar",
+     "wide": false,
+     "value": "146,825",
+     "unit": "offenses",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Police in England and Wales recorded 146,825 hate crimes in the year to March 2026, 7 percent more than the year before; 53 percent were public order offenses.",
+     "detail": "A hate crime is any offense the victim or anyone else perceives as motivated by hostility toward race, religion, sexual orientation, disability or transgender identity, so the count mixes violence with speech offenses: 40 percent were violence against the person, and malicious communications made up 39 percent of online hate crimes. Public order offenses include threatening or abusive words likely to cause harassment, alarm or distress, one route by which hateful speech is prosecuted in practice. By strand, race accounted for 107,926 offenses (up 9 percent), religion 11,419 (up 13 percent), sexual orientation 21,407 (down 1 percent), disability 10,140 (down 5 percent) and transgender identity 3,955 (down 4 percent); one offense can carry more than one motive.",
+     "source_label": "Home Office, Hate crime, England and Wales, year ending March 2026 (October 8, 2026)",
+     "source_url": "https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026/hate-crime-england-and-wales-year-ending-march-2026",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "hate-crimes-recorded-by-police-in"
+    },
+    {
+     "label": "Prosecutions for stirring up hatred in England and Wales",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "prosecutions",
+     "series": [
+      {
+       "label": "2014/15",
+       "value": "1",
+       "highlight": false
+      },
+      {
+       "label": "2015/16",
+       "value": "1",
+       "highlight": false
+      },
+      {
+       "label": "2016/17",
+       "value": "4",
+       "highlight": false
+      },
+      {
+       "label": "2017/18",
+       "value": "9",
+       "highlight": false
+      },
+      {
+       "label": "2018/19",
+       "value": "13",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Prosecutors in England and Wales brought 13 prosecutions for stirring up hatred in 2018/19, a rise the Crown Prosecution Service called a spike.",
+     "detail": "The 13 prosecutions produced 11 convictions; the 9 of 2017/18 produced 8. The CPS attributed the spike partly to attempts to stir up religious hatred after the Manchester Arena bombing and the London Bridge attack of 2017. The Law Commission calls these offenses “little used”: most so-called hate speech is prosecuted instead under section 127 of the Communications Act 2003, section 1 of the Malicious Communications Act 1988 and sections 4, 4A and 5 of the Public Order Act 1986. The best-known recent stirring-up case came after the 2024 Southport murders: Lucy Connolly pleaded guilty to distributing material intended to stir up racial hatred and was sentenced in October 2024 to 31 months in prison (sentencing remarks). For critics it was a jail term for a post; for supporters of the prosecution, a public call, posted the evening of the murders as unrest was building, to set fire to hotels housing asylum seekers.",
+     "source_label": "Law Commission, Hate crime laws: Final report (Law Com No 402, December 2021), citing CPS hate crime reports",
+     "source_url": "https://assets.publishing.service.gov.uk/media/61ba053ed3bf7f055eb9b8cf/Hate-crime-report-accessible.pdf",
+     "source_published": "2018/19",
+     "source_accessed": "2026-11-27",
+     "id": "prosecutions-for-stirring-up-hatred-in"
+    },
+    {
+     "label": "Police-reported hate crimes in Canada",
+     "viz": "bar",
+     "wide": false,
+     "value": "4,882",
+     "unit": "incidents",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Canadian police reported 4,882 hate crimes in 2024, 1 percent more than in 2023 and 169 percent more than in 2018.",
+     "detail": "The rate per 100,000 people rose 142 percent over the same period, to 11.9. The government cited the rise as the reason for the Combatting Hate Act, noting that in 2024, 70 percent of police-reported religion-motivated hate crimes targeted Jewish people and 17 percent Muslims, and that Black people made up 37 percent of victims of race- or ethnicity-motivated hate crimes (Department of Justice Canada, June 2026). The count includes the hate propaganda offenses of sections 318 to 320 of the Criminal Code, such as advocating genocide and willful promotion of hatred, but Statistics Canada does not report them separately. Police-reported figures depend on victims’ willingness to report and on police practice.",
+     "source_label": "Statistics Canada, The Daily, “Police-reported hate crime in Canada, 2024” (March 30, 2026)",
+     "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260330/dq260330a-eng.htm",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "police-reported-hate-crimes-in-canada"
+    },
+    {
+     "label": "Germans who feel they can freely express their political opinion",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "1991",
+       "value": "78",
+       "highlight": false
+      },
+      {
+       "label": "2003",
+       "value": "72",
+       "highlight": false
+      },
+      {
+       "label": "2017",
+       "value": "63",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "45",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "44",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "46",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2025, 46 percent of Germans said one can freely voice a political opinion, down from 78 percent in 1991; critics tie the fall to speech law, defenders to polarization.",
+     "detail": "Allensbach has asked for decades: “Do you have the feeling that in Germany one can freely say one’s political opinion, or is it better to be careful?” In 2025, 44 percent chose the second answer. The share saying they can speak freely was 63 percent or more in every reading from 1991 to 2017, then 45 percent in 2021, and has stayed near that level since. The question measures a felt climate of opinion, which includes social sanction as well as law. Critics of German speech law cite the series as evidence of a chilling effect; defenders note that the fall began before the most recent tightening of the law.",
+     "source_label": "Institut für Demoskopie Allensbach for the Frankfurter Allgemeine Zeitung, “Freiheit” (October 2025)",
+     "source_url": "https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Oktober2025_Freiheit.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "germans-who-feel-they-can-freely"
+    },
+    {
+     "label": "House of Commons third-reading vote for Canada’s Combatting Hate Act",
+     "viz": "radial",
+     "wide": false,
+     "value": "186",
+     "unit": "of 323 votes",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Canada’s House of Commons passed the Combatting Hate Act 186 to 137 on March 25, 2026; it received royal assent on June 18, 2026.",
+     "detail": "The bill was introduced on September 19, 2025. It defines hatred as “an emotion of an intense and extreme nature that is clearly associated with vilification and detestation” and makes it a crime to willfully promote hatred by publicly displaying terrorist symbols, two Nazi symbols or a noose. The removal of the good-faith religious opinion defense was added in the Commons justice committee, where Liberal MPs supported a Bloc Québécois amendment, and became the most disputed element; Conservative leader Pierre Poilievre called it an attack on freedom of expression and religion (CTV News). The Senate added the noose, did not restore the religious defense, and the Commons accepted its amendments 189 to 128 on June 17.",
+     "source_label": "Parliament of Canada, LEGISinfo, Bill C-9 (45th Parliament, 1st session)",
+     "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-9",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "house-of-commons-third-reading-vote"
+    },
+    {
+     "label": "Stirring-up-hatred charges reported to prosecutors in Scotland",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "charges",
+     "series": [
+      {
+       "label": "2024-25",
+       "value": "92",
+       "highlight": false
+      },
+      {
+       "label": "2025-26",
+       "value": "115",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Prosecutors in Scotland received 115 charges of stirring up hatred under the 2021 Act in 2025-26, up from 92 in the law’s first year.",
+     "detail": "The Hate Crime and Public Order (Scotland) Act 2021 came into force on April 1, 2024 and extended stirring-up offenses beyond race to age, disability, religion, sexual orientation, transgender identity and variations in sex characteristics; sex was left out pending a separate misogyny law. For race, the offense covers threatening, abusive or insulting behavior; for the other characteristics, only threatening or abusive behavior with intent. Race charges rose from 29 to 67, while charges for the other characteristics fell from 63 to 48, with no breakdown by characteristic. The figures count charges reported, not convictions. Charges with any hate element rose 17 percent, to 7,115.",
+     "source_label": "Crown Office and Procurator Fiscal Service, Hate crime in Scotland, 2025-26 (June 30, 2026)",
+     "source_url": "https://www.copfs.gov.uk/publications/hate-crime-in-scotland-2025-26/html/",
+     "source_published": "2025-26",
+     "source_accessed": "2026-11-27",
+     "id": "stirring-up-hatred-charges-reported-to"
+    },
+    {
+     "label": "UN Human Rights Council vote on religious hatred after Quran burnings",
+     "viz": "radial",
+     "wide": false,
+     "value": "28",
+     "unit": "of 47 states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In July 2023 the UN Human Rights Council voted 28 to 12, with 7 abstentions, for a resolution on religious hatred that Pakistan tabled after Quran burnings in Sweden.",
+     "detail": "Pakistan tabled resolution 53/1 on behalf of the Organisation of Islamic Cooperation after a Quran was burned outside a Stockholm mosque in June 2023. The twelve states voting against were Belgium, Costa Rica, the Czech Republic, Finland, France, Germany, Lithuania, Luxembourg, Montenegro, Romania, the United Kingdom and the United States (Al Jazeera). Explaining its vote, the UK said that “international human rights law provides us with narrowly defined parameters in which freedom of expression can be limited” (UK government, July 2023).",
+     "source_label": "UN Digital Library, Human Rights Council resolution 53/1 (July 12, 2023)",
+     "source_url": "https://digitallibrary.un.org/record/4017979?ln=en",
+     "source_published": "2023",
+     "source_accessed": "2026-11-27",
+     "id": "un-human-rights-council-vote-on"
+    },
+    {
+     "label": "People in England and Wales who say free speech is protected too little, about right or too much",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "About right",
+       "value": "44",
+       "highlight": true
+      },
+      {
+       "label": "Too little",
+       "value": "33",
+       "highlight": false
+      },
+      {
+       "label": "Too much",
+       "value": "19",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2025, 44 percent of people in England and Wales said free speech has about the right amount of protection, 33 percent too little and 19 percent too much.",
+     "detail": "The same survey found more concern for other freedoms: 59 percent said freedom from threats and abuse is under-protected and 41 percent said so of freedom from discrimination. Forty-nine percent leaned toward the view that people are too easily offended, against 29 percent who said people need to change the way they talk to be more sensitive. Race and ethnicity was the only topic on which a plurality favored avoiding offense over free speech. Those most concerned about the pace of social change were more likely to say free speech is under-protected (43 percent). A government advisory body commissioned the survey, with fieldwork from February 27 to March 5, 2025.",
+     "source_label": "Ipsos for the Commission for Countering Extremism, Freedom of Expression Survey: Findings Report (June 2025)",
+     "source_url": "https://assets.publishing.service.gov.uk/media/68776afd39d0452326e28f2d/190625+FoE+Survey+FINAL.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "people-in-england-and-wales-who"
+    },
+    {
+     "label": "European Parliament votes for making hate speech an EU crime",
+     "viz": "radial",
+     "wide": false,
+     "value": "397",
+     "unit": "of 544 votes",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The European Parliament voted 397 to 121, with 26 abstentions, in January 2024 to urge EU governments to add hate speech and hate crime to the crimes the EU can define for all members.",
+     "detail": "The European Commission proposed in December 2021 that hate speech and hate crime join the list of “EU crimes” in Article 83(1) of the Treaty on the Functioning of the European Union, which would allow common minimum definitions and penalties across member states. The step needs a unanimous decision of the Council of the EU, the body of member governments. Parliament’s resolution noted that the Council had made no progress in the two years since the proposal and urged it to act. The rapporteur, Maite Pagazaurtundúa, said: “We ask the Council to finally give the green light to the legislation against hate crime and hate speech at EU level.”",
+     "source_label": "European Parliament press release, “Time to criminalise hate speech and hate crime under EU law” (January 2024)",
+     "source_url": "https://www.europarl.europa.eu/news/en/press-room/20240112IPR16777/time-to-criminalise-hate-speech-and-hate-crime-under-eu-law",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "european-parliament-votes-for-making-hate"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Can “hatred” be defined tightly enough to spare ordinary political, religious and comic speech?",
+    "kind": "empirical",
+    "why": "Every hate speech law tries to separate incitement from offense, and every country has cases each side reads differently. The dispute is over how the laws work in practice, not over their text.",
+    "detail": "Those who say the lines hold point to thresholds set by courts and statutes. Since July 2026, Canada’s Criminal Code has used a definition of hatred drawn from Supreme Court of Canada rulings, confining it to an intense and extreme emotion, and says a statement does not promote hatred “solely because it discredits, humiliates, hurts or offends.” England’s Crown Prosecution Service tells Parliament that material stirring up only ridicule or dislike falls short, and prosecutions in both countries need the Attorney General’s consent. On this view the headline cases mostly involve communications offenses, non-crime incident records or calls to violence, and fixing those does not require giving up the incitement offenses.\n\nThose who say the lines creep point to steady expansion: from race to religion, sexual orientation, gender identity and disability; from incitement to insult; from prosecutors to police officers. They cite the arrest of comedy writer Graham Linehan in September 2025 on suspicion of inciting violence over posts about transgender people, which ended with no further action in October (Irish Times); the November 2024 police search of a Bavarian pensioner’s home after he shared a meme calling minister Robert Habeck a “Schwachkopf,” roughly “idiot,” though accounts differ on which post prompted it (Schwäbische Zeitung); and the recording of non-crime hate incidents against people who had committed no offense, which the Home Office decided in March 2026 to end in England and Wales. Vagueness, they argue, makes the process the punishment and teaches people to stay quiet.",
+    "lean_label_a": "Lines can hold",
+    "lean_label_b": "Lines creep",
+    "id": "can-hatred-be-defined-tightly-enough"
+   },
+   {
+    "text": "Do laws against hate speech reduce hate-motivated violence and discrimination?",
+    "kind": "empirical",
+    "why": "Both sides claim history and data, but the evidence is thin and confounded: countries with strict laws differ from the US in many other ways, and recorded offenses can move with enforcement and reporting as well as with hatred itself.",
+    "detail": "Those who say the laws help describe hateful speech as the first rung on a ladder to discrimination and violence, and law as a shaper of norms. Rwanda’s 1994 genocide was preceded and directed by radio and print propaganda, and the International Criminal Tribunal for Rwanda sentenced three media figures to 30 to 35 years; in England, the judge sentencing the 2017 Finsbury Park van attacker found he had been radicalized within a month by online hate material. They note that postwar Germany has seen no mass movement built on open antisemitic propaganda, and that a missing measured effect partly reflects how rarely the laws are enforced.\n\nThose who say the laws do not help argue there is no good evidence that they reduce violence and some that they do harm. The Weimar Republic prosecuted Nazi propagandists, Julius Streicher among them, again and again, and the trials gave them publicity and the aura of martyrs; the Nazis then turned the same emergency speech powers on their opponents. Prosecution, on this view, drives hateful views into closed channels where no one answers them and lets their holders claim persecution, a dynamic critics see in the growth of Germany’s AfD despite, or because of, prosecutions of its members.",
+    "lean_label_a": "Reduce harm",
+    "lean_label_b": "Don’t reduce harm",
+    "id": "do-laws-against-hate-speech-reduce"
+   },
+   {
+    "text": "Does protecting the dignity of minority groups justify punishing the expression of a viewpoint?",
+    "kind": "value",
+    "why": "Both sides accept that hateful speech wounds. They disagree on whether a democracy may punish an idea, as opposed to a threat or an act, because of the harm it does to the standing of its targets.",
+    "detail": "On the dignity side, the legal philosopher Jeremy Waldron argues that hate speech is a form of group defamation that attacks a public good: the assurance every member of a society needs that they will be treated as an equal and can walk down the street without being told they do not belong. A visible, lasting stream of signs and posts declaring that Muslims are vermin or Jews are conspirators is, on this view, an assault on the conditions of debate rather than a contribution to it, and the state may prohibit it as it prohibits libel. Germany’s constitution opens with the inviolability of human dignity, and its courts weigh speech against it.\n\nOn the free speech side, the American tradition and the European civil liberties groups that share it hold that the government may not decide which ideas are too offensive to be spoken, because that power will eventually be used by the wrong people against the wrong targets. The US Supreme Court applied that principle in Snyder v. Phelps, shielding a church’s antigay pickets at a soldier’s funeral because their signs spoke to public issues. On this view the state protects dignity by punishing what people do, not what they think, and the answer to hateful speech is more speech.",
+    "lean_label_a": "Dignity first",
+    "lean_label_b": "Free speech first",
+    "id": "does-protecting-the-dignity-of-minority"
+   },
+   {
+    "text": "Would hate speech laws be turned against minorities and dissenters by the governments that hold them?",
+    "kind": "empirical",
+    "why": "Each side can point to examples, abroad as much as at home. The dispute is whether the abuses come from the laws themselves or from failing institutions that would abuse any law.",
+    "detail": "Those who trust the safeguards say that in democracies with independent courts and prosecutors, the laws have been used mainly against the far right and violent extremists. England and Wales, where each prosecution needs the Attorney General’s consent, brought only a handful of stirring-up cases a year (Law Commission, 2021), and prosecutors traced part of the latest rise to efforts to inflame religious hatred after the 2017 terror attacks. The abuses critics cite come from authoritarian states such as Venezuela, Russia or Rwanda, which would misuse any statute, while juries, high thresholds and European Court of Human Rights review keep democracies from sliding.\n\nThose who expect abuse say the tools are only as safe as the next government. Venezuela’s 2017 Law Against Hatred carried terms of 10 to 20 years; the rights group Foro Penal counted 927 people charged under it by September 2026, and in the cases the press group IPYS documented, most were journalists and media workers (Bloomberg Línea). Jacob Mchangama and Jeff Kosseff argue that Germany’s laws “frequently shield governments from criticism” and are “sometimes used against those minorities they were designed to protect,” citing police action against pro-Palestinian protesters, Jewish protesters among them. In the US, Attorney General Pam Bondi’s September 2025 remark that “there’s free speech, and then there’s hate speech,” clarified the next day (FIRE), showed critics how such powers might look in hands they distrust.",
+    "lean_label_a": "Safeguards work",
+    "lean_label_b": "Laws get abused",
+    "id": "would-hate-speech-laws-be-turned"
+   },
+   {
+    "text": "Should denying the Holocaust and other atrocities be a crime?",
+    "kind": "value",
+    "why": "Memory laws are the sharpest form of the European model, since they punish a false claim about history rather than a call to action. EU law requires a version of them; the UN Human Rights Committee calls such laws incompatible with the Covenant.",
+    "detail": "Supporters, including the governments of Germany, France and most EU member states, argue that Holocaust denial is not a historical opinion but coded antisemitic incitement: it accuses Jews of inventing their own genocide for gain and is the founding move of neo-Nazi movements, and democracies owe a special duty to the victims and their descendants. EU law requires member states to punish public condoning, denial or gross trivialization of genocide and war crimes when likely to incite violence or hatred, and Canada’s Criminal Code makes it an offense to willfully promote antisemitism by condoning, denying or downplaying the Holocaust.\n\nOpponents argue that the state should not be the arbiter of historical truth, that criminalization turns cranks into martyrs and suggests the evidence cannot survive scrutiny, and that memory laws invite demands to protect other official histories, as in Poland’s 2018 law, softened within months, that made it an offense to attribute Nazi crimes to the Polish nation. The UN Human Rights Committee’s General Comment 34 states that “laws that penalize the expression of opinions about historical facts are incompatible” with the Covenant, and the European Court of Human Rights held in Perinçek v. Switzerland (2015) that convicting a Turkish politician for denying the Armenian genocide violated his freedom of expression.",
+    "lean_label_a": "Criminalize denial",
+    "lean_label_b": "Don’t criminalize",
+    "id": "should-denying-the-holocaust-and-other"
+   },
+   {
+    "text": "Should the law protect religions and sacred texts from insult, or only believers?",
+    "kind": "value",
+    "why": "Quran burnings in Sweden and Denmark in 2023 put the question back on Europe’s agenda after most of its blasphemy laws had been repealed. It divides Western democracies from many Muslim-majority states, and European democracies among themselves.",
+    "detail": "Those who would protect religion, led by the Organisation of Islamic Cooperation and its member states, argue that deliberate public desecration of a holy book is a form of advocacy of religious hatred, because it aims to humiliate a community of believers and inflame tensions. They see no principled difference between attacking a group directly and attacking what it holds most sacred.\n\nThose who would protect only believers, including the UN Human Rights Committee and the free expression group Article 19, argue that human rights attach to people, not beliefs, and that laws against insulting religion, however framed, revive blasphemy laws, shield the powerful within religions from internal critics and are used against religious minorities and apostates. Believers’ safety, they say, is protected by laws against threats, harassment and violence, not by banning insults to what they hold sacred, and the right to burn a book is also the right to criticize a church.",
+    "lean_label_a": "Protect religion",
+    "lean_label_b": "Protect believers",
+    "id": "should-the-law-protect-religions-and"
+   },
+   {
+    "text": "Should the United States press other democracies to loosen their speech laws?",
+    "kind": "value",
+    "why": "Since 2025 the US government has treated European and British speech law as a foreign policy issue. Some free speech advocates welcome the pressure; others, including some critics of hate speech laws, call it hypocritical or counterproductive.",
+    "detail": "Supporters of pressure, including Vice President JD Vance and the State Department under Marco Rubio, argue that European speech laws now reach Americans and American companies, that they are used to silence voters who object to immigration policy, and that the US may refuse visas to foreigners who work to suppress Americans’ lawful speech. Vance told the Munich Security Conference in February 2025, “In Britain, and across Europe, free speech, I fear, is in retreat,” and in December 2025 the State Department barred five Europeans it accused of pressuring tech firms to suppress American viewpoints, among them former EU commissioner Thierry Breton and the two leaders of the German anti-hate group HateAid (Al Jazeera).\n\nOpponents, including European governments that called the visa bans unjustified, argue that each democracy may strike its own balance between expression and dignity, shaped by its own history, and that European and national courts already police the line. They add that an administration that has revoked the visas of foreign students over pro-Palestinian activism is poorly placed to lecture, and some American free speech groups say pressure from a government that attacks the press at home weakens the case for free speech abroad.",
+    "lean_label_a": "Press allies",
+    "lean_label_b": "Defer to allies",
+    "id": "should-the-united-states-press-other"
+   },
+   {
+    "text": "Should a democracy bar people convicted of incitement from running for office?",
+    "kind": "value",
+    "why": "Germany’s 2026 bill would let courts bar anyone sentenced to at least a year for incitement to hatred from standing for election. Supporters call it militant democracy; critics say it would let courts remove candidates of one party.",
+    "detail": "Germany’s government argues that those who agitate aggressively against the constitution’s basic values have placed themselves outside democratic competition, that German law already lets courts remove the right to stand for office after other serious offenses, and that a democracy that learned from 1933 should not wait until its enemies hold office. Its bill would allow bans of two to five years and would also raise the maximum sentence for spreading content that incites hatred from three years to five (Bundesrat printed paper 588/26).\n\nCritics argue that disqualifying candidates for what they said, as distinct from corruption or violence, turns speech law into a way to settle elections, and that a one-year sentence says little about how dangerous a person is. They expect the measure to be read, rightly or wrongly, as aimed at AfD politicians such as Björn Höcke, who has been convicted of using a banned Nazi slogan. On this view an extremist candidate should be beaten at the polls, and courts that pick who may run lose the trust that makes their other judgments legitimate.",
+    "lean_label_a": "Allow a ban",
+    "lean_label_b": "Leave it to voters",
+    "id": "should-a-democracy-bar-people-convicted"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Criminalize stirring up hatred against protected groups",
+    "color_key": "green",
+    "steelman": "A democracy promises every citizen equal standing, and organized public hatred attacks that promise directly. Laws against stirring it up are narrow, and this is no time to disarm.",
+    "detail": "When posters, sermons and posts brand a group as subhuman, a danger or a conspiracy, the harm is not hurt feelings. It is the soil in which discrimination and violence grow. Europe learned that when propaganda prepared the ground for genocide, and wrote the lesson into its constitutions and into the International Covenant on Civil and Political Rights, which obliges states to prohibit incitement to hatred. The American alternative leaves targeted minorities to absorb whatever is hurled at them in the name of a marketplace of ideas that has never been a fair market for them. We differ on how far to go: Germany also punishes insults to a group’s dignity and Holocaust denial, Britain and Canada keep the offense narrower, and in the US a minority of scholars, such as Mari Matsuda, argue the First Amendment should allow group defamation laws, which the Supreme Court upheld in Beauharnais v. Illinois (1952) and has never formally overruled.\n\nThe laws we defend require intent or a likelihood of stirring up intense hatred, and they leave criticism, satire and argument alone. The European Court of Human Rights has repeatedly upheld incitement convictions, treating speech that negates the Convention’s values as outside its protection. The cases our critics cite are mostly police overreach under communications and public order laws, or the recording of non-crime incidents, not prosecutions for stirring up hatred, and they can be fixed without giving up the core offense: Britain decided in 2026 to stop recording non-crime hate incidents and kept its stirring-up laws.",
+    "proponents": "Government of Canada; Government of Germany; European Parliament; HateAid; Jeremy Waldron; Mari Matsuda",
+    "id": "criminalize-stirring-up-hatred-against-protected"
+   },
+   {
+    "name": "Punish only threats, harassment and violent incitement",
+    "color_key": "blue",
+    "steelman": "Punish threats, incitement to imminent violence and harassment, and stop there. Any law against hate speech hands officials the power to define hatred, and whoever holds it will use it.",
+    "detail": "Today that power is aimed at racists; tomorrow it reaches religious conservatives, pro-Palestinian protesters, gender-critical feminists or critics of the government. Europe’s laws have already grown from incitement against racial groups to insult, offense and online posts, and from prosecutors to police officers knocking on doors over tweets. They have not stopped the rise of the far right; they have handed it a grievance. Where propaganda did prepare mass killing, as in Nazi Germany and Rwanda, the propagandist was the state itself, and speech laws in its hands would have served the killers, not stopped them.\n\nThe line between advocacy and incitement is the one line that can be drawn without trusting officials to judge ideas, and American law already punishes the dangerous end through its rules on incitement, true threats, harassment and conspiracy. Hateful ideas are beaten by being answered, exposed and outvoted. The people who most needed free speech, from abolitionists to civil rights marchers to gay rights campaigners, were the minorities and dissenters that speech restrictions were used against; minorities are protected by equal rights, anti-discrimination law and the vigorous punishment of violence, not by policing opinion. Outside the US we work to repeal the broadest laws first: the Free Speech Union targets Britain’s communications offenses, and the Canadian Constitution Foundation fought Canada’s 2026 law as one that could criminalize mere offense. Many of us share Washington’s critique of European law, but not its methods.",
+    "proponents": "American Civil Liberties Union; Foundation for Individual Rights and Expression; Future of Free Speech; Jacob Mchangama; Free Speech Union; Canadian Constitution Foundation",
+    "id": "punish-only-threats-incitement-to-violence"
+   },
+   {
+    "name": "Prohibit only incitement as international law defines it",
+    "color_key": "amber",
+    "steelman": "The question is not whether to have hate speech law but where the line goes, and international law already draws it: ban incitement to discrimination, hostility or violence, and protect the rest.",
+    "detail": "States must prohibit the gravest form, advocacy of national, racial or religious hatred that amounts to incitement, judged by the UN’s six-part Rabat test: context, speaker, intent, content and form, extent, and likelihood of harm, including imminence. Below that line, offensive, shocking or bigoted opinions may be restricted only when necessary and proportionate, never merely for being offensive or wrong, and the UN Human Rights Committee holds that blasphemy laws breach the Covenant. We keep what each model gets right and reject where each overreaches: the American refusal to prohibit incitement to discrimination and hostility, and the European spread into group insult, memory laws, blasphemy-like bans and the policing of online offense.\n\nBritain shows the narrow line is workable: its stirring-up offenses are rarely used, and the cases that draw criticism come from its broad communications and public order laws. Keep the narrow offense and repeal or tighten the rest, as a July 2026 Prosperity Institute report proposed in calling for three communications offenses to be replaced by a single offense of intentionally menacing and targeted communication. Most hateful expression is best met with education, counter-speech, support for targeted communities and enforcement of anti-discrimination law. Over-broad laws have discredited hate speech regulation and handed its opponents their best cases.",
+    "proponents": "Article 19; UN Human Rights Committee; UN Office of the High Commissioner for Human Rights",
+    "id": "prohibit-only-incitement-as-international-law"
+   },
+   {
+    "name": "Ban the desecration of sacred texts and symbols",
+    "color_key": "rust",
+    "steelman": "Burning a community’s holy book in public is not an argument but an act meant to humiliate and provoke. Banning it leaves every argument about religion open.",
+    "detail": "International law already requires states to prohibit advocacy of religious hatred that incites discrimination, hostility or violence, and the staged desecration of the Quran outside mosques and embassies is exactly that. A state that bans burning a cross on a Black family’s lawn or painting swastikas on a synagogue, but protects burning a Quran outside a mosque, is not neutral. People remain free to criticize, mock in words and reject Islam or any faith; what is banned is a narrow category of conduct whose only purpose is to wound and inflame.\n\nThe consequences are not hypothetical. After the 2023 burnings Sweden raised its terror threat level from three to four on a five-point scale, and Denmark passed a law in December 2023, by 94 votes to 77, banning the improper treatment of writings of significant religious importance, on grounds of public safety. We differ in scope: the Organisation of Islamic Cooperation seeks an international norm protecting religions from defamation, while Denmark’s law covers only the physical treatment of texts and objects in public and exempts art where desecration is a minor element. A narrow ban on physical desecration is not a blasphemy law, and the objection comes mainly from states whose own laws protect symbols they treat as sacred, from national flags to Holocaust memory.",
+    "proponents": "Organisation of Islamic Cooperation; Government of Pakistan; Government of Denmark",
+    "id": "ban-the-desecration-of-sacred-texts"
+   }
+  ],
+  "crux": {
+   "lead": "Does punishing hateful speech short of threats protect minorities more than it endangers free debate?",
+   "lead_highlight": "protect minorities more than it endangers free debate",
+   "subtitle": "Nearly everyone agrees that threats, harassment and incitement to imminent violence may be punished, and that criticism of religions, governments and ideas must stay free. The fight is over the band between: speech that vilifies a group, denies its suffering or insults what it holds sacred, without urging any act.",
+   "empirical": "Part of this could be measured. Do places that enforce such laws see less hate-motivated violence and extremist recruitment than comparable places that do not, once reporting changes are counted? Does prosecuting prominent speakers shrink their movements or grow them? How often do the laws reach speech their own defenders would call legitimate, and are they turned over time against the minorities and dissenters they were meant to protect?",
+   "values": "Even with perfect evidence, a choice would remain. One side holds that a democracy owes its members an assurance of equal standing, so it may restrict some expressions of contempt for groups, as it restricts libel. The other holds that it owes them a government that never judges which ideas may be spoken, and must accept some harm rather than hand that power to any official."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Search court rulings on hate speech worldwide",
+    "description": "Columbia University’s Global Freedom of Expression database summarizes court decisions on hate speech from national, regional and international courts, showing how each legal model works in practice.",
+    "url": "https://globalfreedomofexpression.columbia.edu/",
+    "for_position": null,
+    "id": "search-court-rulings-on-hate-speech"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your Canadian MP what you think of the Combatting Hate Act",
+    "description": "The House of Commons directory finds your Member of Parliament by postal code, so you can tell them what you think of the 2026 law.",
+    "url": "https://www.ourcommons.ca/members/en",
+    "for_position": null,
+    "id": "tell-your-canadian-mp-what-you"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the Canadian government’s case for the Combatting Hate Act",
+    "description": "Canada’s Department of Justice sets out what the 2026 law does and does not cover, and why the government says stronger protections against hate were needed.",
+    "url": "https://justice.gc.ca/eng/csj-sjc/pl/c9/index.html",
+    "for_position": "Criminalize stirring up hatred against protected groups",
+    "id": "read-the-canadian-government-s-case"
+   },
+   {
+    "kind": "donate",
+    "title": "Back FIRE’s defense of protected speech",
+    "description": "The Foundation for Individual Rights and Expression litigates and campaigns against government restrictions on speech in the US, including attempts to punish hateful but lawful expression.",
+    "url": "https://www.fire.org/donate",
+    "for_position": "Punish only threats, harassment and violent incitement",
+    "id": "back-fire-s-defense-of-protected"
+   },
+   {
+    "kind": "donate",
+    "title": "Support Article 19’s work on the incitement threshold",
+    "description": "Article 19, a London-based free expression group, advises governments and courts on hate speech law using the Rabat Plan’s threshold test and campaigns against blasphemy and memory laws.",
+    "url": "https://www.article19.org/",
+    "for_position": "Prohibit only incitement as international law defines it",
+    "id": "support-article-19-s-work-on"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow the OIC’s campaign against religious hatred",
+    "description": "The Organisation of Islamic Cooperation publishes its statements and resolutions calling on states to prohibit desecration of the Quran and other acts it classes as incitement to religious hatred.",
+    "url": "https://www.oic-oci.org/",
+    "for_position": "Ban the desecration of sacred texts and symbols",
+    "id": "follow-the-oic-s-campaign-against"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the Law Commission’s review of hate crime law",
+    "description": "The Law Commission for England and Wales’s 2021 final report explains how stirring-up offenses work, how rarely they are prosecuted and the case for and against extending them.",
+    "url": "https://www.gov.uk/government/publications/hate-crime-laws-final-report",
+    "for_position": null,
+    "id": "read-the-law-commission-s-review"
+   },
+   {
+    "kind": "donate",
+    "title": "Support victims of online hate in Germany",
+    "description": "HateAid, a Berlin nonprofit, counsels people targeted by online hate and finances lawsuits against those who post it, using German criminal and civil law.",
+    "url": "https://hateaid.org/en/donate/",
+    "for_position": "Criminalize stirring up hatred against protected groups",
+    "id": "support-victims-of-online-hate-in"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Join the Free Speech Union",
+    "description": "The UK-based Free Speech Union campaigns against Britain’s communications offenses and police recording of lawful speech, and gives members legal help when they face action over what they said.",
+    "url": "https://freespeechunion.org/join/",
+    "for_position": "Punish only threats, harassment and violent incitement",
+    "id": "join-the-free-speech-union"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Look up how US courts treat hate speech",
+    "description": "The First Amendment Encyclopedia of the Free Speech Center at Middle Tennessee State University explains the Supreme Court cases that define the American approach to hateful speech.",
+    "url": "https://firstamendment.mtsu.edu/encyclopedia/",
+    "for_position": null,
+    "id": "look-up-how-us-courts-treat"
+   }
+  ]
+ }
 }

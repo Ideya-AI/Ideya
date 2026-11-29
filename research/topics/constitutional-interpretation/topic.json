@@ -1,12 +1,14 @@
 {
  "slug": "constitutional-interpretation",
  "title": "Constitutional Interpretation",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-28T03:20:56+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "How judges read constitutions and how far courts may override elected branches.",
  "primary_category": "governance",
+ "icon": "scroll",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large old parchment document standing upright as the dominant focal mass, its top and bottom edges curled into rolls, its face showing only a few blank ruled lines and one plain round wax seal near the bottom, filled; a pair of round reading spectacles resting across the lower roll of the parchment, overlapping it; a small quill standing in a round inkwell at the parchment's foot on the left; a small columned courthouse with a shallow dome on a distant rise at the right, partly hidden behind the parchment's edge; a winding path that runs from the front of the scene up the broad gently curved filled hill to the courthouse steps.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #6a62b0, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: any writing or letters or words on the parchment, flags, eagles, gavel, scales of justice, blindfolded justice figure, judges or robed figures, any people or faces, a crowd or protest, a tearing or burning or cracked document, a growing vine or chains on the document, two sides facing off, a frame or border, a second color",
  "categories": [
   "ethics"
  ],
@@ -15,5 +17,634 @@
   "who-should-rule-democracy-rivals",
   "money-in-politics",
   "electoral-system-design"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Judges and scholars divide over whether a constitution’s meaning is fixed or evolves, and over how far courts may overrule elected majorities.",
+   "scope_covered": "How judges read constitutions, from originalism to living and moral readings, and how far courts may override elected branches, in the US Supreme Court and in Israel, Britain, Canada, Germany, India, Poland, Hungary and Mexico, including court reforms such as term limits, adding justices and legislative override.",
+   "scope_excluded": "The merits of the policies courts rule on, such as abortion or guns; presidential power and the administrative state, which has its own topic; and statutory interpretation except where it bears on constitutional method.",
+   "why_now": "On June 30, 2026, in Trump v. Barbara, the US Supreme Court struck down an executive order denying citizenship to some children born in the United States. The majority and the main dissent both rested their case on what the Fourteenth Amendment’s Citizenship Clause originally meant.",
+   "why_now_source_label": "National Constitution Center",
+   "why_now_source_url": "https://constitutioncenter.org/blog/supreme-court-strikes-down-trumps-birthright-citizenship-executive-order-in-landmark-decision"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Supreme Court job approval",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% approve",
+     "series": [
+      {
+       "label": "2000",
+       "value": "62",
+       "highlight": false
+      },
+      {
+       "label": "2009",
+       "value": "61",
+       "highlight": false
+      },
+      {
+       "label": "2016",
+       "value": "45",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "53",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "40",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "44",
+       "highlight": false
+      },
+      {
+       "label": "2026",
+       "value": "34",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Gallup found 34 percent approval in September 2026, one point above its July 2026 record low; Marquette’s poll, which asks the question differently, found 47 percent in July.",
+     "detail": "Approval was near 60 percent in the early 2000s, slid through the 2010s, and fell to 40 percent in 2021 and 2022, the terms in which the six-justice conservative majority formed and overruled Roe v. Wade; 61 percent disapproved in September 2026. Approval splits sharply by party: 65 percent of Republicans, 31 percent of independents and 12 percent of Democrats approved, and in the same survey 43 percent called the Court too conservative, 17 percent too liberal and 35 percent about right. The Marquette Law School Poll, which forces a choice between approve and disapprove, finds higher approval; in late July 2026 it found 74 percent of Republicans, 35 percent of independents and 22 percent of Democrats approving (Marquette press release, August 2026). Both series agree on the direction and on the partisan gap. Defenders of originalism read the gap as a reaction to outcomes rather than to method; advocates of reform read it as a sign that the Court acts as a partisan body.",
+     "source_label": "Gallup, Supreme Court topline, September 2026",
+     "source_url": "https://news.gallup.com/file/poll/715046/260930SupremeCourt.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "supreme-court-job-approval"
+    },
+    {
+     "label": "Americans who say politics drives the justices",
+     "viz": "radial",
+     "wide": false,
+     "value": "58",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In July 2026, 58 percent of Americans said politics, not the law, most often motivates the justices’ decisions, up from 52 percent in May 2026; 42 percent said the law.",
+     "detail": "The poll makes respondents choose one of the two answers, so it measures a lean rather than a settled view. The split runs by party: 74 percent of Democrats and 59 percent of independents said politics, while a majority of Republicans, 57 percent, said the law. In the same survey of 1,076 adults, taken July 22 to 29, 2026, 54 percent said the Court was going out of its way to avoid a ruling President Trump might refuse to obey, and 55 percent said it rules in his favor often or fairly often.",
+     "source_label": "Marquette Law School Poll, press release of August 6, 2026",
+     "source_url": "https://law.marquette.edu/assets/community/poll/MLSPSC34/MLSPSC34PressRlease_CourtTopics.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-say-politics-drives-the"
+    },
+    {
+     "label": "Americans who want rulings based on today’s meaning",
+     "viz": "radial",
+     "wide": false,
+     "value": "55",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2018, 55 percent of Americans said the Supreme Court should rule on what the Constitution means in current times, and 41 percent on what it meant as originally written.",
+     "detail": "The answers had been tied at 46 percent each in October 2016. The split is partisan and generational: in 2018, 78 percent of Democrats and Democratic-leaning independents chose current times, up from 69 percent, against 30 percent of Republicans and Republican leaners; 77 percent of conservative Republicans chose the original meaning. Among adults under 50, 64 percent chose current times and 33 percent the original meaning. Many scholars call the two answers a false choice, since most originalists accept that fixed principles apply to new facts and most living constitutionalists start from the text. As of November 2026 this 2018 survey was the most recent national poll of the question found.",
+     "source_label": "Pew Research Center, May 11, 2018",
+     "source_url": "https://www.pewresearch.org/short-reads/2018/05/11/growing-share-of-americans-say-supreme-court-should-base-its-rulings-on-what-constitution-means-today/",
+     "source_published": "2018",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-want-rulings-based-on"
+    },
+    {
+     "label": "Supreme Court rulings split 6 to 3 on ideological lines",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% of rulings",
+     "series": [
+      {
+       "label": "2024–25 term",
+       "value": "9",
+       "highlight": false
+      },
+      {
+       "label": "2025–26 term",
+       "value": "22.7",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In the 2025–26 term, 22.7 percent of decisions split 6 to 3 on ideological lines, up from 9 percent the term before, while 44 percent were unanimous, about the average since 2005.",
+     "detail": "SCOTUSblog puts the average unanimity rate since 2005 at 44.5 percent, and the term before had 42.4 percent, so the Court agrees across its divide about as often as usual; what changed was the share of divided cases that broke along ideological lines, with the six Republican appointees against the three Democratic appointees. All 6 to 3 decisions rose from 15.2 to 28.8 percent of the docket. The three liberal justices dissented together in 24.2 percent of cases, up from 15 percent. Chief Justice Roberts and Justice Kavanaugh were each in the majority 95 percent of the time and Justice Barrett 92 percent; Justice Jackson was in the majority least often, 67 percent overall and 41 percent in divided cases.",
+     "source_label": "SCOTUSblog, “The 2025-26 term by the numbers,” July 1, 2026",
+     "source_url": "https://www.scotusblog.com/2026/07/the-2025-26-term-by-the-numbers/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "supreme-court-rulings-split-6-to"
+    },
+    {
+     "label": "Constitutions that provide for judicial review",
+     "viz": "radial",
+     "wide": false,
+     "value": "83",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2011, 83 percent of national constitutions explicitly gave courts the power to review whether laws are constitutional, up from 38 percent in 1951.",
+     "detail": "The exceptions include the United Kingdom, New Zealand and Israel, with variations. By the OECD’s count, 79 written constitutions designate a constitutional court or council, including those of 14 OECD countries such as Germany, Italy and Spain. Review spread after 1945 and again after 1989. Tom Ginsburg and Mila Versteeg, using data on 204 countries from 1781 to 2011, found adoption linked most strongly to domestic electoral politics, consistent with the theory that parties expecting to lose power adopt courts as insurance (Journal of Law, Economics, and Organization, 2014).",
+     "source_label": "OECD, Constitutions in OECD Countries (2022), citing Tom Ginsburg",
+     "source_url": "https://www.oecd.org/en/publications/constitutions-in-oecd-countries-a-comparative-study_ccb3ca1b-en/full-report/component-10.html",
+     "source_published": "2011",
+     "source_accessed": "2026-11-27",
+     "id": "constitutions-that-provide-for-judicial-review"
+    },
+    {
+     "label": "Americans who favor fixed terms for justices",
+     "viz": "radial",
+     "wide": false,
+     "value": "79",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In May 2026, 79 percent of Americans favored fixed terms for Supreme Court justices instead of life terms; adding justices split evenly, 50 percent for and 50 against.",
+     "detail": "Support for fixed terms was 48 percent strong and 31 percent somewhat; for adding justices, 17 percent strong and 33 percent somewhat, with 23 percent strongly opposed. According to its text, S. 5076, introduced on July 22, 2026 by Senator Sheldon Whitehouse and ten other Democratic senators, would give each president two appointments per term and limit justices to 18 years hearing appeals. Democrats won both chambers of Congress in the November 3, 2026 midterm elections, NPR reported.",
+     "source_label": "Marquette Law School Poll, toplines, May 2026",
+     "source_url": "https://law.marquette.edu/assets/community/poll/MLSPSC32/MLSPSC32Toplines.html",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "americans-who-favor-fixed-terms-for"
+    },
+    {
+     "label": "Constitutional amendments ratified, of those proposed",
+     "viz": "bar",
+     "wide": false,
+     "value": "27",
+     "unit": "of 11,985",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 11,985 measures to amend the US Constitution were proposed in Congress from 1789 to January 2025; 27 amendments have been ratified.",
+     "detail": "Article V requires two-thirds of both houses of Congress, or a convention called by two-thirds of the states, to propose an amendment, and three-quarters of the states to ratify it, a high bar by comparative standards. The first ten amendments, the Bill of Rights, were ratified together in 1791, and the most recent, the Twenty-seventh, in 1992. Living constitutionalists argue that this difficulty forces change through interpretation; originalists answer that amendment is the legitimate path for change and interpretation should not stand in for it.",
+     "source_label": "US Senate, Measures Proposed to Amend the Constitution",
+     "source_url": "https://www.senate.gov/legislative/MeasuresProposedToAmendTheConstitution.htm",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "constitutional-amendments-ratified-of-those-proposed"
+    },
+    {
+     "label": "Average years served by departing justices",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "years",
+     "series": [
+      {
+       "label": "Left 1789–1899",
+       "value": "15.5",
+       "highlight": false
+      },
+      {
+       "label": "Left 1900–1969",
+       "value": "14.0",
+       "highlight": false
+      },
+      {
+       "label": "Left 1970–2022",
+       "value": "26.8",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Justices who left the Supreme Court from 1970 to 2022 had served about 27 years on average, against 14 to 15.5 years for those who left in earlier eras.",
+     "detail": "The averages are computed from the Court’s list of oath and termination dates, counting a move from associate justice to chief justice as one tenure; the most recent departure was Justice Breyer’s on June 30, 2022. They match the figures of Steven Calabresi and James Lindgren, advocates of 18-year terms, who found an average of 14.9 years for justices leaving from 1789 to 1970 and 26.1 years for those leaving from 1970 to early 2006 (Harvard Journal of Law & Public Policy, 2006). Longer lives, later retirements and the appointment of younger justices all contribute. Justice Thomas, sworn in on October 23, 1991, had served more than 35 years as of November 2026.",
+     "source_label": "Supreme Court of the United States, Justices 1789 to Present; averages computed from its dates",
+     "source_url": "https://www.supremecourt.gov/about/members_text.aspx",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "average-years-served-by-departing-justices"
+    },
+    {
+     "label": "Israeli justices voting to annul the reasonableness law",
+     "viz": "bar",
+     "wide": false,
+     "value": "8",
+     "unit": "of 15",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "On January 1, 2024, Israel’s Supreme Court voted 8 to 7 to annul part of a Basic Law for the first time; a wider majority, counted differently by different sources, upheld its power to do so.",
+     "detail": "The annulled July 2023 amendment to Basic Law: The Judiciary had barred courts from reviewing government decisions for reasonableness. The Times of Israel counted 13 justices who accepted in principle the Court’s authority to review Basic Laws, with only Justices Noam Sohlberg and David Mintz denying it; the Israel Democracy Institute, which welcomed the ruling, counted at least 12. Israel has no single written constitution, and the Knesset passes Basic Laws, some by a simple majority, so whether a court may strike one down is a question of who holds the final word. On July 5, 2026, Israel’s cabinet voted to reject a later Supreme Court order on the media regulator, the first time an Israeli government said it would disregard a ruling of the Court, and President Isaac Herzog called defiance “a red line” (The National, July 6, 2026).",
+     "source_label": "Times of Israel, January 1, 2024",
+     "source_url": "https://www.timesofisrael.com/in-historic-ruling-high-court-strikes-down-key-judicial-overhaul-legislation/",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "israeli-justices-voting-to-annul-the"
+    },
+    {
+     "label": "UK declarations of incompatibility",
+     "viz": "bar",
+     "wide": false,
+     "value": "63",
+     "unit": "declarations",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "UK courts declared Acts of Parliament incompatible with the European Convention on Human Rights 63 times from October 2000 to July 2025; 13 were overturned on appeal.",
+     "detail": "A declaration does not strike down the law or bind the parties, and neither the government nor Parliament is legally obliged to respond, an arrangement the Ministry of Justice says “respects the supremacy of Parliament in the making of the law.” Of the 63, 46 had been fully addressed by July 2025: besides the 13 overturned, 16 by other legislation, 11 by remedial order, 5 where the provision had already been amended and 1 by various measures. Of the 17 still open, 7 were under government consideration, 6 had a remedial order proposed and 4 were open to appeal. Supporters of the model cite the record as proof that courts and legislatures can share the final word; some critics say Parliament nearly always complies, so courts in effect decide, and others that the lack of a binding remedy leaves rights unprotected.",
+     "source_label": "UK Ministry of Justice, Responding to human rights judgments 2024 to 2025 (CP 1415)",
+     "source_url": "https://assets.publishing.service.gov.uk/media/694579033022cdf03a0eb83b/Responding_to_human_rights_judgments_2024-2025__print_.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "uk-declarations-of-incompatibility"
+    },
+    {
+     "label": "Supreme Court decisions striking down laws, by decade",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "decisions",
+     "series": [
+      {
+       "label": "1930s",
+       "value": "63",
+       "highlight": false
+      },
+      {
+       "label": "1940s",
+       "value": "21",
+       "highlight": false
+      },
+      {
+       "label": "1950s",
+       "value": "23",
+       "highlight": false
+      },
+      {
+       "label": "1960s",
+       "value": "94",
+       "highlight": false
+      },
+      {
+       "label": "1970s",
+       "value": "138",
+       "highlight": false
+      },
+      {
+       "label": "1980s",
+       "value": "93",
+       "highlight": false
+      },
+      {
+       "label": "1990s",
+       "value": "71",
+       "highlight": false
+      },
+      {
+       "label": "2000s",
+       "value": "39",
+       "highlight": false
+      },
+      {
+       "label": "2010s",
+       "value": "47",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The Court struck down a federal, state or local law in 47 decisions in the 2010s, against a peak of 138 in the 1970s; about 985 in all through the 2020 term, 172 of them federal.",
+     "detail": "The decade counts are a tally of the rows in the Constitution Annotated’s table, which lists 172 decisions striking down federal laws and 813 striking down state or local laws. It counts decisions holding a law unconstitutional on its face, excluding as-applied rulings and cases decided on federal preemption, and its compilers call it a preliminary revision still under review. Counting differently gives different totals: the 2017 edition’s older list numbered 182 federal laws. The Court has struck down state and local laws far more often than federal ones. The peak came under the Warren and Burger Courts, when the Court applied the Bill of Rights and the Equal Protection Clause to the states. The 1860s to 1920s ranged from 24 to 82 decisions a decade.",
+     "source_label": "Library of Congress, Constitution Annotated (2022), Table of Laws Held Unconstitutional",
+     "source_url": "https://www.govinfo.gov/content/pkg/GPO-CONAN-2022/pdf/GPO-CONAN-2022-42.pdf",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "supreme-court-decisions-striking-down-laws"
+    },
+    {
+     "label": "Constitutional precedents the Court overruled, by decade",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "decisions",
+     "series": [
+      {
+       "label": "1930s",
+       "value": "11",
+       "highlight": false
+      },
+      {
+       "label": "1940s",
+       "value": "31",
+       "highlight": false
+      },
+      {
+       "label": "1950s",
+       "value": "6",
+       "highlight": false
+      },
+      {
+       "label": "1960s",
+       "value": "39",
+       "highlight": false
+      },
+      {
+       "label": "1970s",
+       "value": "34",
+       "highlight": false
+      },
+      {
+       "label": "1980s",
+       "value": "25",
+       "highlight": false
+      },
+      {
+       "label": "1990s",
+       "value": "23",
+       "highlight": false
+      },
+      {
+       "label": "2000s",
+       "value": "14",
+       "highlight": false
+      },
+      {
+       "label": "2010s",
+       "value": "12",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 235 Court decisions have overruled a constitutional precedent, most in the 1960s (39) and 12 in the 2010s; the table ends with Dobbs in 2022, and Trump v. Slaughter overruled another in 2026.",
+     "detail": "Counted from the rows of the Constitution Annotated’s table, the figures cover only explicit overrulings of constitutional decisions; its compilers note that whether a case was overruled is often disputed, and cases commentators consider silently overruled are left out. Before 1930 the count is 37 in all, and 2020 to 2022 added 3. After the table, in June 2026, Trump v. Slaughter overruled Humphrey’s Executor v. United States (1935), which had let Congress protect independent agency commissioners from removal by the president, SCOTUSblog reported. Overruling surged in the 1940s, when the Court abandoned its earlier limits on economic regulation, and peaked in the 1960s, when the Warren Court expanded criminal-procedure and civil rights protections. The Roberts Court has overruled less often by count, but its overrulings, including Janus v. AFSCME in 2018 and Dobbs v. Jackson Women’s Health Organization in 2022, which overruled Roe v. Wade and Planned Parenthood v. Casey, were among the most contested.",
+     "source_label": "Library of Congress, Constitution Annotated (2022), Table of Decisions Overruled",
+     "source_url": "https://www.govinfo.gov/content/pkg/GPO-CONAN-2022/pdf/GPO-CONAN-2022-42.pdf",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "constitutional-precedents-the-court-overruled-by"
+    },
+    {
+     "label": "Uses of Canada’s notwithstanding clause",
+     "viz": "bar",
+     "wide": false,
+     "value": "26",
+     "unit": "uses",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "By one 2026 count, Canadian governments invoked the Charter’s notwithstanding clause 26 times from 1982 to 2026, 12 of them since 2018; other counts differ by method.",
+     "detail": "Section 33 of the Charter of Rights and Freedoms lets a legislature shield a law from most Charter review for five years, renewable. Counts differ by whether each bill or each use within a bill is counted. By Charlie Buck’s count the clause was used only four times outside Quebec from 1982 to 2017; of the 12 uses since 2018, Quebec made 4, Ontario 3, Saskatchewan 2, Alberta 2 and New Brunswick 1. Justice Canada notes that the federal government has never invoked it. On November 27, 2026 the Supreme Court of Canada upheld almost all of Quebec’s Bill 21, a secularism law shielded by the clause, finding only its face-covering rule for members of the National Assembly in breach of the democratic rights in section 3; four of the seven judges held that courts may still declare a shielded law in breach of the Charter, though none issued such a declaration (CP24 and the Canadian Constitution Foundation, November 2026).",
+     "source_label": "Charlie Buck, Canadian Journal of Political Science (2026)",
+     "source_url": "https://www.cambridge.org/core/product/3CA5079B3FD4AD75314B9217429D7BFC/core-reader",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "uses-of-canada-s-notwithstanding-clause"
+    },
+    {
+     "label": "Turnout in Mexico’s first judicial election",
+     "viz": "radial",
+     "wide": false,
+     "value": "13",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 13 percent of eligible Mexicans voted in June 2025 to elect almost 2,700 judges, including the whole Supreme Court, against 61 percent in the 2024 general election.",
+     "detail": "The 2024 constitutional reform passed by President Andrés Manuel López Obrador’s Morena party and its allies replaced appointed judges with elected ones in two rounds, in 2025 and 2027. The National Electoral Institute estimated turnout at 12.57 to 13.32 percent, and around 20 percent of votes were invalid. President Claudia Sheinbaum called the vote “a complete success,” while a Goldman Sachs analyst said low turnout weakened its legitimacy (Reuters, June 2, 2025). Supporters present judicial elections as returning courts to the people; opponents argue they subordinate judges to the governing party.",
+     "source_label": "Mexico News Daily, June 2, 2025, reporting the National Electoral Institute",
+     "source_url": "https://mexiconewsdaily.com/news/despite-low-turnout-sheinbaum-judicial-election-great-success",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "turnout-in-mexico-s-first-judicial"
+    },
+    {
+     "label": "Average lifespan of national constitutions",
+     "viz": "bar",
+     "wide": false,
+     "value": "17",
+     "unit": "years",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "National constitutions written since 1789 have lasted 17 years on average, by the Comparative Constitutions Project’s 2009 estimate.",
+     "detail": "The authors’ book, The Endurance of National Constitutions (Cambridge University Press, 2009), adds that only half live more than nine years. The US Constitution, in force since 1789, is an extreme outlier, which is part of why the American debate turns on interpretation: a document that is rarely amended or replaced must be applied to conditions its authors did not foresee.",
+     "source_label": "Ginsburg, Elkins and Melton, “The Lifespan of Written Constitutions,” University of Chicago Law School (2009)",
+     "source_url": "https://www.law.uchicago.edu/node/1213",
+     "source_published": "2009",
+     "source_accessed": "2026-11-27",
+     "id": "average-lifespan-of-national-constitutions"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Is a constitution’s meaning fixed when it is adopted, or can it change without formal amendment?",
+    "kind": "value",
+    "why": "Everyone agrees the words stay the same while the facts they govern change. The dispute is whether broad phrases such as “equal protection” and “due process” mean what they meant to those who ratified them, or may be read in light of later understanding.",
+    "detail": "The case for fixed meaning rests on the source of a constitution’s authority: the people adopted a text with the meaning it had then, and that is the law they ratified. If judges may update it, the demanding amendment process is bypassed and the Constitution becomes whatever a majority of the Court believes it should be. Fixed meaning still reaches new facts, as when the ban on unreasonable searches covers thermal imaging, and a right that can grow by reinterpretation can also shrink.\n\nThe case for evolving meaning starts from how rarely the US Constitution can be amended: if change can come only through Article V, generations long dead govern a nation they could not imagine. The ratifiers of 1868 excluded women from voting and tolerated segregated schools, and few would accept rights limited to their expectations. Historians such as Jonathan Gienapp argue that the founders did not themselves treat a constitution as a fixed text, so originalism misreads the very history it relies on.",
+    "lean_label_a": "Meaning is fixed",
+    "lean_label_b": "Meaning evolves",
+    "id": "is-a-constitution-s-meaning-fixed"
+   },
+   {
+    "text": "Should courts or elected legislatures have the final word on what a constitution means?",
+    "kind": "value",
+    "why": "Judicial review lets unelected judges set aside laws passed by elected majorities. Whether that safeguards constitutional democracy or departs from it turns on how one weighs majority rule against protection from majorities.",
+    "detail": "For courts: a constitution the government can reinterpret at will limits nothing, and courts are the one institution insulated from the next election, so they can enforce rules against whichever majority holds power. Democracies rebuilt after dictatorship, from Germany in 1949 to South Africa in 1996, created strong constitutional courts for that reason. Nor is this rule by judges, Alexander Hamilton argued in Federalist 78: a constitution expresses the will of the people and a statute only that of their representatives, so a court that sets a statute aside puts the people above the legislature, not itself above both.\n\nFor legislatures: reasonable people disagree about what rights require, and the real question is who resolves those disagreements. Jeremy Waldron argues that elected legislatures, which give each citizen an equal voice, have a better claim than a handful of judges who also decide by majority vote. Britain’s courts may only declare a law incompatible with the European Convention on Human Rights, leaving Parliament to decide, and Canada’s notwithstanding clause lets a legislature override the courts for a limited time. Supporters of these shared models say they keep rights review while leaving the last word with voters.",
+    "lean_label_a": "Courts decide",
+    "lean_label_b": "Legislatures decide",
+    "id": "should-courts-or-elected-legislatures-have"
+   },
+   {
+    "text": "Does a commitment to original meaning constrain judges, or supply reasons for results they already prefer?",
+    "kind": "empirical",
+    "why": "Both sides can point to cases. The answer turns on how often originalist judges rule against the outcomes their politics would predict, and on whether the historical record is clear enough to decide hard cases.",
+    "detail": "Those who say it constrains point to rulings that cut against the appointing side. In Trump v. Barbara, Chief Justice Roberts and Justice Barrett, both appointed by Republican presidents, held on originalist grounds that the Citizenship Clause covers children born in the United States whatever their parents’ status. Justice Gorsuch’s textualist opinions in Bostock v. Clayton County (2020), extending job protection to gay and transgender workers, and McGirt v. Oklahoma (2020), holding that much of eastern Oklahoma remained a reservation, are their other standard examples.\n\nThose who say it rationalizes point to the ideological 6 to 3 splits in the most consequential cases, and to Barbara itself, where Justices Thomas and Gorsuch read the same history to the opposite answer. Judges choose the level of generality, the sources that count and when to follow precedent, and each choice leaves room for preference. They also cite the lower courts after New York State Rifle & Pistol Association v. Bruen (2022), which asked judges to test gun laws against historical tradition and produced splits on restraining orders, nonviolent felons and young adults within two years. Defenders answer that United States v. Rahimi (2024) clarified the test, requiring a fit with the principles behind historical laws rather than a historical twin.",
+    "lean_label_a": "It constrains",
+    "lean_label_b": "It rationalizes",
+    "id": "does-a-commitment-to-original-meaning"
+   },
+   {
+    "text": "When a government curbs its highest court, is it rebalancing power or removing a check on it?",
+    "kind": "value",
+    "why": "Changing how judges are chosen, limiting what courts may review, or refusing to obey a ruling are defended in Israel, Mexico, Hungary and Poland as correcting an unaccountable judiciary and condemned as a step toward unchecked government.",
+    "detail": "Supporters of curbing argue that some courts have taken powers no constitution gave them. Israel’s Supreme Court claimed in the 1990s, without a written constitution, the power to strike down Knesset laws, and applies a reasonableness standard that lets judges overrule ministers on policy; its sitting justices hold three of the nine seats on the committee that chooses new judges. A government that wins an election and finds its program blocked by a self-selecting court is, on this view, entitled to change the rules by legislation. Mexico’s government presented its 2024 reform as ending a judiciary that answered to elites rather than voters.\n\nCritics answer with the record since 2010. In Hungary the governing party used its two-thirds majority to cut the Constitutional Court’s jurisdiction and fill it with allies; in Poland the government elected in 2015 took control of the Constitutional Tribunal and the judicial council, which the Venice Commission warned in 2016 could make the Tribunal “ineffective as a guardian of the Constitution.” Removing the one body that can say no to a governing majority, they argue, leaves elections as the only check, and the same governments then change the electoral rules.",
+    "lean_label_a": "Rebalancing power",
+    "lean_label_b": "Removing a check",
+    "id": "when-a-government-curbs-its-highest"
+   },
+   {
+    "text": "Do strong courts protect minorities and democracy better than elected majorities do?",
+    "kind": "empirical",
+    "why": "The historical record cuts both ways, and no one can know what legislatures would have done without the courts. Political scientists disagree on how far courts lead public opinion and how far they follow it.",
+    "detail": "Those who credit courts cite gains that came before legislatures were ready: Brown v. Board of Education (1954) against school segregation, Loving v. Virginia (1967) against bans on interracial marriage, Obergefell v. Hodges (2015) for same-sex marriage, and the reapportionment cases of the 1960s that ended rural minority rule of state legislatures. John Hart Ely’s theory of representation reinforcement holds that courts are most needed where the political process is blocked, for minorities who cannot win at the ballot box and for election rules that entrench incumbents.\n\nThose who credit politics cite Dred Scott v. Sandford (1857), Plessy v. Ferguson (1896), Korematsu v. United States (1944), and the Court’s narrowing of the Voting Rights Act in Shelby County v. Holder (2013). Gerald Rosenberg’s The Hollow Hope (1991) found that school desegregation barely moved until Congress passed the Civil Rights Act of 1964 and tied federal money to compliance, and Robert Dahl found in 1957 that the Court rarely holds out long against a lawmaking majority. The Civil Rights Act, the Voting Rights Act and the Americans with Disabilities Act were all passed by Congress.",
+    "lean_label_a": "Courts do better",
+    "lean_label_b": "Elections do better",
+    "id": "do-strong-courts-protect-minorities-and"
+   },
+   {
+    "text": "Should US Supreme Court justices serve fixed terms instead of serving for life?",
+    "kind": "value",
+    "why": "Fixed terms poll well, but whether they would cool the fights over the Court or only change their timing is disputed, and scholars split on whether Congress could impose them by statute or only by constitutional amendment.",
+    "detail": "Supporters say life tenure lets the luck of deaths and retirements shape the law for a generation: one president appointed three justices in four years, another none in four. Eighteen-year terms with an appointment every two years would give each president two appointments per term, lower the stakes of each confirmation and end strategic retirements. Steven Calabresi and James Lindgren report that life tenure without a retirement age is rare among the world’s constitutional courts.\n\nOpponents say Article III’s tenure “during good Behaviour” exists so that judges never need to please anyone for their next job, and a justice leaving at 70 after 18 years would be eyeing law firms, books or politics. Regular appointments would tie the Court’s majority more closely to recent presidential elections, which they count as a cost to judicial independence. They also argue that each seat would still decide the Court’s balance, so confirmations would stay as bitter, and that because most proposals spare sitting justices, they would take decades to take full effect.",
+    "lean_label_a": "Fixed terms",
+    "lean_label_b": "Life tenure",
+    "id": "should-us-supreme-court-justices-serve"
+   },
+   {
+    "text": "How far should the Court stand by its own precedents when a majority thinks they were wrongly decided?",
+    "kind": "value",
+    "why": "Stability lets people rely on settled law, and correcting mistakes keeps the Court faithful to the Constitution. The Constitution says nothing about how to balance the two, and the justices themselves disagree.",
+    "detail": "Those who stress precedent say law that changes with the Court’s membership is politics with a delay. People plan their lives around constitutional rulings, and each overruling tells the public that the next majority may reverse this one; Dobbs undid a right that had stood for 49 years. A strong presumption for precedent also restrains judges, because it limits how far any single majority can move the law.\n\nThose who stress correction note that many admired decisions were overrulings, such as West Coast Hotel v. Parrish (1937), which ended the era of striking down labor laws. If precedent were binding, a wrong reading would become permanent and the Court would rank its own opinions above the Constitution. Justice Thomas has argued that a demonstrably erroneous precedent should not be followed, and Justice Kavanaugh, concurring in Ramos v. Louisiana (2020), listed landmark overrulings to show that the doctrine has never been absolute. Originalists themselves divide here, with Justices Barrett and Kavanaugh giving precedent more room than Justice Thomas.",
+    "lean_label_a": "Respect precedent",
+    "lean_label_b": "Correct errors",
+    "id": "how-far-should-the-court-stand"
+   },
+   {
+    "text": "Should judges read a constitution’s broad clauses in light of moral principles?",
+    "kind": "value",
+    "why": "Clauses that guarantee “liberty” are written in moral language, but choosing the moral theory that gives them content puts great power in judges’ hands. The question divides left and right alike, since the moral reading has defenders on each side.",
+    "detail": "Defenders of the moral reading say the framers wrote abstract principles into the text, and a faithful reader must take them as principles rather than as a list of the framers’ expectations. Ronald Dworkin asked judges to find the most principled account of equality or liberty that fits the law’s history. From the right, Adrian Vermeule’s common-good constitutionalism holds that the classical legal tradition always read law in light of its purpose, the common good, and that originalism, by claiming neutrality, hides the values it serves. Both say every method involves moral judgment and judges should exercise it openly.\n\nCritics answer that judges have no special training in moral philosophy and no democratic mandate to impose one, and that people disagree about equality or the common good as deeply as about anything. Under a moral reading, they argue, the side with more judges settles the moral questions of the day. Originalists and many legal positivists hold that a judge’s job is to apply the law the people enacted, leaving moral disagreement to legislation or amendment.",
+    "lean_label_a": "Moral reading",
+    "lean_label_b": "Enacted law",
+    "id": "should-judges-read-a-constitution-s"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Bind judges to the original meaning",
+    "color_key": "green",
+    "steelman": "A constitution is law because the people ratified it, and its words mean what they meant then; judges who update them take a choice that belongs to the people.",
+    "detail": "The American people ratified a particular text in 1788 and amended it at particular moments, most importantly with the Fourteenth Amendment in 1868, and the authority of those acts comes from the people who performed them. Originalism is the only approach that gives judges a standard outside themselves: the public meaning of the words, found in dictionaries, debates, early practice and the legal usage of the time. That does not freeze the law. Fixed principles apply to new facts, and the broad clauses were written broadly on purpose. It means the answer to a constitutional question is found, not chosen, and a judge who dislikes the answer should still give it. As Justice Amy Coney Barrett puts it, the original public meaning of the ratified text controls because “That was the law that the people ratified.” Even justices who reject the method now argue from text and history.\n\nTo the charge that originalism is politics in historical dress: every method can be abused, and the question is which leaves judges the least room. Disagreement among originalists is disagreement about evidence, which can be argued and checked, rather than about values, which cannot. To the charge that it ties the living to the dead: the living can amend the Constitution and pass laws, and what binds them is only the rule that judges may not change the law on their own. And to the charge that 1868 meanings would permit injustice, scholars such as Steven Calabresi and Michael McConnell have argued that the original meaning of the Fourteenth Amendment supports the Court’s rulings against racial segregation.",
+    "proponents": "The Heritage Foundation; Georgetown Center for the Constitution; Amy Coney Barrett; Clarence Thomas; Neil Gorsuch; Randy Barnett; Lawrence Solum; William Baude; Keith Whittington; Edwin Meese III",
+    "id": "bind-judges-to-the-original-meaning"
+   },
+   {
+    "name": "Apply constitutional principles to changing times",
+    "color_key": "blue",
+    "steelman": "The Constitution’s great clauses state principles, not a list of 1868 expectations, and each generation must apply them to its own world, as American law always has, case by case.",
+    "detail": "“Equal protection of the laws,” “due process of law,” “cruel and unusual punishments”: their authors chose the language of principle so that later generations would apply it. Reading those clauses as a catalog of the ratifiers’ expectations would freeze in place the prejudices of the societies that wrote them. Because the Constitution is among the hardest in the world to amend, interpretation has always been how American constitutional law adapts, and the working Constitution is the body of precedent built case by case, much like the common law, each decision tested against experience. Judges should read the text first, then weigh its purposes, the consequences of different readings, the values it protects and the lessons of precedent. As Justice Stephen Breyer put it, “it is not enough to stick to originalism.” That is the reasoning lawyers have always used, and it is more candid about the judgment involved than a method that claims history decides.\n\nTo the charge that an evolving Constitution means whatever judges want: judges are bound by text, precedent, the duty to give reasons and public scrutiny, the same constraints that discipline the common law, and David Strauss argues that precedent constrains more in practice than history does, because it is more specific and more widely shared. Originalism does not escape judgment either. Choosing the level of generality, the relevant date and the sources is itself a choice, and originalists divide over the same evidence, so the honest question is not whether judges exercise judgment but whether they do so openly.",
+    "proponents": "American Constitution Society; Stephen Breyer; Sonia Sotomayor; Elena Kagan; Ketanji Brown Jackson; David Strauss; Erwin Chemerinsky; Jonathan Gienapp",
+    "id": "apply-constitutional-principles-to-changing-times"
+   },
+   {
+    "name": "Protect courts’ power to check majorities",
+    "color_key": "amber",
+    "steelman": "Constitutions exist because majorities are not always right and those in power want to stay there; only a court the majority does not control can hold it to the rules.",
+    "detail": "The years since 2010 show what happens when that power goes. In Hungary and Poland, newly elected governments moved first against their constitutional courts, then against the media, the civil service and the electoral rules, and the courts that might have stopped them had already been neutralized. Israel has no written constitution, no second chamber, no federalism and a parliament controlled by the government, so its Supreme Court is almost the only check, and a government that refuses to recognize the Court’s rulings has crossed from reforming the judiciary to ruling without one. Courts make mistakes and should be criticized, appealed and, where necessary, reformed by amendment with broad consent. But a constitution whose guardian answers to the government it guards is no constitution at all, and judicial independence matters most when it is inconvenient. As the Venice Commission put it in 2016, “Making a constitutional court ineffective is inadmissible.”\n\nTo the charge that strong review is undemocratic: democracy is more than majority rule. It needs free elections, equal rights and limits that the majority of the moment cannot remove, and courts protect the conditions that make future majorities possible. Weak-form review can work where political culture supports it, as in Britain, but it depends on norms of restraint that cannot be assumed everywhere, and a parliament run by a single coalition is not a safe home for the final word. Where courts have failed minorities, the remedy is better judges and better constitutions, not unchecked power for the officials whose acts the courts review.",
+    "proponents": "Venice Commission of the Council of Europe; Israel Democracy Institute; Isaac Herzog; Aharon Barak; Institute for Justice; Aziz Huq",
+    "id": "protect-courts-power-to-check-majorities"
+   },
+   {
+    "name": "Return the final word to elected majorities",
+    "color_key": "rust",
+    "steelman": "The hardest questions about rights should be settled by people who can be voted out; giving judges the final word only moves politics into the fight over who the judges are.",
+    "detail": "Constitutional text rarely answers the questions that reach the highest courts, about abortion, religion, guns, speech or immigration. The disagreement is over what rights require, and judges disagree about that as much as citizens do, settling it by majority vote among themselves. Strong review has not reliably protected the vulnerable either: the US Supreme Court has entrenched slavery, segregation and corporate power as often as it has protected minorities, and many of the great gains came from legislation. The remedy is not a better method of interpretation, which judges of any persuasion can bend, but a different allocation of power: weak-form review in which legislatures can respond, as in Britain and Canada, or, in the United States, limits on the Court’s jurisdiction and a supermajority rule before it strikes down an act of Congress. In Ryan Doerfler and Samuel Moyn’s words, such reforms “take power away from the Court and redirect it to the political branches instead.”\n\nTo the charge that weakening courts opens the door to autocrats: we seek to change the rules by open legislation and amendment within a working democracy, not to capture courts with loyalists, and free elections, a free press, federalism and a vigorous opposition protect democracy more durably than a few judges. Britain, New Zealand and the Netherlands, which have no general power to strike down national laws, are among the world’s most stable democracies. And changing courts’ powers by law is not the same as defying a ruling while the law stands, which most scholars in this camp, such as Richard Ekins and Ryan Doerfler, reject.",
+    "proponents": "Policy Exchange’s Judicial Power Project; Richard Ekins; Ryan Doerfler; Samuel Moyn; Mark Tushnet; Jeremy Waldron; Larry Kramer; Kohelet Policy Forum; Yariv Levin; Morena",
+    "id": "return-the-final-word-to-elected"
+   },
+   {
+    "name": "Limit justices’ terms and fix the Court’s structure",
+    "color_key": "purple",
+    "steelman": "Whatever one thinks of method, life tenure lets the timing of deaths and retirements decide the law for decades; staggered 18-year terms would give every president the same say.",
+    "detail": "The fight over interpretive method will not be settled, and the Court’s legitimacy problem does not depend on settling it. What has changed is structure: justices serve far longer than they used to, so each vacancy is a prize and each confirmation a total war. A Court whose membership follows the actuarial tables rather than the voters’ choices over time will always look partisan to whichever side is losing. Staggered terms, with a vacancy every other year, would remove the incentive to appoint the youngest possible nominee and bring the Court into line with the country’s elections over time, without packing it or stripping its power. As Fix the Court puts it, “Life tenure has turned nominations into a political circus.” The reform is neutral between methods: originalists and living constitutionalists, conservatives and progressives can back it without knowing which side it will help next. We pair it with a binding ethics code for the justices, the other structural gap.\n\nTo the charge that statutory term limits violate Article III’s guarantee of tenure during good behavior: groups such as the Brennan Center answer that justices who finish their terms would remain Article III judges, moving to other duties, so their tenure as judges is untouched; Steven Calabresi and James Lindgren, who doubt a statute would be valid, propose a constitutional amendment instead. To the charge that term limits would politicize the Court further: it is already politicized, and regular, predictable appointments lower the stakes of each one.",
+    "proponents": "Fix the Court; Brennan Center for Justice; Sheldon Whitehouse; Steven Calabresi; James Lindgren",
+    "id": "limit-justices-terms-and-fix-the"
+   }
+  ],
+  "crux": {
+   "lead": "When a constitution’s words leave a case open, is there a legal answer to find, or a choice to make?",
+   "lead_highlight": "a legal answer to find, or a choice to make",
+   "subtitle": "Most arguments here come back to this. If text and history yield an answer that judges can find apart from their own values, the dispute is over how best to find it. If the words leave a real choice, the dispute becomes who should make that choice: judges, or elected majorities that can be voted out.",
+   "empirical": "Part of this can be studied. Researchers can test how far a method constrains judges by comparing their votes with the party that appointed them and their policy views, across methods, courts and countries. They can check whether lower courts applying history-based tests reach consistent results, whether strong courts protect minorities and fair elections better than weak ones, and what happens to democracy after governments curb their courts.",
+   "values": "No study settles where a constitution’s authority comes from: the people who ratified it, which favors its original meaning, or the continuing consent of the living, which favors readings that change. Nor can one settle how to weigh the risk of an unaccountable court against the risk of an unchecked majority, or whether a rule is more legitimate for being old and hard to change or for being open to revision by today’s majority."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read the Constitution with both sides’ commentary",
+    "description": "The National Constitution Center’s Interactive Constitution pairs each clause with essays by scholars from opposing interpretive camps.",
+    "url": "https://constitutioncenter.org/the-constitution",
+    "for_position": null,
+    "id": "read-the-constitution-with-both-sides"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the birthright citizenship opinions",
+    "description": "The Supreme Court’s opinions for the term that began in October 2025, including Trump v. Barbara, where the majority and dissents argue over what the Citizenship Clause originally meant.",
+    "url": "https://www.supremecourt.gov/opinions/slipopinion/25",
+    "for_position": null,
+    "id": "read-the-birthright-citizenship-opinions"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the originalist guide to the Constitution",
+    "description": "The Heritage Guide to the Constitution gives a clause-by-clause account of original meaning from more than 150 contributors.",
+    "url": "https://constitution.heritage.org/",
+    "for_position": "Bind judges to the original meaning",
+    "id": "read-the-originalist-guide-to-the"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Join an American Constitution Society chapter",
+    "description": "ACS has lawyer and student chapters that host debates and advocate for a progressive reading of the Constitution.",
+    "url": "https://www.acslaw.org/chapters/",
+    "for_position": "Apply constitutional principles to changing times",
+    "id": "join-an-american-constitution-society-chapter"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case for independent constitutional courts",
+    "description": "The Venice Commission’s 2016 opinion on Poland’s Constitutional Tribunal sets out why it holds that weakening a constitutional court endangers democracy.",
+    "url": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD(2016)001-e",
+    "for_position": "Protect courts’ power to check majorities",
+    "id": "read-the-european-standard-on-constitutional"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case against judicial supremacy",
+    "description": "Ryan Doerfler and Samuel Moyn’s “Democratizing the Supreme Court” (California Law Review, 2021) argues for reforms that move power from the Court to the elected branches.",
+    "url": "https://www.californialawreview.org/print/democratizing-the-supreme-court",
+    "for_position": "Return the final word to elected majorities",
+    "id": "read-the-case-against-judicial-supremacy"
+   },
+   {
+    "kind": "donate",
+    "title": "Support Fix the Court",
+    "description": "The nonpartisan group campaigns for 18-year term limits and ethics rules for Supreme Court justices.",
+    "url": "https://fixthecourt.com/donate/",
+    "for_position": "Limit justices’ terms and fix the Court’s structure",
+    "id": "support-fix-the-court"
+   },
+   {
+    "kind": "policy",
+    "title": "Tell your senators where you stand on term limits",
+    "description": "S. 5076, introduced in the Senate in July 2026, would set 18-year terms for justices with an appointment every two years; find your senators’ contact details here.",
+    "url": "https://www.senate.gov/senators/senators-contact.htm",
+    "for_position": null,
+    "id": "tell-your-senators-where-you-stand"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Compare the world’s constitutions",
+    "description": "The Constitute Project lets you read and search the constitutions of nearly every country, including their rules on judicial review and amendment.",
+    "url": "https://www.constituteproject.org/",
+    "for_position": null,
+    "id": "compare-the-world-s-constitutions"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow the Supreme Court’s cases",
+    "description": "SCOTUSblog covers every case, argument and decision before the Supreme Court, with statistics on how the justices vote.",
+    "url": "https://www.scotusblog.com/",
+    "for_position": null,
+    "id": "follow-the-supreme-court-s-cases"
+   }
+  ]
+ }
 }

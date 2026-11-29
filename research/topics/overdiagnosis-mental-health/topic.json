@@ -1,12 +1,14 @@
 {
  "slug": "overdiagnosis-mental-health",
  "title": "Overdiagnosis in Mental Health",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-28T11:12:40+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Rising ADHD, depression and anxiety rates: better recognition or medicalization.",
  "primary_category": "bio-health",
+ "icon": "brain",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene sitting on a single small rounded mound, outlined and softly filled, whose curved edges slope down and end well inside the frame on both sides and above the bottom edge, never a flat line, with wide white margins and nothing touching any edge: a large plain human brain in side view with a few simple rounded folds as the dominant focal mass, filled, standing whole on the crest of the mound; a medium round magnifying glass held at a slant in front of it, its lens overlapping the lower front of the brain and showing two of its folds enlarged; a small schoolhouse with a bell tower and a small house with a pitched roof, both outlined and filled, on the right slope of the mound at a smaller scale; a winding path that runs from the schoolhouse down across the mound to its lower left edge, passing beneath the magnifying glass handle.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b0567f, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: pill bottles, pills, capsules, tablets, syringes, prescription pads, a crumpled or broken brain, a brain in a cage or chains, storm clouds or rain over the brain, labels or stamps or tags on the brain, sad or crying faces, faces of any kind, people, silhouettes of heads, a couch with a patient, question marks, check marks or crosses, growing bar charts or arrows, scales, clipboards, text or letters",
  "categories": [
   "society"
  ],
@@ -14,5 +16,669 @@
   "social-media-youth-mental-health",
   "obesity-drugs-medicalization",
   "loneliness-decline-of-community"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "ADHD, depression and anxiety diagnoses have climbed steeply. Is that need finally recognized, or ordinary struggle turned into illness?",
+   "scope_covered": "Rising diagnoses of ADHD, depression and anxiety and prescriptions for them in the US, the UK and other rich countries: thresholds, adult ADHD, antidepressants, awareness, private and telehealth assessment, and help tied to diagnosis.",
+   "scope_excluded": "Whether smartphones caused the youth mental health decline, autism as a subject of its own, severe mental illness, mental health law, drug pricing, and weight.",
+   "why_now": "On October 9, 2026 England’s independent review of rising diagnoses found the rise in mental health problems real, but could not “conclude that overdiagnosis is occurring at scale” for ADHD and autism. Five months earlier the US health department had launched a plan to curb psychiatric overprescribing.",
+   "why_now_source_label": "GOV.UK, independent review final report",
+   "why_now_source_url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "ADHD among young people in England, recorded and surveyed",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Recorded 2000",
+       "value": "0.26",
+       "highlight": false
+      },
+      {
+       "label": "Recorded 2025",
+       "value": "3.88",
+       "highlight": true
+      },
+      {
+       "label": "Survey 2017",
+       "value": "3.0",
+       "highlight": false
+      },
+      {
+       "label": "Review estimate",
+       "value": "3.8",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Recorded ADHD among 12- to 17-year-olds in England rose from 0.26 percent in 2000 to 3.88 percent in 2025; surveys put children meeting the criteria at about 3 to 4 percent.",
+     "detail": "The rows set two kinds of figure side by side: administrative prevalence, the share with a diagnosis in their GP record, and population prevalence, the share who would meet criteria if everyone were assessed. The first has climbed steeply; the second, from the last national survey in 2017 and the review’s own projection, looks broadly stable. The recorded rows cover ages 12 to 17 and the survey rows ages 5 to 15, so the comparison is not strictly like for like, and the review calls its projection “at best a rough estimate in the absence of contemporary data.” Among 6- to 11-year-olds, recorded diagnosis rose from 0.45 to 2.70 percent over the same years. Read one way, the record is closing on a condition long missed; the review also notes that “recorded diagnoses in some younger age groups are now exceeding older population prevalence estimates,” the point at which catch-up could tip into overdiagnosis.",
+     "source_label": "Independent review into mental health conditions, ADHD and autism, executive summary (GOV.UK, 2026)",
+     "source_url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "adhd-among-young-people-in-england"
+    },
+    {
+     "label": "Children and adolescents worldwide who meet ADHD criteria",
+     "viz": "radial",
+     "wide": false,
+     "value": "5.29",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Pooling 102 community studies of 171,756 children from every world region, researchers estimated that about 5.3 percent of children and adolescents meet criteria for ADHD.",
+     "detail": "The estimate varied widely between studies, and the authors found the variation was explained mainly by method, such as which criteria were used, who reported symptoms and whether impairment was required, rather than by where the children lived. A 2014 update by the same group in the International Journal of Epidemiology pooled 135 studies across three decades and found that year of study was not associated with prevalence: “there has been no evidence to suggest an increase in the number of children in the community who meet criteria for ADHD when standardized diagnostic procedures are followed.” Both sides of the diagnosis debate use this result. Those who see underdiagnosis note that a stable true rate near 5 percent is above what most countries record, so rising diagnosis is catch-up; those who see overdiagnosis note that a stable rate means any recorded rate well above it, such as the US rate of parent-reported diagnosis, cannot be explained by more ADHD.",
+     "source_label": "Polanczyk et al., American Journal of Psychiatry, 2007",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/17541055/",
+     "source_published": "Studies to 2006",
+     "source_accessed": "2026-11-28",
+     "id": "children-and-adolescents-worldwide-who-meet"
+    },
+    {
+     "label": "Adults in England with a common mental health condition",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2007",
+       "value": "17.6",
+       "highlight": false
+      },
+      {
+       "label": "2014",
+       "value": "18.9",
+       "highlight": false
+      },
+      {
+       "label": "2023/24",
+       "value": "22.6",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "From 2007 to 2023/24 the share of 16- to 64-year-olds in England identified with a common mental health condition, such as depression or anxiety, rose from 17.6 to 22.6 percent.",
+     "detail": "The Adult Psychiatric Morbidity Survey does not depend on who seeks help or gets diagnosed: interviewers screen a random sample of households with a standardized symptom interview, the CIS-R, by the same method since the first survey in 1993. That design is why England’s independent review treated it as evidence that the rise in distress is real; the review gives the 1993 figure as 15.5 percent. The rise was steepest among young adults: 25.8 percent of 16- to 24-year-olds were identified with a common condition in 2023/24, up from 17.5 percent in 2007. Those who suspect prevalence inflation point out that even a standardized interview relies on self-report, and that people fluent in mental health language may describe the same experiences in more clinical terms; the survey’s designers counter that the questions ask about concrete symptoms, not labels.",
+     "source_label": "NHS England / NatCen, Adult Psychiatric Morbidity Survey 2023/4 (2025)",
+     "source_url": "https://natcen.ac.uk/news/new-research-shows-increasing-numbers-people-england-common-mental-health-condition",
+     "source_published": "2023/24",
+     "source_accessed": "2026-11-28",
+     "id": "adults-in-england-with-a-common"
+    },
+    {
+     "label": "People with major depression who get minimally adequate treatment",
+     "viz": "radial",
+     "wide": false,
+     "value": "16.5",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Across 21 countries, 16.5 percent of people with major depression in the past year got minimally adequate care: one in five in high-income countries, one in 27 in low- and lower-middle-income ones.",
+     "detail": "The World Health Organization’s World Mental Health Surveys interviewed 51,547 adults with a structured diagnostic interview; 4.6 percent met criteria for major depression in the past year. Of those, 56.7 percent recognized a need for treatment, most of those (71.1 percent) saw a provider, and 41.0 percent of those treated got care that met minimal guideline standards. The figure is the backbone of the global case that the larger problem is undertreatment, and of the WHO’s calls to scale up services. It also supports a point made by those who see overdiagnosis: many people who are treated do not get adequate care, so more diagnosis and prescribing do not by themselves close the gap.",
+     "source_label": "Thornicroft et al., British Journal of Psychiatry, 2017",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/27908899/",
+     "source_published": "2017",
+     "source_accessed": "2026-11-28",
+     "id": "people-with-major-depression-who-get"
+    },
+    {
+     "label": "US children with a parent-reported ADHD diagnosis",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2016",
+       "value": "8.6",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "8.8",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "10.5",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The share of US children aged 3 to 17 whose parents report an ADHD diagnosis was flat at about 8.6 to 8.8 percent from 2016 to 2019 and rose to 10.5 percent by 2023.",
+     "detail": "The National Survey of Children’s Health asks parents whether a doctor or other provider has told them their child has ADHD and whether the child has it now. The CDC authors found the rise began after the COVID-19 pandemic started in 2020, and that it was not uniform: diagnoses rose only among Asian, White and multiracial children, children with private insurance, and children with mild or moderate ADHD. Over the same years treatment fell, from 76.9 to 70.8 percent of diagnosed children receiving any ADHD treatment and from 62.5 to 53.0 percent receiving medication, which the authors describe as a widening gap between diagnosis and recommended care. The CDC’s data page puts the 2024 figure at 11.7 percent, about 7 million children. The growth at the mild end is what those who see overdiagnosis emphasize; the falling treatment rate is what those who see undertreatment emphasize.",
+     "source_label": "Katz et al., Journal of Clinical Child and Adolescent Psychology, 2026 (CDC authors)",
+     "source_url": "https://stacks.cdc.gov/view/cdc/260355",
+     "source_published": "2023",
+     "source_accessed": "2026-11-28",
+     "id": "us-children-with-a-parent-reported"
+    },
+    {
+     "label": "US adults with a current ADHD diagnosis",
+     "viz": "radial",
+     "wide": false,
+     "value": "6.0",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "An estimated 15.5 million US adults, 6.0 percent, reported a current ADHD diagnosis in 2023, and more than half of them, 55.9 percent, were first diagnosed as adults.",
+     "detail": "The survey is self-reported, so it measures diagnosis, not whether people meet criteria on independent assessment. That most adult cases were diagnosed in adulthood fits both readings of the trend: adults missed as children, especially women whose inattentive symptoms were overlooked, now being recognized; or adults whose ordinary trouble with focus and organization is being newly labeled. Half of adults with ADHD (50.4 percent) had been prescribed ADHD medication in the past year, a third (33.4 percent) a stimulant, and 46.0 percent had used telehealth for their ADHD care. For comparison, a 2021 meta-analysis by Song and colleagues in the Journal of Global Health estimated that 2.58 percent of adults worldwide have ADHD that began in childhood and persists, and 6.76 percent have symptomatic adult ADHD whenever it began.",
+     "source_label": "CDC, Morbidity and Mortality Weekly Report, vol. 73, no. 40 (2024)",
+     "source_url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm",
+     "source_published": "2023",
+     "source_accessed": "2026-11-28",
+     "id": "us-adults-with-a-current-adhd"
+    },
+    {
+     "label": "Stimulant prescriptions dispensed in the US",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million",
+     "series": [
+      {
+       "label": "2012",
+       "value": "50.4",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "80.8",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "US pharmacies dispensed 80.8 million prescriptions for stimulants such as Adderall, Ritalin and Vyvanse in 2023, 60 percent more than the 50.4 million of 2012.",
+     "detail": "IQVIA, which tracks most US retail pharmacy dispensing, prepared the report for the Drug Enforcement Administration, which sets annual production quotas for these controlled drugs. The number of patients rose 48 percent, from 11.1 million to 16.5 million, with the largest single-year increase, 18 percent, between 2022 and 2023. Growth was concentrated among adults and women: prescriptions rose 240 percent for patients aged 31 to 40, who became the largest age group, and 92 percent for female patients against 36 percent for male patients, so that from 2022 more stimulant prescriptions went to women than to men. Prescriptions written by nurse practitioners rose 477 percent, and by 2022 nurse practitioners were the top prescribing group. About 6 percent of 2023 prescriptions were tied to a telemedicine visit. The rise coincided with national shortages: in a 2023 CDC survey of adults with ADHD, 71.5 percent of those taking a stimulant reported trouble filling a prescription.",
+     "source_label": "IQVIA, Report on Stimulant Trends from 2012–2023, for the US Drug Enforcement Administration (2024)",
+     "source_url": "https://deadiversion.usdoj.gov/pubs/docs/IQVIA-Report-on-Stimulant-Trends-2024.pdf",
+     "source_published": "2023",
+     "source_accessed": "2026-11-28",
+     "id": "stimulant-prescriptions-dispensed-in-the-us"
+    },
+    {
+     "label": "Studies of ADHD overdiagnosis that measured benefits and harms for milder cases",
+     "viz": "bar",
+     "wide": false,
+     "value": "5",
+     "unit": "of 334",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of 334 studies of ADHD diagnosis and treatment in young people, five asked whether the extra, milder cases benefit; those five suggested harms may outweigh benefits.",
+     "detail": "The Australian scoping review asked five questions in sequence: whether there is a reservoir of undiagnosed ADHD (104 studies found one), whether diagnoses had increased (45 studies), whether the extra cases were milder (25 studies), whether drug treatment was increasing (83 studies), and whether the extra diagnoses and treatment helped (151 studies reported outcomes, but only five looked at the milder cases). Its authors concluded that the review “found evidence of ADHD overdiagnosis and overtreatment in children and adolescents,” while stressing the gaps in the evidence. The 2025 MAHA report cited it as showing that ADHD has the strongest evidence of overdiagnosis. Researchers who emphasize underdiagnosis respond that a thin evidence base on mild cases is a reason to study them, not proof that they are being harmed.",
+     "source_label": "Kazda et al., JAMA Network Open, 2021",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/33843998/",
+     "source_published": "Studies 1979–2020",
+     "source_accessed": "2026-11-28",
+     "id": "studies-of-adhd-overdiagnosis-that-measured"
+    },
+    {
+     "label": "ADHD diagnoses by birth month where the school-entry cutoff is September 1",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "per 10,000",
+     "series": [
+      {
+       "label": "August-born (youngest)",
+       "value": "85.1",
+       "highlight": true
+      },
+      {
+       "label": "September-born (oldest)",
+       "value": "63.6",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Where children must turn five by September 1 to start school, August-born children, the youngest in class, were diagnosed with ADHD at 85.1 per 10,000, against 63.6 for September-born children.",
+     "detail": "The study used US insurance claims for 407,846 children born from 2007 to 2009. Children born just before and just after a cutoff differ in age by almost a year but are otherwise alike, so the gap, about a third, isolates relative age: younger children in a class are more often judged inattentive or hyperactive next to older classmates. Treatment rates showed the same pattern, 52.9 against 40.4 per 10,000. The gap did not appear in states with other cutoff dates or for other pairs of months, and the two groups did not differ in asthma, diabetes or obesity. Similar relative-age effects have been found in many countries. It is the most cited evidence that some ADHD diagnoses reflect normal immaturity; those who emphasize underdiagnosis reply that it shows how judgments are made at the margin, not that most diagnoses are wrong.",
+     "source_label": "Layton, Barnett, Hicks and Jena, New England Journal of Medicine, 2018",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/30485780/",
+     "source_published": "Births 2007–2009",
+     "source_accessed": "2026-11-28",
+     "id": "adhd-diagnoses-by-birth-month-where"
+    },
+    {
+     "label": "US adults with a mental illness who received treatment",
+     "viz": "radial",
+     "wide": false,
+     "value": "50.9",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of the 54.6 million US adults, 20.6 percent, who had a mental illness in the past year in 2025, about half, 50.9 percent, received mental health treatment.",
+     "detail": "The National Survey on Drug Use and Health uses survey answers to model whether adults met DSM-5 criteria for a mental, behavioral or emotional disorder in the past year, whether or not they were ever diagnosed. Among the 18.2 million adults with serious mental illness, about a third, 5.9 million, received no treatment. Among adolescents aged 12 to 17 with a major depressive episode in the past year, 42.3 percent, about 1.6 million, received no mental health treatment. SAMHSA notes that questionnaire changes mean treatment estimates are presented only for 2025. Those who argue that underdiagnosis is the bigger problem cite figures like these; those who argue overdiagnosis reply that a survey threshold for any mental illness is itself broad.",
+     "source_label": "SAMHSA, Highlights for the 2025 National Survey on Drug Use and Health",
+     "source_url": "https://www.samhsa.gov/data/sites/default/files/NSDUH-2025-Annual-Release/2025-nsduh-nnr-highlights.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-28",
+     "id": "us-adults-with-a-mental-illness"
+    },
+    {
+     "label": "US adolescents and adults with depression symptoms",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2013–14",
+       "value": "8.2",
+       "highlight": false
+      },
+      {
+       "label": "2015–16",
+       "value": "7.3",
+       "highlight": false
+      },
+      {
+       "label": "2017–Mar 2020",
+       "value": "8.3",
+       "highlight": false
+      },
+      {
+       "label": "Aug 2021–Aug 2023",
+       "value": "13.1",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2021 to 2023, 13.1 percent of Americans aged 12 and older had depression on a standard symptom questionnaire, up from 8.2 percent a decade earlier, with most of the rise after 2020.",
+     "detail": "The National Health and Nutrition Examination Survey screens a nationally representative sample with the nine-item Patient Health Questionnaire; a score of 10 or more marks moderate or greater symptoms, a screening threshold rather than a clinical diagnosis. Rates were highest among girls aged 12 to 19, at 26.5 percent, against 12.2 percent for boys the same age. The jump came after the pandemic and after years of flat readings, which those who see a real rise cite as evidence of genuine change, and which those who see prevalence inflation note coincides with a period of intense public attention to mental health. Only 39.3 percent of people who screened positive had seen a mental health professional for counseling or therapy in the previous year.",
+     "source_label": "CDC National Center for Health Statistics, Data Brief No. 527 (NHANES)",
+     "source_url": "https://www.cdc.gov/nchs/products/databriefs/db527.htm",
+     "source_published": "2021–2023",
+     "source_accessed": "2026-11-28",
+     "id": "us-adolescents-and-adults-with-depression"
+    },
+    {
+     "label": "Adults in England with a common mental health condition who get treatment",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2007",
+       "value": "24.4",
+       "highlight": false
+      },
+      {
+       "label": "2014",
+       "value": "39.4",
+       "highlight": false
+      },
+      {
+       "label": "2023/24",
+       "value": "47.7",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Almost half of adults in England with symptoms of a common mental health condition reported receiving treatment in 2023/24, about double the 24.4 percent of 2007.",
+     "detail": "Treatment here includes medication and psychological therapy. The figure rose alongside prevalence: England roughly doubled the share of people with symptoms who get treatment, yet the share with symptoms went up rather than down. A 2017 review in World Psychiatry by Anthony Jorm and colleagues found the same pattern in Australia, Canada, England and the US from 1990 to 2015, which researchers call the treatment-prevalence paradox. It found little support for the idea that rising risk factors had masked the effect of treatment; its best-supported explanation was that much treatment falls below guideline standards and is not targeted to those in greatest need. Those who see overdiagnosis read the paradox as treatment reaching many who do not need it; those who see undertreatment read it as treatment too thin to work.",
+     "source_label": "NHS England / NatCen, Adult Psychiatric Morbidity Survey 2023/4 (2025)",
+     "source_url": "https://natcen.ac.uk/news/new-research-shows-increasing-numbers-people-england-common-mental-health-condition",
+     "source_published": "2023/24",
+     "source_accessed": "2026-11-28",
+     "id": "adults-in-england-with-a-common-2"
+    },
+    {
+     "label": "Two-year death rate among people with ADHD, by whether they started medication",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "per 10,000",
+     "series": [
+      {
+       "label": "Started medication",
+       "value": "39.1",
+       "highlight": true
+      },
+      {
+       "label": "Did not start",
+       "value": "48.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Among 148,578 people newly diagnosed with ADHD in Sweden, those who started medication within three months had a two-year death rate of 39.1 per 10,000, against 48.1 for those who did not.",
+     "detail": "The study emulated a trial with national register data for people diagnosed from 2007 to 2018, comparing those who did and did not begin medication soon after diagnosis. The all-cause death rate was 21 percent lower (hazard ratio 0.79), a difference driven by unnatural causes such as accidents, poisonings and suicide (25.9 against 33.3 per 10,000), with no significant difference in deaths from natural causes. Earlier Swedish register work by Lichtenstein and colleagues in the New England Journal of Medicine (2012) found criminal convictions fell 32 percent among men and 41 percent among women during periods on ADHD medication. Such studies are the evidence most often cited for the benefits of diagnosis and treatment. They are observational and drawn from people diagnosed in clinical practice, so they do not settle whether people at the newly diagnosed milder end gain the same.",
+     "source_label": "Li et al., JAMA, 2024",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/38470385/",
+     "source_published": "2007–2020",
+     "source_accessed": "2026-11-28",
+     "id": "two-year-death-rate-among-people"
+    },
+    {
+     "label": "People with withdrawal symptoms after stopping an antidepressant",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Antidepressant",
+       "value": "31",
+       "highlight": true
+      },
+      {
+       "label": "Placebo",
+       "value": "17",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 79 studies of 21,002 patients, 31 percent of people stopping an antidepressant had a discontinuation symptom, against 17 percent stopping a placebo; the figure is disputed in both directions.",
+     "detail": "The authors put the rate attributable to the drug itself at about 15 percent, one in six to seven patients. Severe symptoms were rare, at 2.8 percent after stopping an antidepressant against 0.6 percent after placebo. Researchers and patient groups who campaign on withdrawal consider the estimate too low, because most of the trials were short and followed people only briefly after stopping; psychiatric organizations cite it against claims that antidepressants are broadly addictive, and the authors wrote that their results can inform patients “without causing undue alarm.” Both NICE in England and the Royal College of Psychiatrists advise tapering antidepressants gradually rather than stopping abruptly.",
+     "source_label": "Henssler et al., Lancet Psychiatry, 2024",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/38851198/",
+     "source_published": "Studies to 2022",
+     "source_accessed": "2026-11-28",
+     "id": "people-with-withdrawal-symptoms-after-stopping"
+    },
+    {
+     "label": "Monthly referrals for ADHD assessment in England",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "per month",
+     "series": [
+      {
+       "label": "2019",
+       "value": "5,000",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "17,000",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Monthly referrals for ADHD assessment in England more than tripled, from around 5,000 in 2019 to around 17,000 in 2024, and more than 560,000 referrals were open at the end of 2025.",
+     "detail": "Open ADHD referrals at the end of 2025 were more than 17 times the 2019 number, and community pediatric waiting lists reached about 173,000. The review found that waiting itself does harm: the share of people whose difficulties worsened rose from about one in four among those waiting under two weeks to more than seven in ten among those waiting over six months. Independent providers now carry out more than half of all NHS-funded ADHD assessments, and spending on them rose about 252 percent in three years. Those who see underdiagnosis read the surge as pent-up need meeting a service never built for it; those who see overdiagnosis read it as demand driven by awareness, social media and a system that hands out help by diagnosis.",
+     "source_label": "Independent review into mental health conditions, ADHD and autism, executive summary (GOV.UK, 2026)",
+     "source_url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary",
+     "source_published": "2024",
+     "source_accessed": "2026-11-28",
+     "id": "monthly-referrals-for-adhd-assessment-in"
+    },
+    {
+     "label": "US adolescents with a diagnosed anxiety condition",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2016",
+       "value": "10.0",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "16.1",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The share of US adolescents aged 12 to 17 with a diagnosed anxiety condition rose by about 61 percent from 2016 to 2023, from 10.0 to 16.1 percent; diagnosed depression rose from 5.8 to 8.4 percent.",
+     "detail": "The figures come from parents’ reports that a health care provider has told them their child has the condition and that the child has it now, so they track diagnosis, not symptoms measured independently. Over the same period the share of adolescents with any diagnosed mental or behavioral health condition rose from 15.0 to 20.3 percent, while diagnosed behavior and conduct problems stayed stable. Anxiety is the fastest-growing diagnosis among young people in several countries, and the one where the line between ordinary worry and disorder is hardest to draw, which is why it features both in arguments about prevalence inflation and in arguments about a real rise in adolescent distress.",
+     "source_label": "Arkansas Center for Health Improvement, summarizing HRSA National Survey of Children’s Health data (2024)",
+     "source_url": "https://achi.net/newsroom/survey-1-in-5-us-adolescents-had-a-diagnosed-mental-health-condition-in-2023/",
+     "source_published": "2023",
+     "source_accessed": "2026-11-28",
+     "id": "us-adolescents-with-a-diagnosed-anxiety"
+    },
+    {
+     "label": "US adults taking prescription medication for depression",
+     "viz": "radial",
+     "wide": false,
+     "value": "11.4",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About one in nine US adults, 11.4 percent, took prescription medication for depression in 2023: 15.3 percent of women and 7.4 percent of men.",
+     "detail": "The National Health Interview Survey asked adults whether they were taking prescription medication for depression at the time of the 2023 survey; it does not count antidepressants prescribed for other reasons. An earlier NCHS brief using a different survey found that 13.2 percent of adults had used an antidepressant in the past 30 days in 2015 to 2018, so the two figures measure different things and should not be read as a decline. In England, the NHS Business Services Authority counted 9.1 million people receiving NHS antidepressant prescriptions in 2025/26, many of them for anxiety, pain or sleep rather than depression.",
+     "source_label": "CDC National Center for Health Statistics, Data Brief No. 528 (NHIS)",
+     "source_url": "https://www.cdc.gov/nchs/products/databriefs/db528.htm",
+     "source_published": "2023",
+     "source_accessed": "2026-11-28",
+     "id": "us-adults-taking-prescription-medication-for"
+    },
+    {
+     "label": "Most popular TikTok videos about ADHD rated misleading by clinicians",
+     "viz": "bar",
+     "wide": false,
+     "value": "52",
+     "unit": "of 100",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of the 100 most popular TikTok videos about ADHD, clinicians classed 52 as misleading, 27 as personal experience and 21 as useful.",
+     "detail": "Two clinicians rated the videos independently and agreed on 86 percent of classifications. Most misleading videos came from people who were not health care providers; videos from providers were of higher quality. The study is a snapshot of one platform at one time, and it measures the content, not its effect on viewers. It is often cited by those who argue that social media spreads symptom lists broad enough for most people to recognize themselves, encouraging self-diagnosis and demand for assessment; those who see underdiagnosis reply that online communities have also helped people, especially women and adults, recognize real conditions that clinicians had missed.",
+     "source_label": "Yeung, Ng and Abi-Jaoude, Canadian Journal of Psychiatry, 2022",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/35196157/",
+     "source_published": "2022",
+     "source_accessed": "2026-11-28",
+     "id": "most-popular-tiktok-videos-about-adhd"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Is the rise in ADHD diagnosis mostly catch-up for people once missed, or overshoot?",
+    "kind": "empirical",
+    "why": "Recorded diagnoses have multiplied while survey estimates of how many people meet the criteria have barely moved, a pattern that fits either catch-up or overshoot, and the surveys that could tell them apart are years out of date.",
+    "detail": "The catch-up reading starts from history. For decades ADHD was pictured as a hyperactive boy, so many who did not fit that picture went unrecognized, and community surveys have long put the true rate well above what health systems recorded. Growth is fastest where that gap was widest, among women and adults. The 2025 independent ADHD taskforce for NHS England found ADHD under-recognized and under-treated, and England’s 2026 review found that those now presenting are no less affected than those identified before.\n\nThe overshoot reading starts from where the growth falls. In US parent reports, the post-2020 rise came only among children with mild or moderate ADHD and in privately insured, mostly White families, not where unmet need is thought greatest. ADHD traits run continuously through the population, so the cutoff is a judgment, and it drifts when a diagnosis unlocks school support, extra exam time, benefits or medication, or when a clinic is paid per assessment. In England, recorded rates in some age groups already exceed older population estimates, and the same review warned that the balance of risks may be shifting toward overdiagnosis.",
+    "lean_label_a": "Catch-up",
+    "lean_label_b": "Overshoot",
+    "id": "is-the-rise-in-adhd-diagnosis"
+   },
+   {
+    "text": "Are depression and anxiety really rising, or being reported differently?",
+    "kind": "empirical",
+    "why": "Most measures of depression and anxiety rest on what people say about their own experience, at a time when the language people use to describe distress has changed fast.",
+    "detail": "Those who see a real increase point out that the surveys showing it do not depend on diagnosis: England’s household survey has used the same structured interview with random samples since 1993, and US symptom screens on representative samples jumped after 2020. Harder outcomes moved too. The US suicide rate for ages 10 to 24 rose 62 percent between 2007 and 2021 (CDC National Center for Health Statistics, Data Brief No. 471), and suicide cannot be inflated by a change in vocabulary. Plausible causes are well documented, from the pandemic and economic insecurity to loneliness and the changing social life of adolescents.\n\nThose who see a reporting shift argue that campaigns, school programs and social media have taught a generation to read everyday stress, sadness and nervousness through clinical terms. The psychologists Lucy Foulkes and Jack Andrews call this the prevalence inflation hypothesis: awareness helps some people recognize real symptoms but leads others to read milder distress as disorder, and the label can then deepen symptoms by changing how people see themselves. Self-report questionnaires cannot tell a change in experience from a change in how it is described, and sharp jumps that coincide with intense public attention to mental health are what the hypothesis predicts.",
+    "lean_label_a": "Real increase",
+    "lean_label_b": "Reporting shift",
+    "id": "is-the-rise-in-depression-and"
+   },
+   {
+    "text": "Do people with milder symptoms benefit from a diagnosis and medication?",
+    "kind": "empirical",
+    "why": "The trials and registry studies that show benefits mostly involve people with clear, moderate to severe conditions, while much of the debate is about growth at the milder end, where few studies have looked.",
+    "detail": "Those who see a net benefit say treatment works across the range in which it has been tested. A 2018 network meta-analysis of 522 trials (Cipriani and colleagues, Lancet) found all 21 antidepressants studied more effective than placebo for adults with major depression, and ADHD medication reduces core symptoms in trials and is linked in Swedish registers to fewer accidental deaths and crimes. A diagnosis can also bring relief, self-understanding, adjustments at school and work, and an end to being blamed for laziness or weakness, while untreated conditions carry well-documented costs in education, work and accidents.\n\nThose who see a net harm answer that the benefit of any treatment shrinks as severity falls, while side effects and costs do not. For mild depression the gap between antidepressants and placebo is small, and NICE does not recommend them as a first-line treatment for less severe depression; the few ADHD studies that looked at milder cases suggested harms may outweigh benefits. Labels have effects of their own, changing how people see their abilities and turning a passing difficulty into a fixed identity. Drugs carry withdrawal symptoms, stimulants can slow children’s growth and disturb sleep, and prescriptions, once started, tend to run for years.",
+    "lean_label_a": "Net benefit",
+    "lean_label_b": "Net harm",
+    "id": "do-people-at-the-milder-end"
+   },
+   {
+    "text": "Should help at school, at work and from public services depend on having a diagnosis?",
+    "kind": "value",
+    "why": "Tying help to diagnosis makes it targeted and accountable but gives everyone a reason to seek a label; offering help without one spreads resources further and risks thinning care for those with the most serious conditions.",
+    "detail": "For keeping diagnosis as the gateway: a diagnosis is a professional judgment that a person’s difficulties are significant, persistent and of a recognized kind. It protects legal rights to adjustments and keeps scarce specialist care for those who need it. Without it, support depends on the discretion of a teacher, an employer or a benefits assessor, and people who struggle quietly, often girls and women, are the first to be overlooked. Patient groups and some researchers fear a needs-led system could become a way to deny diagnosis and offer cheaper, generic help in its place, and note that there is no robust evidence that education about a condition can replace a diagnosis.\n\nFor letting help follow need: when a label is the only key to help, families are pressed to chase one, the wait grows for everyone, and support comes long after it was needed. Much of what helps with sleep, organization, learning or worry works the same whatever the diagnosis, and teachers and community workers can offer it early. A label gate also bends the assessment: a clinician who knows help hangs on the answer is pushed toward yes, while families who cannot wait or pay for a private assessment go without. Where rights to adjustments rest on a diagnosis, they could rest on documented need instead. The UK government took this direction in October 2026.",
+    "lean_label_a": "Require diagnosis",
+    "lean_label_b": "Follow need",
+    "id": "should-help-at-school-at-work"
+   },
+   {
+    "text": "Are psychiatric medications, especially antidepressants and stimulants, overprescribed?",
+    "kind": "empirical",
+    "why": "Prescriptions have risen for decades in every rich country, but whether they now reach too many people or still too few depends on how many people need them, which is itself in dispute.",
+    "detail": "Those who say overprescribed point to how the growth happens: stimulant prescribing rising fastest among adults in their thirties and forties, much of it written in short primary care or telehealth visits, and antidepressant users staying on the drugs for years without review. The 2025 MAHA report argued that American children are prescribed ADHD drugs at far higher rates than children in other rich countries. Critics within psychiatry such as Joanna Moncrieff add that the low-serotonin theory long used to explain antidepressants to patients is not supported by the evidence.\n\nThose who say underused point to the people without treatment: most people with depression worldwide get no adequate care, about half of US adults with a mental illness went untreated in 2025, and the share of diagnosed US children taking ADHD medication fell as diagnoses rose. Medications that work in trials are least used by men and by poorer and minority groups. The American Psychiatric Association, the American Academy of Child and Adolescent Psychiatry and the American Foundation for Suicide Prevention have all warned that framing the crisis as overprescribing will deter people from treatment that can save lives.",
+    "lean_label_a": "Overprescribed",
+    "lean_label_b": "Underused",
+    "id": "are-psychiatric-medications-especially-antidepressants-and"
+   },
+   {
+    "text": "How hard should a diagnosis be to get, and who should be trusted to make one?",
+    "kind": "value",
+    "why": "Long waits for specialist assessment have pushed people toward private clinics, telehealth and self-diagnosis; every move to speed access risks weaker diagnosis, and every move to tighten standards lengthens the wait.",
+    "detail": "For faster access: people in England can wait years for an NHS ADHD assessment, and their difficulties often worsen while they wait. Private and independent providers, telehealth and nurse prescribers have widened access for people the traditional system served badly, including adults, women and people outside big cities. Tightening the gate would mostly hurt those who cannot pay to go private, and the answer to uneven quality is clear standards and regulation, not fewer assessments.\n\nFor stricter assessment: when assessments are short, online and paid for per diagnosis, the incentive runs toward saying yes, and undercover reporting and prosecutions in the UK and US have exposed clinics that diagnosed and prescribed after brief consultations. Diagnosis is a serious judgment that should rest on a full history, information from more than one setting and time with trained clinicians. England’s 2026 review recommended regulating every ADHD and autism assessment and banning direct-to-public advertising of NHS-funded assessments.",
+    "lean_label_a": "Faster access",
+    "lean_label_b": "Stricter assessment",
+    "id": "how-hard-should-a-diagnosis-be"
+   },
+   {
+    "text": "Is distress better understood as a medical condition or as a response to life circumstances?",
+    "kind": "value",
+    "why": "The choice shapes who treats distress and with what, and whether the remedy lies with the person or with society; it rests partly on what people find meaningful and dignifying, which evidence cannot settle.",
+    "detail": "For the medical framing: depression, anxiety disorders and ADHD are heritable, have recognizable courses, cause measurable impairment and respond to treatment, and calling them illnesses has done more than anything else to reduce blame and stigma and win funding for care. Recognizing that poverty, trauma or loneliness cause distress no more denies that it is an illness than the social causes of heart disease deny that it is a disease. People in acute distress need effective help now, and diagnosis is how clinicians choose it.\n\nFor the life-response framing: most common distress is an understandable reaction to what has happened to a person, from loss and adversity to insecure work, debt and isolation. A diagnostic label locates the problem inside the individual and steers the response toward pills and therapy rather than toward changing circumstances. Psychiatric categories are defined by committees rather than biological tests, and their boundaries have widened with each edition of the diagnostic manual.",
+    "lean_label_a": "Medical condition",
+    "lean_label_b": "Response to life",
+    "id": "is-distress-better-understood-as-a"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Widen access to diagnosis and treatment",
+    "color_key": "green",
+    "steelman": "These conditions went unrecognized for decades, above all in girls, women and adults. The rise is the system catching up, and the answer is more care.",
+    "detail": "The people now being found are the ones who were missed: girls with inattentive ADHD, women whose symptoms were dismissed as anxiety or hormones, adults never assessed as children, and people from poorer and minority communities. Careful community surveys show the true rate of ADHD has not changed, which means the long gap between true and recorded rates was undiagnosed need. Treatments work: antidepressants outperform placebo across hundreds of trials, and ADHD medication shows benefits in trials and in whole-population registers. Talk of overdiagnosis, especially from governments looking to cut benefits or services, gives cover for rationing, stigmatizes people who have finally been believed, and can scare patients off medication they need. As the American Psychiatric Association put it in May 2026, “Deprescribing alone is not a sufficient response to this crisis.”\n\nGrowth in milder diagnoses means the judgment at the margin needs sharpening, which argues for better assessment, not fewer diagnoses; and where treatment has failed to lower distress, the fault is care that falls short of guidelines, a case for better care, not less. We differ on emphasis: psychiatric bodies stress access to medication, many psychologists and patient groups stress therapy, and neurodiversity-affirming advocates see ADHD as a way of thinking to accommodate rather than a disorder to treat. All of us want more trained assessors, shorter waits and quality standards.",
+    "proponents": "American Psychiatric Association; American Academy of Child and Adolescent Psychiatry; American Foundation for Suicide Prevention; Tamsin Ford; CHADD; ADHD UK; Rachel Moseley",
+    "id": "widen-access-to-diagnosis-and-treatment"
+   },
+   {
+    "name": "Rein in diagnosis and prescribing",
+    "color_key": "blue",
+    "steelman": "The line between ordinary struggle and disorder has moved until normal sadness, worry and restlessness count as illness. Precision is kinder than expansion.",
+    "detail": "Everyone feels sad, worried, restless or distracted at times, and the threshold for calling that a disorder has been lowered edition by edition and campaign by campaign, until a fifth of US adults qualify as having a mental illness in a given year. The causes are not mysterious: broader criteria, a culture of awareness that recasts feelings as symptoms, school and benefit systems that reward a diagnosis, and commercial clinics and telehealth companies paid per assessment or prescription. A diagnosis is not harmless. As the neurologist Suzanne O’Sullivan put it, “When you label people, you change how they see themselves, and you change how they are seen by others.” It often leads to medication whose benefits shrink at the mild end while side effects, withdrawal and long-term unknowns do not, and rising treatment has not lowered measured distress in any of the countries studied.\n\nWe do not deny that ADHD, depression and anxiety exist or that treatment helps people with clear disorders; we ask for proof of benefit at the margin before diagnosis and prescribing expand further. Overdiagnosis harms the severely ill most, because time spent assessing and medicating mild cases is taken from them. A real rise in severe distress among some young people is compatible with overdiagnosis among others. One wing of us, mostly clinicians and academics, focuses on thresholds, labels and awareness and accepts medication for clear cases; another, including the US health department’s 2026 deprescribing plan and critical psychiatrists, focuses on the drugs themselves and on stopping them where they are not needed.",
+    "proponents": "MAHA Commission; Robert F. Kennedy Jr.; Suzanne O’Sullivan; Lucy Foulkes; Allen Frances; Joanna Moncrieff; Critical Psychiatry Network; Peter Tyrer",
+    "id": "rein-in-diagnosis-and-prescribing"
+   },
+   {
+    "name": "Tie support to need rather than to diagnosis",
+    "color_key": "amber",
+    "steelman": "Too many diagnoses and too few come from one failure: help that waits on a label. Start help with the need, and keep diagnosis where it matters.",
+    "detail": "When support at school, adjustments at work and access to services all wait on a specialist label, every struggling family has a reason to seek one, queues grow to hundreds of thousands, and private providers fill the gap with uneven quality. The same structure produces overdiagnosis, as assessors feel pressure to say yes so a child can get help, and underdiagnosis, as people who cannot wait or pay go without. Distress is genuinely rising and deserves a response, but much of what helps, such as support for sleep, organization, learning, anxiety and family stress, does not depend on which label a person carries and can be given early by people who are not specialists. England’s independent review put it plainly: “Overdiagnosis, misdiagnosis and underdiagnosis are all system failures,” and it called for moving from a “diagnosis-dependent” system to a “needs-led plus diagnosis” one.\n\nThis is not rationing in disguise. Diagnosis stays available and timely where clinically appropriate, every assessment should meet regulated standards, and meeting milder needs early is what shortens the queue for those who need specialist care. Where legal rights to adjustments depend on a diagnosis, reform should extend protection to people with documented needs, not withdraw it from people with labels. We differ on how far to go: the review and the Royal College of Psychiatrists keep a central role for specialist assessment, while some educators would decouple school support from diagnosis entirely.",
+    "proponents": "UK Department of Health and Social Care; Royal College of Psychiatrists; Nuffield Trust; Andrea Danese",
+    "id": "tie-support-to-need-rather-than"
+   },
+   {
+    "name": "Move mental health care beyond the diagnostic model",
+    "color_key": "rust",
+    "steelman": "Most distress is an understandable response to what has happened to people; diagnostic labels put the problem in the brain and leave its causes untouched.",
+    "detail": "Arguing over whether too many or too few people are diagnosed assumes that the categories in the diagnostic manual pick out real, distinct conditions a careful clinician can find or miss. They do not. Psychiatric diagnoses are checklists agreed by committees, with no biological tests; their boundaries overlap and shift with each edition, and many people who meet criteria for one meet criteria for others. Most of what is now labeled depression and anxiety is a response to loss, trauma, poverty, insecure work, discrimination, loneliness and pressure at school. Calling it illness directs the response toward pills and brief therapy and leaves those circumstances untouched. The Power Threat Meaning Framework, written by clinical psychologists with funding from the British Psychological Society’s clinical division, asks “What has happened to you?” instead of what is wrong with you.\n\nWe reject the categories, not help. People should get care, including medication if they choose it, on the basis of a shared understanding of their difficulties, with their rights protected, including the right to refuse drugs, and with the social conditions behind distress addressed. Biomedical explanations can reduce blame while increasing pessimism about recovery. We range from reformers who would keep diagnosis as one option among several to survivor groups who reject it altogether.",
+    "proponents": "Dainius Pūras; Lucy Johnstone; Mary Boyle; Peter Kinderman; John Read; Robert Whitaker; Mad in America",
+    "id": "move-mental-health-care-beyond-the"
+   }
+  ],
+  "crux": {
+   "lead": "When the line between disorder and ordinary struggle blurs, which mistake should care be built to avoid?",
+   "lead_highlight": "which mistake should care be built to avoid",
+   "subtitle": "One mistake is missing people who need help; the other is labeling and treating people who would have done as well without it. The camps differ on which is more common and which costs more.",
+   "empirical": "How many new diagnoses are catch-up and how many overshoot can be measured. Population surveys repeated with the same assessment would show whether recorded diagnosis has passed the true rate. Trials that randomly offer people with milder symptoms a diagnosis, medication, therapy or watchful support, followed for years, would show who gains, and studies of what a label does on its own would show its separate effect.",
+   "values": "No study decides which mistake weighs more. Those who fear missing people count the child dismissed as lazy, the woman told her exhaustion is just stress, and the years spent waiting; those who fear overreach count lifelong labels for passing troubles and resources drawn from the severely ill. Beneath both lies whether distress is illness in a person or a response to their life."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read England’s independent review of rising mental health, ADHD and autism diagnoses",
+    "description": "The October 2026 final report of the review chaired by Peter Fonagy, with its findings on prevalence, overdiagnosis and underdiagnosis and its recommendations for needs-led support.",
+    "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report",
+    "for_position": null,
+    "id": "read-england-s-independent-review-of"
+   },
+   {
+    "kind": "local",
+    "title": "Call or text 988 if you or someone you know is in crisis",
+    "description": "The US 988 Suicide & Crisis Lifeline offers free, confidential support by phone, text and chat, around the clock; in the UK and Ireland, Samaritans can be reached on 116 123.",
+    "url": "https://988lifeline.org/",
+    "for_position": null,
+    "id": "call-or-text-988-if-you"
+   },
+   {
+    "kind": "donate",
+    "title": "Support NAMI, the National Alliance on Mental Illness",
+    "description": "The largest US grassroots mental health organization, which runs free education and support programs and campaigns for wider access to care.",
+    "url": "https://www.nami.org/",
+    "for_position": "Widen access to diagnosis and treatment",
+    "id": "support-nami-the-national-alliance-on"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the MAHA report’s case on overdiagnosis and overmedicalization",
+    "description": "The May 2025 report of the President’s Make America Healthy Again Commission, whose fourth section sets out the case that American children are overdiagnosed and overmedicated.",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/05/MAHA-Report-The-White-House.pdf",
+    "for_position": "Rein in diagnosis and prescribing",
+    "id": "read-the-maha-report-s-case"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow England’s move to needs-led support",
+    "description": "The UK government’s October 2026 response to the review, and its plans for help that does not wait on a diagnosis and for checks on the quality of assessments.",
+    "url": "https://www.gov.uk/government/news/government-pledges-earlier-support-to-tackle-mental-health-crises",
+    "for_position": "Tie support to need rather than to diagnosis",
+    "id": "follow-england-s-move-to-needs"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the Power Threat Meaning Framework",
+    "description": "A framework funded by the British Psychological Society’s Division of Clinical Psychology that offers a conceptual alternative to psychiatric diagnosis, built around what has happened to a person.",
+    "url": "https://bps.org.uk/power-threat-meaning-framework",
+    "for_position": "Move mental health care beyond the diagnostic model",
+    "id": "read-the-power-threat-meaning-framework"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See the CDC’s data on ADHD in children",
+    "description": "The US Centers for Disease Control and Prevention’s national and state figures on ADHD diagnosis and treatment among children.",
+    "url": "https://www.cdc.gov/adhd/data/index.html",
+    "for_position": null,
+    "id": "see-the-cdc-s-data-on"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the Royal College of Psychiatrists’ guide to stopping antidepressants",
+    "description": "A plain-language guide for patients and families on coming off antidepressants safely, including tapering and withdrawal symptoms.",
+    "url": "https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants",
+    "for_position": null,
+    "id": "read-the-royal-college-of-psychiatrists"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Get involved with CHADD",
+    "description": "The US national organization for children and adults with ADHD, offering education, local chapters, volunteer roles and an advocacy action center.",
+    "url": "https://chadd.org/",
+    "for_position": "Widen access to diagnosis and treatment",
+    "id": "get-involved-with-chadd"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Explore the Inner Compass Initiative’s resources on diagnosis and drug withdrawal",
+    "description": "A nonprofit run by people with lived experience of psychiatric diagnosis and drugs, offering information on diagnoses and a tapering guide it describes as general information, not medical advice.",
+    "url": "https://www.theinnercompass.org/",
+    "for_position": "Rein in diagnosis and prescribing",
+    "id": "explore-the-inner-compass-initiative-s"
+   }
+  ]
+ }
 }

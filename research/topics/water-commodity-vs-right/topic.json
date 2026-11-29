@@ -1,12 +1,14 @@
 {
  "slug": "water-commodity-vs-right",
  "title": "Water: Commodity or Right",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-27T11:12:33+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Allocating scarce freshwater: market pricing versus guaranteed access as a human right.",
  "primary_category": "food-land",
+ "icon": "drop",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large public water standpipe with a single brass-style tap as the dominant focal mass, standing on the crest of a broad gently curved hill, filled, a few round drops falling from its spout into a medium plain bucket on the ground below, the bucket overlapping the foot of the post; a small round water meter dial fixed on the pipe just above the ground; a pipeline runs from the standpipe's base across the whole frame along the hill, as the connective element, to a small water tower on legs on the right slope; behind on the left a winding river curves down from a pair of small rounded hills.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #7d8a4e, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: plastic water bottles, price tags, dollar signs, coins, scales or balances, cracked dry earth, skulls, dead fish, protest signs, fists, padlocks or chains on taps, dams, a tug of war, symmetric left-right split, waves or ocean",
  "categories": [
   "economy",
   "governance"
@@ -15,5 +17,646 @@
   "plastics-production-vs-waste",
   "critical-minerals",
   "housing-affordability-crisis"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Water is recognized as a human right and sold as a priced good. The central argument is how to share it fairly when there is not enough.",
+   "scope_covered": "Who runs household water and what it costs, how rivers and aquifers are shared among farms, cities, industry and nature, and whether water rights can be bought, sold or held as assets.",
+   "scope_excluded": "Dams, desalination and other supply engineering, river disputes between countries, drinking-water contamination as a health subject, and plastic waste from bottled water.",
+   "why_now": "The UN’s 2026 Water Conference meets in Abu Dhabi on December 8 to 10, 2026, the third UN conference devoted to water, after Mar del Plata in 1977 and New York in 2023. Its six themes include dialogues on “Water for People” and “Investments for Water.”",
+   "why_now_source_label": "United Nations",
+   "why_now_source_url": "https://sdgs.un.org/conferences/water2026"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "People without safely managed drinking water",
+     "viz": "bar",
+     "wide": false,
+     "value": "2.1 billion",
+     "unit": "people",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2024 about 1 in 4 people, 2.1 billion, lacked drinking water on their premises, available when needed and free from contamination; 106 million drank from rivers, lakes and other surface water.",
+     "detail": "Safely managed is the standard set by the UN’s Sustainable Development Goals, and a high bar: many people who miss it have a protected well or public tap that is too far away, works only some of the time or is contaminated. The same release counts 3.4 billion people without safely managed sanitation, including 354 million who practice open defecation, and 1.7 billion without basic hygiene services at home. Rural coverage rose from 50 to 60 percent between 2015 and 2024 while urban coverage stagnated, and coverage in fragile states is 38 percentage points lower than elsewhere. The monitors describe universal coverage by 2030 as increasingly out of reach. Both camps read the figure as a measure of failure: those who favor public provision point to decades in which pricing reforms and private concessions did not close the gap, while those who favor cost-recovering tariffs argue that underpriced utilities never earn the revenue to extend their networks to the unserved.",
+     "source_label": "WHO and UNICEF Joint Monitoring Programme (August 2025)",
+     "source_url": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "people-without-safely-managed-drinking-water"
+    },
+    {
+     "label": "Freshwater withdrawals by sector, world",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% of total",
+     "series": [
+      {
+       "label": "Agriculture",
+       "value": "71",
+       "highlight": true
+      },
+      {
+       "label": "Industry",
+       "value": "16",
+       "highlight": false
+      },
+      {
+       "label": "Municipal",
+       "value": "13",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Farming takes about 71 percent of the freshwater the world withdraws, industry about 16 percent, and households and municipal systems about 13 percent.",
+     "detail": "The bars round World Bank figures of 71.0, 15.7 and 13.3 percent for 2022, drawn from FAO’s AQUASTAT database. The split shapes the whole debate: the human right the UN recognized covers drinking water and sanitation, a small slice of total use, while the fights over scarcity are mostly about irrigation. Those who favor water markets argue that shifting a few percent of farm water to cities would meet urban needs, and that trading is the least disruptive way to do it; those who oppose markets argue that tradable irrigation rights concentrate water in large agribusiness and dry out rural communities. Global shares hide wide variation, with farming’s share far higher across much of South Asia and far lower in much of Europe. FAO’s 2025 AQUASTAT snapshot adds that renewable water available per person fell 7 percent over the past decade.",
+     "source_label": "World Bank, World Development Indicators, from FAO AQUASTAT",
+     "source_url": "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS?locations=1W",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "freshwater-withdrawals-by-sector-world"
+    },
+    {
+     "label": "People facing high water stress at least one month a year",
+     "viz": "bar",
+     "wide": false,
+     "value": "4 billion",
+     "unit": "people",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 4 billion people, roughly half the world, live with high water stress for at least one month a year; 25 countries home to a quarter of humanity face extremely high stress every year.",
+     "detail": "The World Resources Institute measures water stress as demand divided by renewable supply. Extremely high means a country uses more than 80 percent of its renewable supply for irrigation, livestock, industry and households. Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar rank as the most stressed. WRI projects that another 1 billion people will live with extremely high water stress by 2050, and that global water demand will rise 20 to 25 percent over the same period. Scarcity is the premise of the whole debate: where water is plentiful and cheap to supply, the choice between pricing it and guaranteeing it matters little, while where it is short every allocation rule creates winners and losers.",
+     "source_label": "World Resources Institute, Aqueduct 4.0 (August 2023)",
+     "source_url": "https://www.wri.org/insights/highest-water-stressed-countries",
+     "source_published": "2023",
+     "source_accessed": "2026-11-27",
+     "id": "people-facing-high-water-stress-at"
+    },
+    {
+     "label": "Who receives water and sanitation subsidies",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% received",
+     "series": [
+      {
+       "label": "Richest fifth",
+       "value": "56",
+       "highlight": true
+      },
+      {
+       "label": "Poorest fifth",
+       "value": "6",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Across 10 low- and middle-income countries the World Bank studied, the richest fifth of households received 56 percent of water and sanitation subsidies and the poorest fifth 6 percent.",
+     "detail": "The same World Bank report estimates that governments spend around $320 billion a year subsidizing water supply and sanitation, excluding China and India: about half a percent of those countries’ combined GDP, and 1.5 to 2 percent if only low- and middle-income economies are counted. A subsidy here is the gap between what a service costs and what users pay, so it mostly arrives as tariffs set below cost, and because the poorest households are often not connected, cheap tap water mainly helps those who already have taps. Those who favor cost-recovering prices with targeted support read this as proof that underpricing is regressive. Those who favor guaranteed public provision read it differently: the fault lies with subsidies that stop at the edge of the network, and the remedy is public investment to connect everyone rather than higher prices.",
+     "source_label": "World Bank, Doing More with Less: Smarter Subsidies for Water Supply and Sanitation (2019)",
+     "source_url": "https://blogs.worldbank.org/water/smarter-subsidy-design-and-sdg-agenda-water-and-sanitation",
+     "source_published": "2019",
+     "source_accessed": "2026-11-27",
+     "id": "who-receives-water-and-sanitation-subsidies"
+    },
+    {
+     "label": "What slum dwellers pay for water, compared with richer neighborhoods",
+     "viz": "bar",
+     "wide": false,
+     "value": "5–10",
+     "unit": "times more",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "People in the slums of Jakarta, Manila and Nairobi paid 5 to 10 times more per unit of water than people in high-income areas of the same cities, and more than consumers in London or New York.",
+     "detail": "They pay more because they are not connected: they buy from standpipes, tankers and vendors who resell utility water by the bucket. The same report found that the poorest fifth of households in El Salvador, Jamaica and Nicaragua spent more than 10 percent of their income on water on average, against a 3 percent hardship threshold used in the United Kingdom. It recommended that no household spend more than 3 percent of income on water, and that every person get at least 20 liters of clean water a day, free for those too poor to pay. The data are two decades old. Both camps use them: those who favor expanding networks with cost-reflective tariffs argue that the poor already pay market prices, only in the worst market there is; those who favor guaranteed public provision argue the figures show why water cannot be left to ability to pay.",
+     "source_label": "UNDP, Human Development Report 2006 (summary)",
+     "source_url": "https://hdr.undp.org/system/files/documents/human-development-report-2006-summary-english.human-development-report-2006-summary-english",
+     "source_published": "2006",
+     "source_accessed": "2026-11-27",
+     "id": "what-slum-dwellers-pay-for-water"
+    },
+    {
+     "label": "UN General Assembly vote on the human right to water and sanitation",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "countries",
+     "series": [
+      {
+       "label": "In favor",
+       "value": "122",
+       "highlight": true
+      },
+      {
+       "label": "Against",
+       "value": "0",
+       "highlight": false
+      },
+      {
+       "label": "Abstained",
+       "value": "41",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In July 2010 the UN General Assembly recognized safe and clean drinking water and sanitation as a human right, by 122 votes to none with 41 abstentions.",
+     "detail": "Resolution 64/292 is not binding. In UN usage the right means access to water that is sufficient, safe, acceptable, physically accessible and affordable for personal and domestic use. UN bodies read it as requiring water to be affordable rather than free, and as silent on whether a public body or a company supplies it, which is why both opponents of privatization and defenders of priced private supply invoke it. The pairing of right and price is older than the resolution: the 1992 Dublin Statement, which declared water an economic good, also said “it is vital to recognize first the basic right of all human beings to have access to clean water and sanitation at an affordable price.”",
+     "source_label": "United Nations, press release GA/10967 (resolution 64/292)",
+     "source_url": "https://press.un.org/en/2010/ga10967.doc.htm",
+     "source_published": "2010",
+     "source_accessed": "2026-11-27",
+     "id": "un-general-assembly-vote-on-the"
+    },
+    {
+     "label": "Share of the world’s people served by private water operators",
+     "viz": "radial",
+     "wide": false,
+     "value": "12",
+     "unit": "% of people",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Private companies served about 12 percent of the world’s population with water in 2010, up from 5 percent in 1999, by the count of an industry yearbook.",
+     "detail": "This is the latest global estimate from a consistent series; the yearbook reported about 14 percent in 2012 and then stopped publishing comparable figures, so the number is dated and best read as an order of magnitude. It counts outright ownership, as in England and Wales and Chile’s main cities, together with long concessions and management contracts, which hand very different degrees of control to the company. UNDP’s 2006 Human Development Report found that public providers delivered more than 90 percent of piped water in developing countries. Since most of the world’s networked water is publicly run, some argue that the live question for most countries is how public utilities price and invest rather than whether to privatize.",
+     "source_label": "Pinsent Masons Water Yearbook 2010–2011",
+     "source_url": "https://www.pinsentmasons.com/en/media/press-releases/2010/pinsent-masons-launches-2010-11-water-industry-bible/",
+     "source_published": "2010",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-the-world-s-people"
+    },
+    {
+     "label": "Colorado River delivery cuts in each of 2027 and 2028",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "M acre-feet",
+     "series": [
+      {
+       "label": "Arizona",
+       "value": "0.76",
+       "highlight": true
+      },
+      {
+       "label": "California",
+       "value": "0.44",
+       "highlight": false
+      },
+      {
+       "label": "Nevada",
+       "value": "0.05",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Federal rules cut Colorado River deliveries to Arizona, California and Nevada by 1.25 million acre-feet in each of 2027 and 2028; the bars show the split the three states proposed.",
+     "detail": "The US Interior Department issued the 2027 to 2028 guidelines on August 21, 2026, after the seven basin states could not agree on how to share a shrinking river. It also asked the three Lower Basin states to conserve and store at least 700,000 acre-feet voluntarily over the two years, and set a 10-year framework within which the states can still negotiate. An acre-foot is about 1,233 cubic meters. Arizona carries the largest cut largely because, under the prior-appropriation rule of first in time, first in right, its Central Arizona Project holds junior rights. The river is the leading case of water allocated by seniority rather than by price or need. Those who favor markets argue that letting farmers lease or sell conserved water to cities would ease the shortage at lower cost; those who oppose them argue that the seniority system already treats water as property, and that cuts should follow essential needs and tribal rights.",
+     "source_label": "US Department of the Interior (August 21, 2026)",
+     "source_url": "https://www.doi.gov/pressreleases/interior-department-finalizes-plans-2027-2028-colorado-river-operations",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "colorado-river-delivery-cuts-in-each"
+    },
+    {
+     "label": "How much household water use falls when its price rises",
+     "viz": "range",
+     "wide": false,
+     "value": "−0.41",
+     "unit": "elasticity",
+     "series": [],
+     "range_min": "−1 in step",
+     "range_max": "0 no response",
+     "note": "Averaged across 314 published estimates, a 10 percent rise in the price of household water cuts use by about 4 percent, a price elasticity of −0.41.",
+     "detail": "The meta-analysis reports a median of −0.35, with most estimates between 0 and −1: people use less when prices rise, but less than in proportion. An earlier meta-analysis by Espey, Espey and Shaw (1997), of 124 estimates, found a mean of −0.51. Responses tend to be larger in the long run, where block tariffs apply, and for discretionary uses such as garden watering than for drinking and cooking. Both camps cite the number. Those who favor scarcity pricing say it shows that prices conserve water at the margin where saving is cheapest; those who favor guaranteed access say it shows that essential use barely responds, so higher prices mainly take money from households that cannot cut back.",
+     "source_label": "Dalhuisen, Florax, de Groot and Nijkamp, Land Economics (2003)",
+     "source_url": "https://research.vu.nl/ws/files/1902894/LE%20Dalhuisen.pdf",
+     "source_published": "2003",
+     "source_accessed": "2026-11-27",
+     "id": "how-much-household-water-use-falls"
+    },
+    {
+     "label": "Allowed spending by England and Wales’s private water companies",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "£ billion",
+     "series": [
+      {
+       "label": "2020–25",
+       "value": "62",
+       "highlight": false
+      },
+      {
+       "label": "2025–30",
+       "value": "104",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "England and Wales’s water companies were allowed to spend £104 billion in 2025 to 2030, up from £62 billion in the five years before, funded by average bills rising about £31 a year before inflation.",
+     "detail": "England and Wales sold their water and sewerage companies outright in 1989 rather than contracting out operations, which makes them the main test case for both sides. Ofwat’s December 2024 price review raised spending to meet new legal duties on sewage overflows and supply, and Ofwat described the bill increase as 36 percent over five years. Five companies appealed for more, and the Competition and Markets Authority granted them further increases averaging 2.2 percent. Those who favor public ownership argue that the companies loaded up on debt and paid dividends while underinvesting, so customers now pay twice. Those who defend the model argue that private finance funded more investment than the Treasury would have, and that the failures lay in regulation. The government’s January 2026 Water White Paper chose to replace Ofwat with a single new regulator and keep private ownership (UK government), after an Independent Water Commission that was not asked to consider nationalization made 88 recommendations in July 2025 (Institute for Government).",
+     "source_label": "Competition and Markets Authority, PR24 final determinations (March 2026)",
+     "source_url": "https://assets.publishing.service.gov.uk/media/69afb3e2917847c0a4c89a23/PR24_Final_determinations_summary.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "allowed-spending-by-england-and-wales"
+    },
+    {
+     "label": "Value of tradable water entitlements, southern Murray-Darling Basin",
+     "viz": "bar",
+     "wide": false,
+     "value": "33.3",
+     "unit": "A$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Tradable water entitlements in Australia’s southern Murray-Darling Basin were valued at about A$33.3 billion in 2026, with about A$387 million of commercial allocation trade during the year.",
+     "detail": "Australia runs the world’s most developed water market. Reforms from the 1990s and the 2004 National Water Initiative separated water rights from land in the Murray-Darling Basin, so they can be bought, sold or leased permanently, as entitlements, or for a season, as allocations. The estimate comes from a private consultancy’s annual market report, the most widely cited regular estimate. Those who favor tradable rights credit the market with moving water to higher-value crops and carrying farmers through the Millennium Drought. Critics point to the Australian Competition and Consumer Commission’s 2021 inquiry, which found weak oversight, risks of manipulation and gaps in information and made 29 recommendations, and to water and value draining away from some river towns and Aboriginal communities.",
+     "source_label": "WSP, Southern Murray-Darling Basin Water Markets Report 2025–26",
+     "source_url": "https://www.wsp.com/en-au/insights/southern-murray-darling-basin-water-markets-report",
+     "source_published": "2025–26",
+     "source_accessed": "2026-11-27",
+     "id": "value-of-tradable-water-entitlements-southern"
+    },
+    {
+     "label": "Fall in child mortality after water privatization, Argentina",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% reduction",
+     "series": [
+      {
+       "label": "All privatized",
+       "value": "8",
+       "highlight": false
+      },
+      {
+       "label": "Poorest areas",
+       "value": "26",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Child mortality fell about 8 percent in Argentine municipalities that privatized water in the 1990s, compared with those that did not, and about 26 percent in the poorest of them.",
+     "detail": "Argentina privatized water companies covering about 30 percent of its municipalities in the 1990s, which gave the authors a natural comparison. The fall came from fewer deaths from infectious and parasitic diseases, with no change in deaths from causes unrelated to water, and the authors attribute it to expanded connections. It is the most cited evidence that private operation can improve outcomes for the poor. Those who favor public provision answer that the largest concession, Aguas Argentinas in Buenos Aires, ended in 2006 amid disputes over tariffs and investment after the country’s 2002 currency crisis, and that one country’s experience in one decade does not show private operation is better in general.",
+     "source_label": "Galiani, Gertler and Schargrodsky, Journal of Political Economy (2005)",
+     "source_url": "https://www.econ.umd.edu/publicationprofile/1797",
+     "source_published": "2005",
+     "source_accessed": "2026-11-27",
+     "id": "fall-in-child-mortality-after-water"
+    },
+    {
+     "label": "Cases of water services returning to public control, 2000 to 2015",
+     "viz": "bar",
+     "wide": false,
+     "value": "235",
+     "unit": "cases",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Public-water researchers counted 235 cases in 37 countries where privatized water services returned to public hands between 2000 and 2015, affecting more than 100 million people.",
+     "detail": "The count was compiled by the Transnational Institute, the Public Services International Research Unit and other groups that campaign for public water, so it is advocacy research, though it lists its cases. France accounted for 94 and the United States for 58; 184 were in high-income countries and 51 in low- and middle-income ones, and the pace doubled in 2010 to 2015 compared with the decade before. The largest was Jakarta’s March 2015 decision to annul its private contracts covering 9.9 million residents. The flagship was Paris in 2010; the Municipal Services Project reports that the new public operator, Eau de Paris, cut tariffs by 8 percent on savings of about €35 million. A later count by the same network found more than 1,400 returns to public control across all public services in 58 countries (The Future is Public, 2020).",
+     "source_label": "Transnational Institute and partners, Our Public Water Future (April 2015)",
+     "source_url": "https://www.tni.org/files/download/media_release_april_3.pdf",
+     "source_published": "2015",
+     "source_accessed": "2026-11-27",
+     "id": "cases-of-water-services-returning-to"
+    },
+    {
+     "label": "California water price index",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$/acre-foot",
+     "series": [
+      {
+       "label": "Dec 2020",
+       "value": "489",
+       "highlight": false
+      },
+      {
+       "label": "Sep 2022",
+       "value": "1,282",
+       "highlight": false
+      },
+      {
+       "label": "Jul 2023",
+       "value": "156",
+       "highlight": false
+      },
+      {
+       "label": "Nov 2026",
+       "value": "487",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "California’s benchmark price for traded water was about $487 per acre-foot on November 25, 2026, near its December 2020 level, after swinging from $1,282 in 2022 to $156 in 2023.",
+     "detail": "The Nasdaq Veles California Water Index is a weekly volume-weighted average of the prices paid in the state’s five largest water markets, mostly trades of surface water and groundwater rights among farms and water districts. CME Group launched futures on it on December 7, 2020, each contract covering 10 acre-feet, so that farmers and utilities could hedge against price spikes (CME Group, 2020). The bars are FRED daily values of 489.23, 1,282.07, 156.11 and 486.91 on December 16, 2020, September 14, 2022, July 26, 2023 and November 25, 2026; FRED labels them an index level, which Nasdaq and CME quote in dollars per acre-foot. The eightfold fall from 2022 to 2023 tracks rain and snow. The launch made the index a symbol of water traded as a financial commodity, welcomed by some as a hedge and condemned by others as speculation on a necessity.",
+     "source_label": "Nasdaq Veles California Water Index, via FRED (Federal Reserve Bank of St. Louis)",
+     "source_url": "https://fred.stlouisfed.org/series/NASDAQNQH2O",
+     "source_published": "2020–2026",
+     "source_accessed": "2026-11-27",
+     "id": "california-water-price-index"
+    },
+    {
+     "label": "South Africa’s free basic water allowance",
+     "viz": "bar",
+     "wide": false,
+     "value": "6,000",
+     "unit": "liters/month",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "South Africa gives poor households at least 6,000 liters of water a month free, about 25 liters a person a day for a household of eight, and charges for use above that on rising blocks.",
+     "detail": "South Africa is one of the few countries whose constitution guarantees a right of access to sufficient water, in section 27, and its Free Basic Water policy, in place since 2001, is the leading example of a lifeline model that guarantees a basic amount and prices the rest. The 25-liter figure follows a World Health Organization minimum, according to a 2003 South African parliamentary research note. In Mazibuko v City of Johannesburg (2009), Soweto residents argued that the allowance was too small and that prepaid meters, which cut supply when credit runs out, were unconstitutional; the Constitutional Court held that the right requires the state to take reasonable measures progressively, and upheld the city’s policy. Critics, including a June 2026 Daily Maverick commentary, argue that the allowance fails large households because it is set per household rather than per person.",
+     "source_label": "South African Government, “How do I access free basic municipal services?”",
+     "source_url": "https://www.gov.za/nso/faq/government-services/how-do-i-access-free-basic-municipal-services",
+     "source_published": "2001",
+     "source_accessed": "2026-11-27",
+     "id": "south-africa-s-free-basic-water"
+    },
+    {
+     "label": "Cape Town’s daily water use before and during the Day Zero crisis",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "M liters/day",
+     "series": [
+      {
+       "label": "Feb 2015",
+       "value": "1,200",
+       "highlight": false
+      },
+      {
+       "label": "Mar 2018",
+       "value": "511",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Facing the prospect of its taps being shut off, Cape Town cut daily water use from about 1.2 billion liters in February 2015 to 511 million liters in March 2018.",
+     "detail": "The city combined level 6B restrictions, which from February 1, 2018 limited each resident to 50 liters a day, with steep rising block tariffs aligned to those limits, lower water pressure, public naming of heavy users and a widely publicized countdown to Day Zero, when supply would have been cut to communal collection points (City of Cape Town, Water Outlook, April 2018). Day Zero never came. How much of the fall came from prices and how much from limits and public pressure is disputed. Those who favor pricing cite the case as proof that demand can fall fast; those who favor rights-based rationing cite it as proof that rules and a protected basic amount can do the work.",
+     "source_label": "GroundUp via Daily Maverick, citing City of Cape Town data (March 2018)",
+     "source_url": "https://www.dailymaverick.co.za/article/2018-03-13-groundup-how-cape-town-more-than-halved-its-water-usage",
+     "source_published": "2015–2018",
+     "source_accessed": "2026-11-27",
+     "id": "cape-town-s-daily-water-use"
+    },
+    {
+     "label": "Global spending on bottled water",
+     "viz": "bar",
+     "wide": false,
+     "value": "270",
+     "unit": "$ billion/yr",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The world spends almost $270 billion a year on about 350 billion liters of bottled water, by a UN University estimate.",
+     "detail": "The UN University report estimates that providing safe drinking water to everyone who lacks it would cost less than half of what is spent on bottled water each year. The United States leads with about $64 billion, followed by China at almost $45 billion and Indonesia at $22 billion. The authors call the figures preliminary because industry data are fragmented. Bottled water is the plainest case of water sold as a branded consumer product. Campaigns such as Blue Communities push to phase it out of public facilities; defenders note that in cities without safe tap water it is often the safest option, which critics answer is exactly the failure the human right was meant to correct.",
+     "source_label": "United Nations University, Global Bottled Water Industry (March 2023)",
+     "source_url": "https://unu.edu/press-release/bottled-water-masks-worlds-failure-supply-safe-water-all",
+     "source_published": "2021",
+     "source_accessed": "2026-11-27",
+     "id": "global-spending-on-bottled-water"
+    },
+    {
+     "label": "Aboriginal ownership of water in New South Wales",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Water entitlements",
+       "value": "<0.2",
+       "highlight": true
+      },
+      {
+       "label": "Population",
+       "value": ">3",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Aboriginal peoples own less than 0.2 percent of licensed water entitlements in New South Wales, though they make up more than 3 percent of its population.",
+     "detail": "The figures come from the state government’s launch of its Aboriginal Water Strategy in October 2025. When water rights in the Murray-Darling Basin were separated from land and made tradable, they went to existing landholders, and Aboriginal claims were left out. Confederations such as Murray Lower Darling Rivers Indigenous Nations seek cultural flows: water entitlements owned and managed by Aboriginal nations themselves. The case shows how markets and rights can overlap, since the remedy many Aboriginal nations seek is ownership inside the existing system of tradable entitlements rather than keeping water out of it.",
+     "source_label": "NSW Government, Aboriginal Water Strategy launch (October 2025)",
+     "source_url": "https://www.water.dcceew.nsw.gov.au/news/nsw-government-launches-historic-aboriginal-water-strategy",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "aboriginal-ownership-of-water-in-new"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Does private operation of water utilities serve the poor better or worse than public provision?",
+    "kind": "empirical",
+    "why": "The evidence runs both ways and depends on contract design, regulation and a country’s starting point. Both sides cite well-studied cases, and each reads the other side’s failures as proof of its own case.",
+    "detail": "Those who see an advantage for private operation start from utilities in poor countries caught in a low-level trap: tariffs held down for political reasons, too little revenue to maintain pipes, heavy losses to leaks and illegal connections, and networks that never reach the slums. A private operator under a good contract earns from every new connection and every bill collected, and the best-identified study, of Argentina in the 1990s, links privatization to fewer child deaths, above all in the poorest areas. Failures, on this view, reflect bad contracts, currency crises and weak regulators rather than ownership.\n\nThose who see an advantage for public provision answer that water is a natural monopoly, so a private owner’s profit and dearer capital add to the bill unless regulators are unusually strong. A meta-regression by Bel, Fageda and Warner (2010) of studies of water and waste services found no systematic cost advantage for private production. They also point to high-profile concessions that ended in disputes over tariffs and investment, and to cities that took their water back.",
+    "lean_label_a": "Private does better",
+    "lean_label_b": "Public does better",
+    "id": "does-private-operation-of-water-utilities"
+   },
+   {
+    "text": "Does charging what water costs, scarcity included, uphold the human right to water or erode it?",
+    "kind": "value",
+    "why": "UN bodies read the right as requiring water to be affordable, not free, and the 1992 Dublin Statement paired water as an economic good with affordable access. The dispute is whether a cost-recovering price can stay affordable for everyone in practice.",
+    "detail": "On one side, pipes that are not paid for are not built or maintained, and those left out are always the poorest. Cost-reflective tariffs give utilities the revenue to extend networks and fix leaks and keep them clear of political budget cycles, while scarcity pricing saves water where saving is cheapest. Affordability, on this view, is a job for subsidies aimed at those who need them, not for low prices for everyone.\n\nOn the other side, essential water barely responds to price, so higher prices for the first liters save little; they take income from households that cannot cut back. Pricing to scarcity makes drinking water dearest in a drought, just when farmworkers’ incomes fall. Once water is a revenue stream, utilities and their investors gain from selling more and from disconnecting those who do not pay. The right was recognized, on this view, because access had been left to ability to pay, and a market price softened by subsidies that politics can withdraw turns a right into a discount.",
+    "lean_label_a": "Upholds the right",
+    "lean_label_b": "Erodes the right",
+    "id": "does-charging-what-water-costs-scarcity"
+   },
+   {
+    "text": "Do tradable water rights share scarce water better than permits, priorities and planning?",
+    "kind": "empirical",
+    "why": "Australia, Chile and parts of the American West let water rights be bought, sold or leased, while most of the world allocates bulk water by permit and priority. Their records are contested on efficiency, river health and who ends up with the water.",
+    "detail": "Supporters of trading say that water which cannot move stays wherever history put it, often in low-value crops, while cities and high-value farms go short and every reallocation becomes a political fight. Trade lets those who value water most buy it from those who value it least, voluntarily and with compensation. Their evidence is Australia’s market and the shortages that persist where water cannot be traded.\n\nCritics answer that markets send water to whoever can pay, which is not the same as social value. Their evidence is Chile, where perpetual tradable rights under the 1981 Water Code concentrated water in mining and export farming, and villages in the Petorca valley were supplied by truck while orchards were irrigated, until a 2022 reform made new rights temporary and put human consumption first. Trades also have effects prices miss, from lost return flows to emptied farm towns. Much of the disagreement is over design: supporters say capped extraction, sound registries and protected environmental holdings fix these flaws, and critics doubt that such safeguards hold.",
+    "lean_label_a": "Markets better",
+    "lean_label_b": "Planning better",
+    "id": "do-tradable-water-rights-share-scarce"
+   },
+   {
+    "text": "Should every household get a basic amount of water free, or should help go only to those who cannot pay?",
+    "kind": "value",
+    "why": "Both sides want the poor to have enough water. They disagree over whether a right means a free share for everyone or help aimed at those in need, and over which of the two reaches the poorest households in practice.",
+    "detail": "The case for a free basic amount is that a right which depends on proving poverty is not universal. Means tests miss many who qualify, stigmatize those who apply and are hardest to run where incomes are informal. A small free lifeline, as in South Africa, keeps everyone above the survival line and inside the system at little cost, and charging for use above it keeps the price signal where use is discretionary.\n\nThe case for targeting is that a free first block on a pipe flows mostly to people with taps, who are rarely the poorest, while the unconnected gain nothing from it. Underpricing also starves utilities of the revenue to reach them. On this view the money does more as subsidies for new connections and means-tested discounts or cash help, the route Chile has taken since the 1990s with a targeted water subsidy.",
+    "lean_label_a": "Free basic amount",
+    "lean_label_b": "Targeted help only",
+    "id": "should-every-household-get-a-basic"
+   },
+   {
+    "text": "When a river or aquifer runs short, should cuts follow existing water rights or be reallocated by need?",
+    "kind": "value",
+    "why": "Much bulk water is held under long-standing rights, from prior appropriation in the American West to licenses in England and entitlements in Australia. Shortage forces a choice between honoring them and shifting water to drinking, rivers or excluded groups.",
+    "detail": "Those who would honor existing rights say secure rights are why anyone invests in farms, dams and treatment plants, and rights that can be overridden whenever water is short are worthless just when they matter. Seniority is predictable and avoids case-by-case political fights. Reallocation can still happen, by buying or leasing from willing sellers with compensation rather than by taking.\n\nThose who would reallocate say many rights were granted when water was plentiful and promise far more than rivers now carry, so honoring paper rights rewards being first rather than having need. Drinking water and sanitation are a human right; irrigating fodder crops in the desert is not. Indigenous nations hold some of the oldest legal claims yet often receive the least water, and ecosystems were never given rights at all. South Africa and Mexico, among others, have written priority for human consumption into law, and shortage, on this view, is when to apply it.",
+    "lean_label_a": "Honor seniority",
+    "lean_label_b": "Reallocate by need",
+    "id": "when-a-river-or-aquifer-runs"
+   },
+   {
+    "text": "Is it ever acceptable to cut off a household’s water for unpaid bills?",
+    "kind": "value",
+    "why": "Disconnection is where price and right meet most sharply. Mass shutoffs in Detroit, prepaid meters in South Africa and pandemic-era moratoriums put the question before courts and voters, while England and Wales ban household disconnection.",
+    "detail": "Those who accept disconnection as a last resort argue that if nonpayment carries no consequence, people who can pay but choose not to raise costs for everyone else, including poor households who do pay. Hardship calls for assistance programs, payment plans and a protected basic amount, not optional bills, and a utility that cannot collect cannot maintain its network. Notice, safeguards and exemptions for vulnerable households balance each household’s claim against those of all ratepayers.\n\nThose who oppose it argue that cutting off water endangers health, hygiene and children, and that the people cut off are overwhelmingly those who cannot pay rather than those who will not. A right that can be switched off at the meter, they say, is not a right. They point out that English and Welsh utilities still collect their bills without the threat, and that flow restrictors that keep a minimum running, debt collection by other means and public help with arrears can keep discipline without threatening survival.",
+    "lean_label_a": "Yes, last resort",
+    "lean_label_b": "No, never",
+    "id": "is-it-ever-acceptable-to-cut"
+   },
+   {
+    "text": "Should water be traded as a financial asset, through futures and investment funds?",
+    "kind": "value",
+    "why": "Water futures trade in the United States, and investment funds hold water rights in Australia, Chile and the American West. Supporters see standard tools for managing price risk; opponents see speculation on a necessity of life.",
+    "detail": "Supporters note that farmers and water districts already face huge price swings, and futures let them lock in prices and plan, as grain farmers have done for a century and a half. A contract settled in cash moves no water; it only shifts risk to those willing to bear it, and visible prices expose the true cost of shortage. Investors who buy rights and lease them out can bring capital to conservation, storage and infrastructure that governments have not funded.\n\nOpponents argue that financial markets reward those who anticipate shortage, which for a necessity means profiting from drought. Speculative money can amplify price swings, and when funds buy up rights, decisions about who gets water in a crisis move from public authorities to managers with duties to their investors. Small farmers, Indigenous communities and households cannot compete in those markets. Water, on this view, is not like wheat: it cannot be substituted, imported at scale or done without, so its price should not be set by people who neither use nor supply it.",
+    "lean_label_a": "Useful hedge",
+    "lean_label_b": "Keep finance out",
+    "id": "should-water-be-traded-as-a"
+   },
+   {
+    "text": "Should the human right to water cover only drinking and sanitation, or also water for food and livelihoods?",
+    "kind": "value",
+    "why": "The UN right covers personal and domestic use, a small slice of all water, while farming takes most of it and many of the poorest live by it. Where the right stops decides how much of the world’s water it governs.",
+    "detail": "Those who would keep the right to household needs say a right must be specific enough to enforce. Household water is a small, affordable quantity a state can guarantee; extending the right to irrigation would turn every allocation dispute into a human rights claim, freeze inefficient farm use and make the right impossible to meet in dry countries. Water for food can be secured through trade in food, which carries the water embedded in crops from wet regions to dry ones.\n\nThose who would extend it say that for the rural poor the water that matters most is the water that grows their food and income; a tap in the house is worth little if the well for the fields has been bought by an exporter. Separating household from productive water protects the small quantity and leaves the large one, where the real scarcity and power lie, to the market. The Global Commission on the Economics of Water (2024) argued that a dignified life takes about 4,000 liters a person a day once food is counted.",
+    "lean_label_a": "Household use only",
+    "lean_label_b": "Food and work too",
+    "id": "should-the-human-right-to-water"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Guarantee a basic amount and price the rest",
+    "color_key": "green",
+    "steelman": "Water is both a right and a scarce resource. Protect a basic amount for everyone, charge what the rest costs, and spend the subsidy on people, not on cheap water for the connected.",
+    "detail": "Treating water as only a right or only a commodity fails the poor. The right requires that everyone can get enough safe water for drinking, cooking and hygiene at a price they can afford; it does not require that water be free, or that the state rather than a contractor runs the pipes. What fails the poor in practice is underpricing. Tariffs held below cost leave utilities unable to maintain or extend their networks, the connected middle class enjoys cheap water, and the unconnected poor buy from vendors at five to ten times the price. So charge what water costs, including its scarcity in dry places, and protect the poor directly, through a free or cheap lifeline block, subsidized connections and means-tested support. Whether a public body or a regulated firm runs the system matters less than whether it performs, answers for its results and reaches everyone.\n\nTo those who say any price commodifies a right: a right to affordable water is not a right to unlimited free water, the lifeline is exactly the part taken out of the market, and charging for the rest pays for the pipes that bring it. To those who want markets and private operators to go further: water runs through a single pipe and no one can do without it, and unregulated private monopolies have failed often enough that strong public oversight is not optional. To those who put rivers first: set environmental flows aside before any water is priced, and let pricing help leave more in the river. We differ among ourselves on instruments, some preferring a universal free first block, others means-tested discounts because free blocks leak to the better off.",
+    "proponents": "OECD; Mariana Mazzucato; Ngozi Okonjo-Iweala; Johan Rockström; Tharman Shanmugaratnam",
+    "id": "guarantee-a-basic-amount-and-price"
+   },
+   {
+    "name": "Keep water public and out of markets",
+    "color_key": "blue",
+    "steelman": "Water is the condition of life, not a product. The people who depend on it should own and run it together, and no one should profit from a pipe every home has to use.",
+    "detail": "Turning water into a source of profit sets up a permanent conflict between shareholders and the public. A private utility earns more by charging more, cutting staff, deferring maintenance and disconnecting those who cannot pay, and with only one pipe into each home, customers cannot walk away. The right recognized in 2010 gives the state a duty to deliver water to everyone, financed together through public budgets and fair tariffs, not a duty to make a market price affordable. Public utilities borrow more cheaply, reinvest every surplus and answer to voters. Hundreds of cities have taken water back; the great concessions, from Cochabamba, where protests forced out a Bechtel-led consortium in 2000, to Buenos Aires, collapsed or were cancelled; and in England the privatized companies borrowed heavily while bills now rise to pay for the investment they deferred.\n\nThe same reasoning applies to rivers and aquifers. They are commons held in trust for generations to come, and trading rights to them, or futures on their price, hands survival to whoever has the most money; scarcity should be managed by democratic planning that puts human and ecological needs first. Where public utilities fail the poor, the cause is underinvestment, not public ownership, and the fix is public finance and good management. Most of us accept tariffs that rise with use, provided they are set in public and protect the poor; a stricter wing wants a free basic amount for everyone and no disconnection at all.",
+    "proponents": "Food & Water Watch; Public Services International; Council of Canadians; Blue Planet Project; Maude Barlow; Pedro Arrojo-Agudo; Government of Uruguay",
+    "id": "keep-water-public-and-out-of"
+   },
+   {
+    "name": "Allocate water through markets and property rights",
+    "color_key": "amber",
+    "steelman": "Scarcity has to be managed by something. Secure, tradable water rights let water move to where it is worth most, by consent and with payment, instead of by politics.",
+    "detail": "Water is scarce, and scarcity is rationed by prices, queues, politics or decree. Prices and tradable rights do it best, because they tell every user what water is worth to others and let it move from low-value to high-value uses with the seller’s consent and compensation. Much of the American West’s shortage is a pricing failure: farmers with senior rights pay for pumping and delivery but not for the water, so alfalfa grows in the desert while cities face cuts, and use-it-or-lose-it rules punish anyone who conserves. Secure, tradable rights let a farmer who installs drip irrigation sell the saved water to a city, let an environmental trust buy flows for a river, and let investors finance storage because they can earn a return. A study of water trades in 12 western states found that farm-to-city transfers fetch higher prices than farm-to-farm ones, in part because water is worth more in cities (Brewer, Glennon, Ker and Libecap, NBER).\n\nTo those who say markets send water only to the rich: the seller is usually a farmer who chooses to sell and is paid, and governments can buy water for the poor or for rivers in the same market, as Australia has. Allocation by administrators rewards political connections and historical accident. The household water a human right covers is a small share of use, better protected by direct support for poor households than by keeping all water cheap. Chile’s troubles and the flaws found in Australia’s market argue for capped extraction, sound registries and clear rules, not for abolishing trade. Most of us focus on markets in bulk rights and accept public or regulated utilities; a smaller wing wants private utilities too.",
+    "proponents": "Property and Environment Research Center; Hoover Institution; George W. Bush Institute; R Street Institute; Cato Institute; Terry Anderson; Gary Libecap",
+    "id": "allocate-water-through-markets-and-property"
+   },
+   {
+    "name": "Give rivers and Indigenous nations prior rights to water",
+    "color_key": "rust",
+    "steelman": "Markets and states alike treat rivers as a stock to divide. Rivers need to flow, and the nations who have lived with them longest hold claims that come before any allocation.",
+    "detail": "Both sides of the commodity-or-right debate treat water as something that exists to be divided among human users, and argue only over whether to divide it by price or by entitlement. That framing is the cause of the crisis. Rivers have been dammed, diverted and over-allocated until many no longer reach the sea, under market and administrative systems alike, and the communities who lived with them longest were left out of both. Rivers, lakes and aquifers are living systems with needs of their own, starting with the need to flow, and those needs come before any water is priced, traded or promised to human users. Indigenous nations hold the oldest relationships with these waters and, in many legal systems, the oldest claims, yet they were shut out when water rights were handed out, even in the world’s most developed water market.\n\nRecognition is spreading. New Zealand’s Te Awa Tupua Act of 2017 made the Whanganui River a legal person with guardians who act for it, Colombia’s Constitutional Court recognized the Atrato River as a subject of rights in 2016, and Ecuador’s 2008 constitution grants rights to nature. To those who say this ignores human needs: a river’s health is the condition of every human use, and protecting flows comes before irrigation and industry, not before people’s taps. To those who favor markets: water bought for the environment can be resold, and nations priced out of a market they were never allocated into cannot buy their way back. Some of us seek legal personhood for rivers, others seek Indigenous ownership of water inside existing systems, markets included, and some reject the idea that water can be owned at all.",
+    "proponents": "Earth Law Center; Murray Lower Darling Rivers Indigenous Nations; Whanganui iwi; Standing Rock water protectors",
+    "id": "give-rivers-and-indigenous-nations-prior"
+   }
+  ],
+  "crux": {
+   "lead": "Once water has a price and an owner, can rules still get enough to everyone, or does it follow the money?",
+   "lead_highlight": "can rules still get enough to everyone, or does it follow the money",
+   "subtitle": "Most of the other arguments here come down to this one. If safeguards can hold, the task is to design prices, rights and protections well. If ownership pulls water toward wealth and the oldest claims whatever the rules say, water must stay out of markets, or rivers and their first peoples must come before any sharing.",
+   "empirical": "Much of this can be measured. Do cost-recovering prices with a free or cheap basic amount reach the poorest homes and extend pipes faster than cheap public water? Does private operation under ordinary regulation beat public operation in similar places? Do water markets with capped withdrawals and protected holdings leave rivers, small farmers and rural towns better off than allocation by permit? The evidence so far lets each side cite its cases.",
+   "values": "Even with full evidence, people would differ on whether profiting from water, or trading it, is wrong in itself because water is the condition of life; on how to weigh moving water to its highest-paying use against guaranteeing it by need; on whether old rights are property to honor or claims to revise when the water runs short; and on whether rivers and the peoples who lived with them come before any human share."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "See who has safe water, country by country",
+    "description": "The WHO and UNICEF Joint Monitoring Programme publishes the official data on drinking water, sanitation and hygiene for every country, with its latest update in August 2025.",
+    "url": "https://washdata.org/",
+    "for_position": null,
+    "id": "see-who-has-safe-water-country"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the World Bank’s case for smarter water subsidies",
+    "description": "The World Bank’s Doing More with Less report traces who benefits from water and sanitation subsidies and sets out how to redesign tariffs and subsidies so they reach the poor.",
+    "url": "https://www.worldbank.org/en/topic/water/publication/smarter-subsidies-for-water-supply-and-sanitation",
+    "for_position": "Guarantee a basic amount and price the rest",
+    "id": "read-the-world-bank-s-case"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Campaign to keep water utilities public",
+    "description": "Food & Water Watch organizes against the sale of public water systems to private companies and helps communities bring privately owned systems back under local public control.",
+    "url": "https://www.foodandwaterwatch.org/",
+    "for_position": "Keep water public and out of markets",
+    "id": "campaign-to-keep-water-utilities-public"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case for water markets in the American West",
+    "description": "The George W. Bush Institute’s Waters of the West series argues that letting water be bought and sold would end shortages in fast-growing Western cities, and weighs the costs for farm communities.",
+    "url": "https://www.bushcenter.org/publications/how-water-markets-would-make-americas-western-cities-sustainable",
+    "for_position": "Allocate water through markets and property rights",
+    "id": "read-the-case-for-water-markets"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Support legal rights for rivers",
+    "description": "Earth Law Center’s river rights campaign promotes the Universal Declaration of the Rights of Rivers and helps communities and governments draft laws recognizing a river’s right to flow.",
+    "url": "https://earthlawcenter.org/river-rights",
+    "for_position": "Give rivers and Indigenous nations prior rights to water",
+    "id": "support-legal-rights-for-rivers"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow the 2026 UN Water Conference",
+    "description": "The official page of the UN’s 2026 Water Conference in Abu Dhabi carries the program, the concept papers for its six dialogues and the outcome documents.",
+    "url": "https://sdgs.un.org/conferences/water2026",
+    "for_position": null,
+    "id": "follow-the-2026-un-water-conference"
+   },
+   {
+    "kind": "donate",
+    "title": "Fund household water connections through small loans",
+    "description": "Water.org works with microfinance institutions that lend to low-income families so they can pay for a tap or toilet at home, treating access as something households finance and repay with help.",
+    "url": "https://water.org/",
+    "for_position": "Guarantee a basic amount and price the rest",
+    "id": "fund-household-water-connections-through-small"
+   },
+   {
+    "kind": "local",
+    "title": "Make your town a Blue Community",
+    "description": "The Blue Communities Project of the Council of Canadians, the Blue Planet Project and CUPE guides towns, schools and Indigenous communities in resolving to keep water services public and phase out bottled water.",
+    "url": "https://canadians.org/bluecommunities",
+    "for_position": "Keep water public and out of markets",
+    "id": "make-your-town-a-blue-community"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Explore market-based water conservation",
+    "description": "The Property and Environment Research Center studies and promotes water leasing, tradable rights and other incentive-based ways to keep water flowing in rivers and on farms.",
+    "url": "https://www.perc.org/",
+    "for_position": "Allocate water through markets and property rights",
+    "id": "explore-market-based-water-conservation"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Learn about Aboriginal water rights and cultural flows",
+    "description": "Murray Lower Darling Rivers Indigenous Nations, a confederation of more than 20 First Nations in Australia’s southern Murray-Darling Basin, explains its work for Aboriginal ownership and management of water.",
+    "url": "https://mldrin.org/",
+    "for_position": "Give rivers and Indigenous nations prior rights to water",
+    "id": "learn-about-aboriginal-water-rights-and"
+   }
+  ]
+ }
 }

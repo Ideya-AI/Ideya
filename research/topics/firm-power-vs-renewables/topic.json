@@ -1,12 +1,14 @@
 {
  "slug": "firm-power-vs-renewables",
  "title": "Renewables vs. Firm Power",
- "status": "not_started",
- "authored_at": null,
+ "status": "ready",
+ "authored_at": "2026-11-27T11:03:18+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Grid architecture: solar and wind plus storage versus always-available generation.",
  "primary_category": "climate-energy",
+ "icon": "lightning",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact grid landscape grouped in the center with wide white margins, nothing touching the edges: a tall steel lattice transmission pylon as the dominant focal mass, standing just left of center on the crest of a broad gently curved hill, filled; high-voltage power lines run from it across the whole frame as the connective element, sagging gently; on the left slope a medium wind turbine and a small tilted solar panel array, the turbine's base overlapping the pylon's foot; on the right slope a medium compact power station with two short plain stacks and no smoke, beside a small row of three battery storage containers; in the sky a low half sun near the left horizon and a small crescent moon high on the right.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #3f9a6a, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: smoke or pollution clouds, dark or black-out scenes, warning or hazard signs, lightning strikes, broken or toppled turbines, cooling towers, nuclear domes, pumpjacks, houses with rooftop solar, cars, price tags, scales or balances, a tug of war, symmetric left-right split",
  "categories": [
   "economy"
  ],
@@ -14,5 +16,748 @@
   "net-zero-pace",
   "critical-minerals",
   "nuclear-energy"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "As wind and solar grow, the central argument is who covers the hours they cannot: storage and wider grids, or plants that run on command.",
+   "scope_covered": "How a grid is built to meet demand in every hour: wind, solar, storage, transmission and flexible demand against plants that run on command, and how each is paid for.",
+   "scope_excluded": "Nuclear power as a technology, the overall pace of decarbonization, the fossil fuel phase-out and mineral supply chains, except where they change the design of the grid.",
+   "why_now": "On March 20, 2026 an expert panel convened by ENTSO-E, the association of Europe’s grid operators, issued its final report on the April 28, 2025 blackout of Spain and Portugal. It found no single cause but failures in conventional plants, renewable plants and the rules, and each side of this debate read it as support.",
+   "why_now_source_label": "ENTSO-E",
+   "why_now_source_url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Wind and solar share of world electricity",
+     "viz": "radial",
+     "wide": false,
+     "value": "17.3",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Wind and solar together generated 17.3 percent of the world’s electricity in 2025, up from 4.5 percent in 2015.",
+     "detail": "Renewables of all kinds reached 33.8 percent of world generation in 2025, overtaking coal at 33.0 percent for the first time, while gas fell to 21.8 percent. Solar grew by a record 636 TWh, 30 percent in a year, and wind by 205 TWh. Most of the rest of the world’s low-carbon power comes from hydropower and nuclear, the two large firm clean sources. The share matters here because fitting variable power into a grid is easy at low shares and gets harder as wind and solar supply more of a system’s energy, and only a handful of grids have yet run with most of their energy from them.",
+     "source_label": "Ember, Global Electricity Review 2026",
+     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "wind-and-solar-share-of-world"
+    },
+    {
+     "label": "Levelized cost of new-build electricity, United States",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$/MWh",
+     "series": [
+      {
+       "label": "Nuclear",
+       "value": "215",
+       "highlight": false
+      },
+      {
+       "label": "Gas peaking",
+       "value": "210",
+       "highlight": false
+      },
+      {
+       "label": "Offshore wind",
+       "value": "136",
+       "highlight": false
+      },
+      {
+       "label": "Solar plus storage",
+       "value": "109",
+       "highlight": true
+      },
+      {
+       "label": "Wind plus storage",
+       "value": "95",
+       "highlight": false
+      },
+      {
+       "label": "Gas combined cycle",
+       "value": "90",
+       "highlight": false
+      },
+      {
+       "label": "Geothermal",
+       "value": "89",
+       "highlight": false
+      },
+      {
+       "label": "Utility solar",
+       "value": "69",
+       "highlight": false
+      },
+      {
+       "label": "Onshore wind",
+       "value": "68",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Lazard puts unsubsidized new solar plus storage at $61 to $156 per MWh and utility solar at $40 to $98, against $51 to $129 for gas combined cycle and $175 to $255 for nuclear.",
+     "detail": "The bars are midpoints of Lazard’s ranges: onshore wind runs $37 to $99, wind plus storage $49 to $140, geothermal $67 to $111, offshore wind $105 to $167 and gas peaking $144 to $276. Every technology’s cost rose in the 2026 edition on capital costs, interest rates and tariffs, and recent quotes for new combined-cycle gas plants of $2,400 to $2,600 per kW are not yet reflected. The nuclear figure is derived from Vogtle 3 and 4, the only recently completed US reactors. A levelized cost prices energy, not reliability, so Lazard runs a separate cost-of-firming analysis that adds the backup capacity a grid operator would require. For solar in PJM it adds about $37 per MWh to an $86 unsubsidized cost, for about $123. Lazard concludes that “Even after incorporating these firming costs, renewables remain broadly cost-competitive with the LCOE of CCGTs,” while noting that it does not calculate a firming cost for gas itself.",
+     "source_label": "Lazard, Levelized Cost of Energy+ version 19.0",
+     "source_url": "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "levelized-cost-of-new-build-electricity"
+    },
+    {
+     "label": "Price of a lithium-ion battery pack for grid storage",
+     "viz": "bar",
+     "wide": false,
+     "value": "70",
+     "unit": "$/kWh",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The average stationary-storage battery pack cost $70 per kWh in 2025, 45 percent less than in 2024.",
+     "detail": "BloombergNEF reports that stationary storage became the cheapest battery segment for the first time, below the $108 per kWh average across all uses, driven by Chinese overcapacity and the shift to lithium iron phosphate chemistry. Ember estimates that world battery deployment grew 46 percent in 2025, to about 250 GWh. A pack is not a finished project: installed systems cost considerably more, and prices differ by market. In the United States, Lazard’s 2026 analysis found that the levelized cost of four-hour utility storage rose that year, reversing earlier declines, because tariffs cut access to low-cost Chinese cells. Lithium-ion batteries are economic for shifting energy by hours, not by weeks.",
+     "source_label": "BloombergNEF, Lithium-Ion Battery Price Survey",
+     "source_url": "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour/",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "price-of-a-lithium-ion-battery"
+    },
+    {
+     "label": "Cost saved by having clean firm power in a zero-carbon grid",
+     "viz": "range",
+     "wide": false,
+     "value": "10–62",
+     "unit": "%",
+     "series": [],
+     "range_min": "0",
+     "range_max": "100",
+     "note": "A 2018 study of nearly 1,000 modeled cases found firm low-carbon power cut the cost of a zero-carbon grid by 10 to 62 percent; studies assuming cheaper storage find less.",
+     "detail": "The firm resources modeled were nuclear, gas with carbon capture and bioenergy, alongside wind, solar, batteries, flexible demand and transmission. The savings appeared in the large majority of cases once emissions fell below 50 gCO2 per kWh, and their size depended heavily on uncertain technology costs. It is the most cited paper behind the clean firm position. Studies from the 100 percent renewables community reach different results mainly by assuming lower storage and hydrogen costs, more transmission between regions and more flexible demand. The Royal Society’s 2023 study of Great Britain found that adding nuclear would raise costs unless nuclear came in near the bottom of official cost projections.",
+     "source_label": "Sepulveda, Jenkins, de Sisternes & Lester, Joule (2018)",
+     "source_url": "https://collaborate.princeton.edu/en/publications/the-role-of-firm-low-carbon-electricity-resources-in-deep-decarbo/",
+     "source_published": "2018",
+     "source_accessed": "2026-11-27",
+     "id": "cost-saved-by-having-clean-firm"
+    },
+    {
+     "label": "Hydrogen storage Great Britain would need on wind and solar alone",
+     "viz": "range",
+     "wide": false,
+     "value": "60–100",
+     "unit": "TWh",
+     "series": [],
+     "range_min": "0",
+     "range_max": "570 yearly demand",
+     "note": "Supplying Great Britain’s projected 2050 demand of 570 TWh a year from wind and solar would take roughly 60 to 100 TWh of stored hydrogen, the Royal Society estimates.",
+     "detail": "The estimate comes from modeling 37 years of real weather, 1980 to 2016, and shows the scale of the multi-week problem: the upper end is more than a sixth of a year’s demand held in reserve, beside which a fleet of four-hour batteries is tiny. The range depends on how much wind and solar is built. The report proposes storing the hydrogen in salt caverns, which Britain has in abundance, and finds that wind and solar backed by such storage “compares very favourably with the cost of low-carbon alternatives,” at an average electricity cost of about £52 to £92 per MWh in 2021 prices. It cautions that 37 years of weather may not capture every rare event.",
+     "source_label": "Royal Society, Large-scale electricity storage",
+     "source_url": "https://royalsociety.org/news-resources/projects/low-carbon-energy-programme/large-scale-electricity-storage/executive-summary/",
+     "source_published": "2023",
+     "source_accessed": "2026-11-27",
+     "id": "hydrogen-storage-great-britain-would-need"
+    },
+    {
+     "label": "Reliable capacity credited per megawatt, largest US grid",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Nuclear",
+       "value": "96",
+       "highlight": false
+      },
+      {
+       "label": "Coal",
+       "value": "85",
+       "highlight": false
+      },
+      {
+       "label": "Gas combined cycle",
+       "value": "78",
+       "highlight": false
+      },
+      {
+       "label": "10-hour storage",
+       "value": "78",
+       "highlight": false
+      },
+      {
+       "label": "Gas combustion turbine",
+       "value": "67",
+       "highlight": false
+      },
+      {
+       "label": "Offshore wind",
+       "value": "60",
+       "highlight": false
+      },
+      {
+       "label": "4-hour storage",
+       "value": "59",
+       "highlight": false
+      },
+      {
+       "label": "Onshore wind",
+       "value": "34",
+       "highlight": false
+      },
+      {
+       "label": "Tracking solar",
+       "value": "10",
+       "highlight": true
+      },
+      {
+       "label": "Fixed-tilt solar",
+       "value": "7",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "PJM, the largest US grid, counts a megawatt of tracking solar as 0.10 MW of reliable capacity, onshore wind 0.34, gas combined cycle 0.78 and nuclear 0.96. Other grids rate solar higher.",
+     "detail": "Effective load carrying capability (ELCC) estimates how much each resource contributes in the hours when the grid is most likely to run short, so a resource that produces little in those hours rates low. The same analysis gives gas plants well under full credit because they can fail in extreme cold and depend on pipeline deliveries. Ratings differ sharply by region: in Lazard’s 2026 compilation of May 2026 grid-operator values, solar was credited at 51 percent in SPP and 39 percent in MISO but about 12 percent in PJM and NYISO. Ratings also fall as a resource’s share grows, because each added solar farm produces at the same times as the last. These are PJM’s ratings for the 2028/29 delivery year.",
+     "source_label": "PJM Interconnection, ELCC Class Ratings for the 2028/2029 Base Residual Auction",
+     "source_url": "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/28-29-bra-elcc-class-ratings.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "reliable-capacity-credited-per-megawatt-largest"
+    },
+    {
+     "label": "Gas plants’ share of generation lost in Winter Storm Elliott",
+     "viz": "radial",
+     "wide": false,
+     "value": "63",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "At the worst point of Winter Storm Elliott in December 2022, 90,500 MW of US generation was unexpectedly out at once; gas-fired units made up 63 percent of the unplanned loss.",
+     "detail": "Federal investigators found that 1,702 generating units had outages, derates or failures to start, of which 47 percent were gas-fired, 21 percent wind, 12 percent coal and 3 percent solar. Ninety-six percent of the failures traced to three causes: mechanical and electrical problems, freezing, and fuel supply. Plants that run on command can depend on the weather too, through frozen equipment and gas deliveries. A 2026 joint review of Winter Storms Fern and Gianna by federal regulators reported no significant disruption in either the gas or the electric system, and credited winterization, preparation and the Energy Secretary’s emergency orders (American Public Power Association, 2026).",
+     "source_label": "FERC, NERC and Regional Entity staff, Winter Storm Elliott inquiry",
+     "source_url": "https://www.ferc.gov/sites/default/files/2023-11/24_Winter-Storm_Elliot_1107_1300.pdf",
+     "source_published": "2022",
+     "source_accessed": "2026-11-27",
+     "id": "gas-plants-share-of-generation-lost"
+    },
+    {
+     "label": "Battery storage serving California’s grid",
+     "viz": "bar",
+     "wide": false,
+     "value": "21,112",
+     "unit": "MW",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Batteries serving California’s grid totaled 21,112 MW in August 2026, up from less than 700 MW in 2019.",
+     "detail": "The total includes nearly 16,000 MW from 310 utility-scale systems in California, about 2,000 MW from facilities in Nevada and Arizona and about 3,000 MW from more than 300,000 home and business batteries. The batteries charge on midday solar and discharge into the evening peak. The US Energy Information Administration reports that in the first five months of 2026, battery discharge on the CAISO grid tripled and gas generation fell 60 percent compared with the same months of 2024, while gas capacity stayed at about 29 GW. California tests whether batteries can take over gas’s daily evening role; with its gas fleet still in place, it does not test multi-day lulls.",
+     "source_label": "California Energy Commission",
+     "source_url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "battery-storage-serving-california-s-grid"
+    },
+    {
+     "label": "South Australia’s electricity by source",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Wind",
+       "value": "44.5",
+       "highlight": true
+      },
+      {
+       "label": "Rooftop solar",
+       "value": "22.4",
+       "highlight": false
+      },
+      {
+       "label": "Gas",
+       "value": "20.8",
+       "highlight": false
+      },
+      {
+       "label": "Larger solar",
+       "value": "10.1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Wind supplied 44.5 percent and solar about 32.5 percent of South Australia’s electricity in 2024–25, with gas at 20.8 percent and no coal.",
+     "detail": "South Australia is among the highest wind-and-solar systems in the world and the usual exhibit for a renewables-led grid in practice. It is not an island: it trades power with Victoria and New South Wales over interconnectors, keeps gas plants on standby and, since four synchronous condensers were commissioned in 2021, needs fewer large spinning generators online to keep the system stable. AEMO reports that wholesale prices in the state averaged A$105.14 per MWh in 2024–25, up 30 percent, with volatility driven by periods of cold weather, low wind and sun, and interconnector limits.",
+     "source_label": "AEMO, 2025 South Australian Electricity Report",
+     "source_url": "https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/sa_advisory/2025/2025-south-australian-electricity-report.pdf",
+     "source_published": "2024–25",
+     "source_accessed": "2026-11-27",
+     "id": "south-australia-s-electricity-by-source"
+    },
+    {
+     "label": "Cost of Spain’s reinforced grid operation after the blackout",
+     "viz": "bar",
+     "wide": false,
+     "value": "422",
+     "unit": "€ million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Red Eléctrica put the cost of scheduling more conventional plants for voltage control from May to October 2025 at €422 million, 2.34 percent of total system costs.",
+     "detail": "Since April 30, 2025, two days after the blackout, Spain’s grid operator has scheduled more conventional plants to stay online so they can control voltage; the Catalan daily Ara reported in October 2025 that this meant keeping more than twenty gas combined-cycle plants available. The Spanish system’s total costs over the period came to more than €18 billion. In July 2026 Spain’s energy regulator, the CNMC, approved a revised voltage-control procedure that lets more plants of 1 MW or more, renewables included, provide the service.",
+     "source_label": "Red Eléctrica, press release",
+     "source_url": "https://www.ree.es/en/press-office/news/press-release/2025/11/la-programacion-reforzada-representa-el-2-34-por-ciento-de-los-costes-totales-sistema-electrico",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "cost-of-spain-s-reinforced-grid"
+    },
+    {
+     "label": "Peak German power price during a winter wind and solar lull",
+     "viz": "bar",
+     "wide": false,
+     "value": "936",
+     "unit": "€/MWh",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "On December 12, 2024, from 5 to 6 p.m., German day-ahead power traded at 936 euros per MWh during a Dunkelflaute, a spell with almost no wind or sun.",
+     "detail": "Germany’s grid regulator, the Bundesnetzagentur, and its competition authority investigated the November and December 2024 price spikes and found no indication of antitrust breaches; nearly all dispatchable plants were running. The regulator puts the 2024 average short-term wholesale price at about 79 euros per MWh and says prices rose above 300 euros for a time in both episodes. Few households pay hourly prices directly. The spikes signal scarcity, and they are also the revenue that rewards whatever can supply power in those hours, from backup plants to storage and flexible demand.",
+     "source_label": "SMARD (Bundesnetzagentur), study of electricity price peaks",
+     "source_url": "https://www.smard.de/en/study-of-electricity-price-peaks-completed-218346",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "peak-german-power-price-during-a"
+    },
+    {
+     "label": "Cost long-duration storage must reach to displace firm power",
+     "viz": "bar",
+     "wide": false,
+     "value": "20",
+     "unit": "$/kWh",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "A 2021 modeling study found storage lasting days must cost $20 per kWh of capacity or less to cut grid costs by 10 percent, and $1 or less to replace all firm low-carbon power.",
+     "detail": "The study modeled storage that discharges over days rather than hours, such as iron-air batteries, hydrogen in caverns or thermal storage, and found that the cost of the energy reservoir and the round-trip efficiency mattered most. Fully displacing firm generation was harder still in northern climates with electrified heating, where demand peaks in winter. Both thresholds sit far below the price of today’s lithium-ion packs, which are built to shift energy by hours. The thresholds are what storage would need to cost, in this model, to make firm power unnecessary.",
+     "source_label": "Sepulveda, Mallapragada, Jenkins, Edington & Lester, Nature Energy (2021)",
+     "source_url": "https://collaborate.princeton.edu/en/publications/the-design-space-for-long-duration-energy-storage-in-decarbonized/",
+     "source_published": "2021",
+     "source_accessed": "2026-11-27",
+     "id": "cost-long-duration-storage-must-reach"
+    },
+    {
+     "label": "Capacity factor by technology, United States",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Nuclear",
+       "value": "91.1",
+       "highlight": false
+      },
+      {
+       "label": "Geothermal",
+       "value": "65.9",
+       "highlight": false
+      },
+      {
+       "label": "Gas combined cycle",
+       "value": "58.7",
+       "highlight": false
+      },
+      {
+       "label": "Coal",
+       "value": "48.8",
+       "highlight": false
+      },
+      {
+       "label": "Conventional hydro",
+       "value": "34.4",
+       "highlight": false
+      },
+      {
+       "label": "Wind",
+       "value": "33.8",
+       "highlight": true
+      },
+      {
+       "label": "Solar PV",
+       "value": "24.0",
+       "highlight": false
+      },
+      {
+       "label": "Gas combustion turbine",
+       "value": "13.6",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "US wind farms produced 33.8 percent of their maximum possible output in 2025, solar farms 24.0 percent and reactors 91.1 percent.",
+     "detail": "A capacity factor is a plant’s actual annual output divided by what it would produce running flat out all year. For nuclear and geothermal it reflects reliability and low running costs; for wind and solar, the weather; for gas combustion turbines and much of the coal fleet, an economic choice to run only when prices are high. A low figure is therefore not the same as unreliability, and a high one is not the same as being available at the peak. It does explain why a gigawatt of solar and a gigawatt of nuclear are not interchangeable: matching a reactor’s annual energy takes roughly four gigawatts of solar, and matching its output on a winter evening takes storage or something else. The fossil rows are from the EIA’s Table 6.07.A.",
+     "source_label": "US Energy Information Administration, Electric Power Monthly",
+     "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_b",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "capacity-factor-by-technology-united-states"
+    },
+    {
+     "label": "Price of reliable capacity in PJM’s 2028/29 auction",
+     "viz": "bar",
+     "wide": false,
+     "value": "325",
+     "unit": "$/MW-day",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "PJM’s July 2026 capacity auction cleared at its $325 per MW-day price cap in every zone; with capacity committed outside it, PJM secured 149,182 MW, 6,831 MW short of its reliability requirement.",
+     "detail": "PJM, the largest US grid operator, spanning the mid-Atlantic and much of the Midwest, buys capacity about three years ahead of delivery. The previous auction also cleared at its cap, $333.44, and fell 6,516 MW short. The auction itself cleared 138,318 MW; utilities that supply their own capacity committed the rest. The reliability requirement rose from 152,400 MW to 156,013 MW. A temporary cap and floor held the price down, so an uncapped auction would have cleared higher. The result is read two ways: as evidence that the market is not building enough dispatchable capacity, or as evidence that slow grid connection is keeping cheaper resources out.",
+     "source_label": "PJM Interconnection, 2028/2029 Base Residual Auction Report",
+     "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "price-of-reliable-capacity-in-pjm"
+    },
+    {
+     "label": "Gas capacity Britain plans to hold in reserve to 2030",
+     "viz": "bar",
+     "wide": false,
+     "value": "35",
+     "unit": "GW",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Britain’s Clean Power 2030 plan keeps an expected 35 GW of gas plants in reserve while cutting gas to about 4 percent of generation by 2030.",
+     "detail": "The plan, based on advice from the National Energy System Operator, is the clearest national statement of the renewables-plus-backup design: offshore and onshore wind and solar supply most of the energy, 23 to 27 GW of batteries and other flexible capacity handle daily balancing, and the gas fleet shifts from running almost every day to a strategic reserve used when needed. Germany follows the same logic: by September 2, 2026 the European Commission had approved up to €35.2 billion in state aid for Germany to buy mostly new hydrogen-ready gas plants as backup (pv magazine, 2026). Paying to keep a large fleet idle most of the year is the price of that insurance, and who pays is part of the debate.",
+     "source_label": "UK Department for Energy Security and Net Zero, Clean Power 2030 Action Plan",
+     "source_url": "https://www.gov.uk/government/publications/clean-power-2030-action-plan/242aa00e-a82e-4f29-a785-9d7d690a1230",
+     "source_published": "2024",
+     "source_accessed": "2026-11-27",
+     "id": "gas-capacity-britain-plans-to-hold"
+    },
+    {
+     "label": "Planned new US generating capacity in 2026",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "GW",
+     "series": [
+      {
+       "label": "Solar",
+       "value": "43.4",
+       "highlight": true
+      },
+      {
+       "label": "Battery storage",
+       "value": "24.0",
+       "highlight": false
+      },
+      {
+       "label": "Wind",
+       "value": "11.8",
+       "highlight": false
+      },
+      {
+       "label": "Natural gas",
+       "value": "6.3",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Developers planned 86 GW of new US utility-scale capacity for 2026: 51 percent solar, 28 percent batteries, 14 percent wind and 6.3 GW of gas.",
+     "detail": "These are developers’ plans reported to the Energy Information Administration, not completed projects, and planned additions often slip. The US added 53 GW in 2025, the most since 2002, including 27.2 GW of solar and a record 15 GW of batteries. Lazard notes that the One Big Beautiful Bill Act of 2025 added phase-out provisions to the federal wind and solar tax credits, which shapes when projects are timed (Lazard, 2026).",
+     "source_label": "US Energy Information Administration, Today in Energy",
+     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=67205",
+     "source_published": "2026",
+     "source_accessed": "2026-11-27",
+     "id": "planned-new-us-generating-capacity-in"
+    },
+    {
+     "label": "Rise in expected outage hours by 2030, Energy Department scenario",
+     "viz": "bar",
+     "wide": false,
+     "value": "100",
+     "unit": "times",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The Energy Department projects that “blackouts could increase by 100 times in 2030” if 104 GW of firm generation retires as planned; critics say its model overstates the risk.",
+     "detail": "The July 2025 report, prepared under a presidential executive order, found that of 209 GW of planned new capacity, only 22 GW is firm. It is the analysis the department cites for its emergency orders keeping coal plants open. Utility Dive reported that even with no retirements, the department’s model found outage risk in several regions rising more than 30-fold. Caitlin Marquis of Advanced Energy United said the report “appears to exaggerate the risk of blackouts” and gives too little credit to wind, solar and batteries, and the Sierra Club and Earthjustice criticized its methods. The figure is a modeled projection by a party to the debate, not an observed outcome.",
+     "source_label": "US Department of Energy, Resource Adequacy Report",
+     "source_url": "https://www.energy.gov/articles/department-energy-releases-report-evaluating-us-grid-reliability-and-security",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "rise-in-expected-outage-hours-by"
+    },
+    {
+     "label": "Share of US electricity used by data centers",
+     "viz": "radial",
+     "wide": false,
+     "value": "4.4",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Data centers used about 4.4 percent of US electricity in 2023, and a 2024 national laboratory report projects 6.7 to 12 percent by 2028.",
+     "detail": "In Lawrence Berkeley National Laboratory’s estimate that is 176 TWh in 2023, rising to 325 to 580 TWh by 2028. Data centers want power around the clock, which is why technology companies have signed contracts for nuclear restarts, geothermal and gas plants as well as large amounts of solar, wind and storage. Projections vary widely and depend on chip efficiency and on how many announced projects are built. Data centers that can cut their load during grid emergencies are among the flexible resources that advocates of performance-based planning count on.",
+     "source_label": "US Department of Energy, summarizing Lawrence Berkeley National Laboratory",
+     "source_url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+     "source_published": "2023",
+     "source_accessed": "2026-11-27",
+     "id": "share-of-us-electricity-used-by"
+    },
+    {
+     "label": "Capacity waiting to connect to the US grid",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "GW",
+     "series": [
+      {
+       "label": "Solar",
+       "value": "773",
+       "highlight": true
+      },
+      {
+       "label": "Storage",
+       "value": "749",
+       "highlight": false
+      },
+      {
+       "label": "Gas",
+       "value": "253",
+       "highlight": false
+      },
+      {
+       "label": "Wind",
+       "value": "220",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "At the end of 2025, 2,061 GW of projects were waiting to connect to the US grid, more than the entire installed US fleet of 1,374 GW; most was solar and storage.",
+     "detail": "The queue shrank 10 percent in 2025 as more than 750 GW withdrew and about 600 GW applied. Gas requests rose 86 percent to 253 GW, the only major category to grow, while solar, storage and wind each fell by 16 to 19 percent. Nuclear, at about 10 GW, and geothermal, at about 5 GW, are small but growing. Most queued projects are never built: only a small fraction of the capacity in past queues reached commercial operation. The queue is both a measure of investor demand and a bottleneck in its own right.",
+     "source_label": "Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition",
+     "source_url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-11-27",
+     "id": "capacity-waiting-to-connect-to-the"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Does the cheapest clean grid need a large share of always-available clean power?",
+    "kind": "empirical",
+    "why": "System models disagree, and their answers turn almost entirely on assumptions: the future cost of storage, hydrogen, transmission, new nuclear and geothermal, how flexible demand becomes, and how many weather years are modeled.",
+    "detail": "The firm power case starts from the last stretch of decarbonization. Wind and solar are cheap per megawatt-hour, but their value falls as they crowd into the hours when they already produce, and covering a two-week winter lull with storage means building reservoirs used a few times a year. Models that leave out firm power need very large overbuilds of wind, solar and transmission, plus long-duration storage at costs not yet seen. Keeping firm options in the mix is a hedge: if storage gets very cheap, little firm power gets built, and if it does not, the grid is not stuck.\n\nThe renewables case answers that the models favoring firm power were built on yesterday’s costs. Solar and batteries have beaten projections for fifteen years while nuclear and carbon capture have gone the other way. A grid spread over a continent, with flexible demand from electric vehicles, heat pumps and data centers, faces far smaller weather risk than a single country, and the remaining lulls can be covered by modest amounts of hydrogen or other long-duration storage. Committing billions to firm plants that take a decade to build is itself a bet. As of November 2026, no large grid had run at near-zero emissions on either design, outside hydro- and nuclear-rich systems such as Norway, Quebec and France.",
+    "lean_label_a": "Firm power needed",
+    "lean_label_b": "Renewables suffice",
+    "id": "does-the-cheapest-clean-grid-need"
+   },
+   {
+    "text": "Is the low price of wind and solar misleading once the cost of backing them up is counted?",
+    "kind": "empirical",
+    "why": "Levelized cost compares the cost of energy, not of a reliable system. Studies disagree about how large the added costs of backup, storage, transmission, balancing and curtailment are, and about who should be charged for them.",
+    "detail": "The hidden-cost case holds that cheap energy arriving at the wrong time is not cheap electricity. As wind and solar shares rise, their output clusters into the same hours, prices collapse when they produce and spike when they do not, and someone pays for the backup fleet, the extra transmission and the stability services. The Texas Public Policy Foundation estimated in 2025 that customers on the Texas grid pay at least $2 billion a year in costs driven by wind and solar variability, and the camp points out that power prices in heavily renewable systems such as Germany and South Australia have not fallen as levelized costs would predict.\n\nThe modest-cost case answers that every resource needs backup: reactors refuel and trip, gas plants freeze and lose fuel, and a large plant failing is itself an event the grid must cover. Fuel price shocks, not renewables, drove Europe’s 2022 price spikes, and high German prices reflect taxes, network charges and gas costs. Integration costs are real but measurable, they fall as storage gets cheaper, and the unpriced costs of fossil power, from fuel volatility to air pollution and climate damage, are larger than any of them.",
+    "lean_label_a": "Large hidden costs",
+    "lean_label_b": "Small extra costs",
+    "id": "is-the-low-price-of-wind"
+   },
+   {
+    "text": "Can a grid stay stable with few spinning generators?",
+    "kind": "empirical",
+    "why": "Big spinning generators in hydro, nuclear, gas and coal plants hold voltage and frequency steady automatically. Wind, solar and batteries connect through inverters, which can provide some of these services only if they are designed and required to.",
+    "detail": "The inverter case reads the Iberian blackout as a failure of rules, not of renewables. The expert panel’s report listed oscillations, gaps in voltage control and cascading disconnections among the causes, and faulted conventional plants that delivered less reactive power than the operator asked for, as well as renewable plants on fixed power-factor settings that could not respond to voltage swings. Grid-forming inverters can supply synthetic inertia and voltage control faster than mechanical machines, batteries already provide fast frequency response in Britain, Australia and Texas, and grids with little conventional generation can add synchronous condensers, spinning machines that burn no fuel.\n\nThe spinning-machine case answers that a blackout of a whole peninsula, on a sunny spring day with very high solar output, is what engineers had warned about. A grid’s physical stability has always rested on the inertia of large rotating machines, and the replacements have not yet carried a large system through a real crisis. Spain’s own response was to keep more gas plants running for voltage control. Until grid-forming inverters have proved themselves at scale, keeping synchronous generation online is the prudent course.",
+    "lean_label_a": "Inverters suffice",
+    "lean_label_b": "Need spinning mass",
+    "id": "can-a-grid-stay-stable-with"
+   },
+   {
+    "text": "Should countries keep or build gas plants as insurance for a renewables-led grid?",
+    "kind": "value",
+    "why": "Gas that rarely runs emits little, but every new plant is a 30- or 40-year asset with fuel contracts and pipelines behind it. The disagreement is how to weigh a small, certain emissions cost against a rare but severe reliability risk.",
+    "detail": "The insurance case holds that an idle gas turbine is the cheapest policy a grid can buy against a rare two-week lull or the failure of an untested technology. A plant that runs a few percent of the time emits a small fraction of what today’s fleet does, and it can later burn hydrogen or capture its carbon. Refusing that insurance to make a point raises the risk of blackouts, and blackouts are what would turn the public against the transition.\n\nThe phase-out case answers that insurance carries a premium, and gas capacity is not cheap. Once built, plants and pipelines create interests that lobby to run them more, and conversion to hydrogen is an untested promise. Gas plants also fail in the extreme cold the insurance is meant for, as the Texas blackout of February 2021 showed. The same money spent on storage, demand response and interconnection would buy reliability without the lock-in.",
+    "lean_label_a": "Keep gas as backup",
+    "lean_label_b": "Phase gas out fast",
+    "id": "should-countries-keep-or-build-gas"
+   },
+   {
+    "text": "Can storage, rather than power plants, cover multi-day and seasonal shortfalls at reasonable cost?",
+    "kind": "empirical",
+    "why": "Lithium-ion batteries handle the daily cycle on several grids but are uneconomic for weeks. The technologies that could cover a winter lull, from hydrogen in salt caverns to iron-air batteries and pumped hydro, exist at small scale or in limited places.",
+    "detail": "The scaling case recalls that the same doubts were aimed at four-hour batteries a decade ago, and batteries are now the second-largest category of new US capacity. Storing hydrogen in salt caverns is an established practice in the chemicals industry. Multi-day iron-air batteries are entering commercial service, early deployment is what drives costs down, and weather lulls are more predictable and less correlated across a large interconnected area than critics assume.\n\nThe firm backup case answers that the cost thresholds are punishing. Seasonal storage cycles once or twice a year, so its capital must be almost free to compete, and hydrogen loses well over half its energy on the round trip. No country has built seasonal storage at the scale needed, and the timelines for doing so look much like those for nuclear. A gas plant that runs a few hundred hours a year, or a geothermal or nuclear plant that runs all year, already solves the problem; betting reliability on storage not yet built at scale is the real gamble.",
+    "lean_label_a": "Storage will scale",
+    "lean_label_b": "Need firm backup",
+    "id": "can-storage-rather-than-power-plants"
+   },
+   {
+    "text": "Can new clean firm power be built fast enough to matter before 2040?",
+    "kind": "empirical",
+    "why": "As of November 2026, next-generation geothermal, small reactors, reactor restarts and gas with carbon capture all had first projects under way and large corporate contracts, but few were running, while solar and batteries are built far faster.",
+    "detail": "The on-time case points to the order book. Demand from data centers has given clean firm technologies buyers they never had, with technology companies signing contracts for geothermal, reactor restarts and small reactors. Enhanced geothermal borrowed its drilling techniques from the shale industry and is following a shale-like learning curve. The 2030s, when coal retirements and electrification will need firm capacity most, are when the first fleets are due to deliver.\n\nThe too-slow case points to the record. Forecasts of imminent clean firm power have slipped again and again: carbon capture plants have closed, small reactor projects have been canceled for cost, and new gas turbines are back-ordered for years. Meanwhile solar, wind and batteries are being added at record rates and will set the shape of most grids by 2035. Planning around technologies that may arrive late risks keeping coal running longer, the worst outcome for reliability and climate alike.",
+    "lean_label_a": "Arrives in time",
+    "lean_label_b": "Too slow to matter",
+    "id": "can-new-clean-firm-power-be"
+   },
+   {
+    "text": "Should grids pay for reliability by plant type or by measured performance?",
+    "kind": "value",
+    "why": "Policy often treats always-available plants as a class deserving support, while grid operators increasingly credit each resource by how it performs in risky hours. At issue is whether reliability belongs to a plant type or to a whole portfolio.",
+    "detail": "The plant-type case holds that accreditation models are only as good as their assumptions, and that they overrate resources never tested in a true crisis. A plant with fuel on site that runs on command offers a certainty a statistical estimate cannot. When markets fail to value that certainty, as falling reserve margins in PJM and the Midwest suggest, policymakers are right to keep such plants available, through emergency orders, capacity payments or long-term contracts, rather than wait for a blackout to prove the models wrong.\n\nThe performance case answers that no resource is perfectly firm: thermal plants can freeze, run short of fuel or trip offline, and wind and solar sometimes beat their ratings. Paying by label rewards plants that fail when needed and penalizes those that deliver. Technology-neutral standards for capacity, stability and fuel security buy reliability at the lowest cost, and let any resource, old or new, earn its place by showing up when it counts.",
+    "lean_label_a": "Pay by plant type",
+    "lean_label_b": "Pay by performance",
+    "id": "should-grids-pay-for-reliability-by"
+   },
+   {
+    "text": "How much should consumers pay to make blackouts rarer?",
+    "kind": "value",
+    "why": "Most grids plan to a standard such as one day of lost power in ten years, a mid-twentieth-century convention. Raising margins costs money; relaxing them, or paying customers to cut demand in emergencies, saves money but means more interruptions.",
+    "detail": "The higher-margin case holds that electricity now runs heating, transport, hospitals and the economy itself, so the cost of a blackout keeps rising while the cost of spare capacity is spread thinly across every bill. Recent large blackouts showed how quickly a grid failure becomes a disaster, and with demand rising and the resource mix changing faster than ever, the margin for error should grow, not shrink.\n\nThe managed-risk case answers that reliability standards are rarely tested against their cost, and the last increments of reliability are extremely expensive. Many large customers, data centers among them, would accept occasional curtailment for lower prices, and paying them to do so costs far less than building plants for a few hours a decade. A transparent, economic reliability standard, as the Energy Systems Integration Group recommends, would let the public choose the trade-off rather than leave it to legacy rules.",
+    "lean_label_a": "Pay for more margin",
+    "lean_label_b": "Accept some risk",
+    "id": "how-much-should-consumers-pay-to"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Build mostly renewables, with gas as backup",
+    "color_key": "green",
+    "steelman": "Wind and solar are the cheapest and fastest power to build, so let them supply most of it, and keep a gas fleet idle for the rare cold, dark, still week.",
+    "detail": "Batteries handle the daily cycle, interconnectors and flexible demand much of the rest, and for the worst weather we hold gas plants that sit unused most of the year. That is not a failure of ambition; it is how every system planner manages risk. Britain’s plan, built on its system operator’s modeling, keeps a gas reserve while gas generation falls to a few percent, and Germany is buying new hydrogen-ready plants that must be climate-neutral by 2045. As Germany’s economy minister Katherina Reiche put it, in Clean Energy Wire’s translation, the tenders mean “we are laying the foundation for a secure electricity supply in Germany in the future.” South Australia already gets about three-quarters of its power from wind and solar, with gas at about a fifth and no coal.\n\nThe objection is that new gas plants lock in emissions and stranded assets. They are built for capacity, not energy: their contracts pay them to be available, not to run, and a plant used only in the worst weeks emits little. Germany requires its new plants to be ready for hydrogen, and Britain’s reserve can shrink as storage proves itself. The alternative is to bet reliability on technologies not yet built at scale, and a single large blackout would do more damage to public support for decarbonization than a few percent of gas generation ever could.",
+    "proponents": "UK Department for Energy Security and Net Zero; German Federal Ministry for Economic Affairs and Energy; Government of Australia",
+    "id": "build-mostly-renewables-and-keep-gas"
+   },
+   {
+    "name": "Keep dispatchable plants as the grid’s backbone",
+    "color_key": "blue",
+    "steelman": "A grid must deliver power in the worst hour of the worst winter, and only plants you can switch on — coal, gas, nuclear and hydro — can promise that.",
+    "detail": "For two decades subsidies have paid for wind and solar while reliable plants retired early, and now demand is rising faster than at any time in a generation. The Energy Department’s analysis warns that “blackouts could increase by 100 times” by 2030 if planned retirements go ahead. Weather-dependent sources make the grid cheaper on paper and fragile in practice: PJM credits nuclear at 96 percent and coal at 85 percent against 34 percent for onshore wind, and its latest capacity auction cleared at the price cap and short of its target for the second time running. The Texas Public Policy Foundation reports that wind on the Texas grid averaged 18 percent availability in peak demand hours in 2024. Energy Secretary Chris Wright calls the alternative “the unstable and dangerous path of energy subtraction.” Keep existing plants running, build new gas and nuclear, and make intermittent generators pay for the reliability they consume.\n\nThe objection is that gas and coal plants themselves failed in Winter Storms Uri and Elliott. Those failures were real, and winterization rules, fuel contracts and emergency orders have since been put in place to fix them. A gas plant that freezes can be weatherized; a solar panel cannot be made to produce at night, and a wind turbine cannot be made to turn in a windless high-pressure system. Fixable failures are not the same as structural ones.",
+    "proponents": "US Department of Energy; Texas Public Policy Foundation; America’s Power; Heritage Foundation; Environmental Progress",
+    "id": "keep-dispatchable-plants-as-the-grid"
+   },
+   {
+    "name": "Run the grid on renewables, storage and transmission",
+    "color_key": "amber",
+    "steelman": "A grid needs enough energy and flexibility in every hour, not baseload plants, and wind, sun, water, storage and strong interconnections can now supply both.",
+    "detail": "The idea that a grid needs baseload plants is a habit, not a law of physics. Wind and solar spread over wide areas, batteries for the daily cycle, hydro and long-duration storage for the rest, strong interconnections and demand that responds to price can do the job, and hundreds of peer-reviewed studies find that such systems work; as LUT University’s Christian Breyer puts it, “the entire energy system demand can be met based on renewables.” They are also the cheapest: Mark Jacobson’s 2022 study of 145 countries found that converting all energy to wind, water and solar would cut private annual energy costs by about 63 percent, mostly because electric machines waste less energy than combustion. Real grids are bearing this out. Wind and solar met 99 percent of the growth in world electricity demand in 2025, by Ember’s count, battery packs fell 45 percent in price in a single year, and California’s battery fleet grew thirtyfold in seven years.\n\nThe objection is that weeks-long lulls make a fully renewable grid unaffordable or unsafe. The lulls are real, and they are bounded. They are known from decades of weather records, they shrink over a continent compared with a single country, and they are covered by hydro, interconnection, flexible demand and long-duration storage. Ember estimated in 2025 that solar and batteries alone could supply constant power in Las Vegas 97 percent of the time at about $104 per MWh. New nuclear and carbon capture are too slow and too expensive to matter for the climate and divert money from what works now; the task is to build, not to wait.",
+    "proponents": "Mark Z. Jacobson; Stanford Atmosphere/Energy Program; LUT University; Christian Breyer; Greenpeace; Energy Watch Group; Climate Council",
+    "id": "run-the-grid-on-renewables-storage"
+   },
+   {
+    "name": "Pair renewables with clean firm power",
+    "color_key": "rust",
+    "steelman": "Let wind, solar and batteries do most of the work, but the cheapest zero-carbon grid also needs some clean power that runs regardless of the weather.",
+    "detail": "The cheapest clean grid is not the one with the cheapest megawatt-hour; it is the one that covers the hardest hours at the lowest total cost. That takes some geothermal, nuclear, hydro, gas or bioenergy with carbon capture, or long-duration storage that behaves like them. Without it, the cost of the last emissions rises steeply, because wind, solar and storage must be overbuilt for a few weeks a year. Relying on them alone, Princeton’s Jesse Jenkins says, means “going all in” and “betting the planet on achieving very low costs for all of these resources.” The 2018 study he co-wrote found that firm low-carbon resources made a zero-carbon grid 10 to 62 percent cheaper, and its 2021 follow-up found long-duration storage would have to cost $1 per kWh to replace them entirely. The Clean Air Task Force notes that clean firm resources typically run 50 to 100 percent of the time, against 20 to 50 percent for variable renewables.\n\nThe objection is that clean firm technologies are too expensive and too slow. Some are, today. That is the reason to build the first projects now: every technology on the grid got cheaper only after deployment, and the firm resources needed in the late 2030s have to be proven in the 2020s. We do not ask for any single technology to be favored. Pay for clean firm capacity as an attribute, procured competitively, so the cheapest one wins, and if storage gets cheap enough, it wins.",
+    "proponents": "Jesse Jenkins; Princeton ZERO Lab; Clean Air Task Force; Breakthrough Institute; Fervo Energy; Google",
+    "id": "pair-renewables-with-clean-firm-power"
+   },
+   {
+    "name": "Pay for reliability by performance, not plant type",
+    "color_key": "purple",
+    "steelman": "Renewables versus firm power is the wrong question, because no plant is perfectly firm; measure what each resource delivers in risky hours and pay for that.",
+    "detail": "As the Energy Systems Integration Group puts it, “There is no such thing as perfect capacity.” Gas plants freeze and lose fuel, reactors trip, coal piles freeze, wind and solar vary and batteries run down. What matters is how each resource performs in the hours when the grid is at risk, which is now measurable, and what the system needs: energy, capacity in those hours, voltage and frequency control, and the ability to restart. Define those services precisely, accredit every resource by its measured contribution across many weather years, count transmission and flexible demand as resources, and let them compete. In Winter Storm Elliott, gas-fired units accounted for 63 percent of the unplanned generation lost. In Winter Storm Fern, Grid Strategies found, wind and solar in the SPP, MISO and PJM markets delivered over 38,000 MW against 21,000 MW of accredited capacity, while gas fell 52,000 MW short of its rating. PJM already credits gas combined cycle at 78 percent and combustion turbines at 67 percent, not 100.\n\nThe objection is that this is technocratic evasion while demand outruns supply. The shortfalls now worrying regulators come largely from the processes we would fix. More projects wait in US interconnection queues than the entire installed fleet; emergency orders keep plants online that, by Grid Strategies’ count, gave minimal support in Fern; and label-based subsidies on every side pay for plant types rather than results. Accurate measurement is the fastest route to reliable supply, not a delay.",
+    "proponents": "Energy Systems Integration Group; Niskanen Center; Grid Strategies; Advanced Energy United",
+    "id": "pay-for-reliability-by-performance-not"
+   }
+  ],
+  "crux": {
+   "lead": "Are the hardest hours cheaper to cover with storage and wider grids, or with plants that run on command?",
+   "lead_highlight": "the hardest hours",
+   "subtitle": "Every camp accepts that wind and solar already supply a large share of power on many grids, and that something must cover the hours when they cannot. The split is over what that cover becomes, for the winter weeks when wind and sun run short: a shrinking insurance fleet, or a lasting core of always-available plants.",
+   "empirical": "Much of this can be measured. Watch what storage that lasts for days actually costs once it is built at scale; how each kind of resource performs, storm by storm, in the hours when grids run short; whether grids running mostly on inverter-based power hold steady through a serious fault; whether the first fleets of new firm plants arrive on cost and schedule; and how far weather lulls even out across large connected regions.",
+   "values": "No measurement settles how much a society should pay to make a rare failure rarer, or who should pay. Even with every cost known, choosing a cheaper grid with more blackout risk or a costlier one with more margin is a judgment, as is accepting some emissions as insurance. Beneath both lies a view of risk: hedge across many technologies because forecasts have failed before, or commit to the path today’s costs favor because waiting costs too."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "ENTSO-E final report on the 2025 Iberian blackout",
+    "description": "The European grid operators’ expert panel report on why Spain and Portugal lost power on April 28, 2025, with findings on voltage control and oscillations and recommendations for every kind of plant.",
+    "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+    "for_position": null,
+    "id": "entso-e-final-report-on-the"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Our World in Data — Electricity mix",
+    "description": "Interactive charts of where each country’s electricity comes from, by source and over time, with downloadable data and documented sources.",
+    "url": "https://ourworldindata.org/electricity-mix",
+    "for_position": null,
+    "id": "our-world-in-data-electricity-mix"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Clean Power 2030 Action Plan (UK)",
+    "description": "The British government’s plan for a grid run mostly on wind and solar, with batteries and a gas reserve: the most detailed national blueprint for a renewables-plus-backup grid.",
+    "url": "https://www.gov.uk/government/publications/clean-power-2030-action-plan/242aa00e-a82e-4f29-a785-9d7d690a1230",
+    "for_position": "Build mostly renewables, with gas as backup",
+    "id": "clean-power-2030-action-plan-uk"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Life:Powered (Texas Public Policy Foundation)",
+    "description": "A campaign arguing for dispatchable generation and for reliability standards on wind and solar, with research and testimony on the Texas grid.",
+    "url": "https://lifepowered.org/",
+    "for_position": "Keep dispatchable plants as the grid’s backbone",
+    "id": "life-powered-texas-public-policy-foundation"
+   },
+   {
+    "kind": "learn_more",
+    "title": "100% wind, water and solar roadmaps for 145 countries",
+    "description": "Mark Z. Jacobson’s Stanford group’s country-by-country plans and grid studies for supplying all energy from wind, water and solar, backed by storage.",
+    "url": "https://web.stanford.edu/group/efmh/jacobson/Articles/I/WWS-145-Countries.html",
+    "for_position": "Run the grid on renewables, storage and transmission",
+    "id": "100-wind-water-and-solar-roadmaps"
+   },
+   {
+    "kind": "donate",
+    "title": "Clean Air Task Force",
+    "description": "A nonprofit that researches and advocates for clean firm technologies, including next-generation geothermal, advanced nuclear and carbon capture, alongside renewables.",
+    "url": "https://www.catf.us/donate/",
+    "for_position": "Pair renewables with clean firm power",
+    "id": "clean-air-task-force"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Energy Systems Integration Group reports",
+    "description": "Technical reports from an association of grid engineers and planners on resource adequacy, capacity accreditation and keeping inverter-based grids stable.",
+    "url": "https://www.esig.energy/reports-briefs/",
+    "for_position": "Pay for reliability by performance, not plant type",
+    "id": "energy-systems-integration-group-reports"
+   },
+   {
+    "kind": "local",
+    "title": "Find your state utility commission and join resource planning",
+    "description": "A national directory of US state utility regulators, which approve utilities’ long-term plans for building and retiring plants and take public comment in those proceedings.",
+    "url": "https://www.puc.pa.gov/about-the-puc/national-list-of-utility-commissions/",
+    "for_position": null,
+    "id": "find-your-state-utility-commission-and"
+   },
+   {
+    "kind": "learn_more",
+    "title": "NERC reliability assessments",
+    "description": "The North American reliability regulator’s seasonal and long-term assessments of where and when the grid risks running short, region by region.",
+    "url": "https://www.nerc.com/our-work/assessments",
+    "for_position": null,
+    "id": "nerc-reliability-assessments"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Lazard Levelized Cost of Energy+",
+    "description": "The most widely cited annual comparison of US generation and storage costs, including an analysis that adds the cost of backup to wind and solar by grid region.",
+    "url": "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/",
+    "for_position": null,
+    "id": "lazard-levelized-cost-of-energy"
+   }
+  ]
+ }
 }
