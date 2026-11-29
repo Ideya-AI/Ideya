@@ -67,6 +67,10 @@ _BOT_WALLED_HOSTS = {
     "longevity.technology",
     # Serves an incomplete certificate chain; browsers complete it, urllib can't.
     "localnewsinitiative.northwestern.edu",
+    # Answers every scripted request with 406, whatever the headers; the pages
+    # load in a browser.
+    "press.un.org",
+    "news.un.org",
 }
 
 # HEAD outcomes that mean "the server didn't really answer" — retry with GET.
@@ -156,7 +160,9 @@ class _CountingRedirectHandler(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def _request(url: str, method: str, timeout: float) -> ProbeResult:
+def _request(
+    url: str, method: str, timeout: float, headers: dict = _HEADERS
+) -> ProbeResult:
     """Issue one HTTP request, following redirects, and map it to a ProbeResult.
 
     Never raises: every failure becomes a ProbeResult with an error_kind so a
@@ -168,7 +174,7 @@ def _request(url: str, method: str, timeout: float) -> ProbeResult:
     opener = urllib.request.build_opener(
         redirects, urllib.request.HTTPCookieProcessor()
     )
-    req = urllib.request.Request(url, method=method, headers=_HEADERS)
+    req = urllib.request.Request(url, method=method, headers=headers)
     try:
         with opener.open(req, timeout=timeout) as resp:
             code = getattr(resp, "status", None) or resp.getcode()
@@ -214,6 +220,21 @@ def _probe(url: str, timeout: float) -> ProbeResult:
     )
     if head_rejected:
         res = _request(url, "GET", timeout)
+    # Some bot filters drop the connection for a browser user agent that
+    # doesn't match the client's TLS fingerprint, yet answer an honest script
+    # (degrees.ngo, ipes-food.org, judicialpowerproject.org.uk, 2026-11-27).
+    # Others answer the spoofed UA with 404 or a 5xx (againstmalaria.com 404,
+    # worldaffairscouncils.org 520, 2026-11-29); a page that is really gone
+    # fails for the honest UA too.
+    code = res.status_code
+    if (
+        res.error_kind == "connection"
+        or code == 404
+        or (code is not None and code >= 500)
+    ):
+        res = _request(
+            url, "GET", timeout, {**_HEADERS, "User-Agent": "Ideya-link-check/1.0"}
+        )
     return res
 
 
@@ -225,6 +246,8 @@ def classify(probe: ProbeResult, bot_walled: bool) -> str:
     if code in (401, 403, 429):
         return "blocked"
     if probe.error_kind in ("timeout", "connection") and bot_walled:
+        return "blocked"
+    if code == 406 and bot_walled:
         return "blocked"
     # Everything else: other 4xx/5xx, DNS failure, timeout, plain connection.
     return "dead"

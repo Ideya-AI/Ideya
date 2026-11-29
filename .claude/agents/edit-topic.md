@@ -215,9 +215,10 @@ do not match the permission rules and stop the run for a manual approval. Then:
    replaced from the research or the stat is dropped. `blocked` is not dead. Reload
    after changes.
 4. Poster fit, if a dev server answers on 8641 (`ss -ltn | grep 8641`):
-   `google-chrome --headless=new --disable-gpu --virtual-time-budget=10000 --user-data-dir=/tmp/pf --dump-dom "http://localhost:8641/<slug>/poster/?fit=1" 2>/dev/null | grep -oE 'data-fit="[-0-9]+"'`
-   A positive number is pixels of overflow, which should not happen inside the
-   targets; if it does, shorten the crux subtitle first, reload, and check again.
+   `.venv/bin/python manage.py render_poster --slug <slug> --base-url http://localhost:8641 --check-only`
+   (a fresh Chrome profile per run, so parallel topics don't collide). "OVERFLOWS
+   by N px" should not happen inside the targets; if it does, shorten the crux
+   subtitle first, reload, and check again.
 
 ## Report
 

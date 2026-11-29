@@ -94,6 +94,7 @@ UK_OK = {
     "chastise",
     "comprise",
     "compromise",
+    "immunocompromise",
     "concise",
     "demise",
     "despise",
@@ -429,14 +430,18 @@ def run(doc, path):
             nums = [
                 float(m.group())
                 for m in re.finditer(
-                    r"-?\d+(?:\.\d+)?", str(s.get("value", "")).replace(",", "").replace("−", "-")
+                    r"-?\d+(?:\.\d+)?",
+                    str(s.get("value", "")).replace(",", "").replace("−", "-"),
                 )
             ]
             lo = re.search(
                 r"-?\d+(?:\.\d+)?",
                 str(s.get("range_min")).replace(",", "").replace("−", "-"),
             )
-            hi = re.search(r"-?\d+(?:\.\d+)?", str(s.get("range_max")).replace(",", "").replace("−", "-"))
+            hi = re.search(
+                r"-?\d+(?:\.\d+)?",
+                str(s.get("range_max")).replace(",", "").replace("−", "-"),
+            )
             if lo and hi and nums:
                 lo, hi = float(lo.group()), float(hi.group())
                 if hi <= lo:
