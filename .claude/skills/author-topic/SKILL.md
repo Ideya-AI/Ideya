@@ -87,6 +87,11 @@ For each stage to run, in order research, editorial, icons, views, audit:
    run `.venv/bin/python manage.py token_report --slug <slug>`, and
    print one line: stage, minutes, tokens by model from the table.
 
+After the first views pass, if the `Content` list in `T/renders/views.md` is not
+empty, spawn `edit-topic` with `slug: <slug>\nFIX MODE\n<that list verbatim>` and
+re-run views once before the audit (log `editorial-views` / `views-recheck`). This is
+not a fix cycle and does not count toward the cap below.
+
 ## 4. Close the audit loop
 
 If the audit says `not ready`:

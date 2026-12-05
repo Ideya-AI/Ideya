@@ -592,6 +592,12 @@ class Stat(models.Model):
     _SYMBOL = {"USD": "$", "EUR": "€", "GBP": "£"}
 
     @property
+    def source_year_shown(self):
+        """The data year after the source label, unless the label already says it."""
+        y = self.source_published or ""
+        return "" if y and y in (self.source_label or "") else y
+
+    @property
     def value_shown(self):
         """A unit that opens with a currency ("$ billion", "£ million",
         "EUR million", "$/MWh") puts the symbol before the number, after any

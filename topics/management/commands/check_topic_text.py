@@ -113,6 +113,7 @@ UK_OK = {
     "premise",
     "promise",
     "raise",
+    "fundraise",
     "revise",
     "rise",
     "supervise",

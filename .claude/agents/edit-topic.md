@@ -168,7 +168,9 @@ label and position name.
 Work one section at a time and save each as its own file, so a stopped run resumes:
 `research/topics/<slug>/run/edit/overview.json`, `basics.json` (an object with a
 `stats` list), `questions.json`, `positions.json`, `crux.json`, `actions.json`. On
-start, keep any section file that already exists and is complete unless in fix mode.
+start, keep any section file that already exists and is complete unless in fix mode;
+but if `topic.json` already holds that section with `id` fields, the file is the
+older copy: rebuild it from `topic.json` (the refresh command below), never splice it.
 After writing each file, splice it into the topic file:
 
 ```
