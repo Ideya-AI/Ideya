@@ -12,8 +12,8 @@ and is click-isolated so voting never toggles the expand.{% endcomment %}
   <span class="prail" style="background:{{ p.color_var }}"></span>
   {% if p.has_more %}<button type="button" class="xtoggle" @click.stop="toggle($el.closest('.pos'))" :aria-expanded="!!open[{{ p.id }}]" aria-label="Toggle detail"><i class="ph-duotone ph-caret-down"></i></button>{% endif %}
   <span class="pvote" @click.stop>{% include "topics/components/_pimp.html" %}</span>
-  <div class="phead"><span class="pdot" style="background:{{ p.color_var }}"></span><span class="pn">{{ p.name }}</span></div>
-  <p class="psteel">“{{ p.steelman }}”</p>
+  <div class="phead"><span class="pdot" style="background:{{ p.color_var }}"></span><span class="pn">{{ p.name|nbhy }}</span></div>
+  <p class="psteel">“{{ p.steelman|nbhy }}”</p>
   {% if p.has_more %}
   <div class="pmore" x-show="open[{{ p.id }}]" x-cloak>
     {% if p.detail %}<div class="pdetail">{{ p.detail|sup_exp|linebreaks }}</div>{% endif %}
