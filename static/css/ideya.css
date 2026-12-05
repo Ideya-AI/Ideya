@@ -367,8 +367,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .pn { font-weight: 800; font-size: var(--text-lg); letter-spacing: -.01em; color: var(--fg1); }
 .psteel { margin: 0; font-size: var(--text-base); font-style: italic; color: var(--fg1); line-height: var(--leading-snug); }
 .pprop { margin: 12px 0 0; font-size: var(--text-xs); color: var(--fg3); }
-.pprop b { color: var(--fg2); font-weight: var(--weight-semibold); }
-/* upvote: the same 48px top-left column as .qvote, at the same offsets (17px + 48 + 14 gap = the card’s left padding) */
+.pprop b { color: var(--fg2); font-weight: var(--weight-semibold); }/* upvote: the same 48px top-left column as .qvote, at the same offsets (17px + 48 + 14 gap = the card’s left padding) */
 .pvote { position: absolute; left: 17px; top: 17px; width: 48px; display: flex; justify-content: center; }
 .pimp { display: flex; flex-direction: column; align-items: center; gap: 2px; padding-top: 2px; font-size: var(--text-sm); color: var(--fg2); }
 .pimp i { font-size: 22px; color: var(--ink-400); padding: 3px; border: 1px solid var(--border); background: var(--surface); border-radius: 8px; transition: color var(--dur) var(--ease), background var(--dur) var(--ease), border-color var(--dur) var(--ease); }
@@ -456,8 +455,9 @@ body .sec.is-open .act-grid .act-xtra { display: flex; }
 .akind { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; flex-shrink: 0; font-size: var(--text-xs); font-weight: var(--weight-semibold); color: var(--fg3); }
 .akind i { font-size: 16px; color: var(--ink-400); }
 /* a camp name too long to share the row drops under the kind whole, rather than
-   wrapping into a ragged right-aligned block */
-.afor { display: inline-flex; align-items: flex-start; gap: 6px; flex: 0 0 auto; max-width: 100%; font-size: 11px; color: var(--fg2); text-wrap: balance; }
+   wrapping into a ragged right-aligned block; one too long for the card's width
+   fills the first line (pretty, not balance: balance halved it) */
+.afor { display: inline-flex; align-items: flex-start; gap: 6px; flex: 0 0 auto; max-width: 100%; font-size: 11px; color: var(--fg2); text-wrap: pretty; }
 /* the dot sits on the first line, not between two when the name wraps */
 .afor .fd { width: 8px; height: 8px; flex-shrink: 0; margin-top: calc((1lh - 8px) / 2); border-radius: var(--radius-pill); }
 .atitle { font-size: var(--text-base); font-weight: var(--weight-semibold); color: var(--fg1); }

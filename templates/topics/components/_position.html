@@ -17,7 +17,7 @@ and is click-isolated so voting never toggles the expand.{% endcomment %}
   {% if p.has_more %}
   <div class="pmore" x-show="open[{{ p.id }}]" x-cloak>
     {% if p.detail %}<div class="pdetail">{{ p.detail|sup_exp|linebreaks }}</div>{% endif %}
-    {% if p.proponents %}<p class="pprop"><b>Proponents:</b> {{ p.proponent_list|join:" · " }}</p>{% endif %}
+    {% if p.proponents %}<p class="pprop"><b>Proponents:</b> {{ p.proponent_list|name_list }}</p>{% endif %}
     <button type="button" class="respond" @click.stop hx-get="{% url 'topics:follow_up' 'position' p.id %}" hx-swap="none" aria-label="Respond to this position"><i class="ph-duotone ph-chat-teardrop-text"></i>Respond</button>
   </div>
   {% endif %}

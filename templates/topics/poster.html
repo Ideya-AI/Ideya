@@ -100,6 +100,7 @@
   .crux .clead{margin:0.16in 0 0;font-weight:800;font-size:45pt;line-height:1.04;letter-spacing:-.03em;max-width:30ch;text-wrap:balance}
   .crux .clead .hl{color:var(--green-500)}
   .crux .clead .pk{margin-left:-.07em}
+  .title .pk{margin-left:-.07em}
   .crux .csub{margin:0.14in 0 0;font-size:15.5pt;line-height:1.5;color:#ccd4c6;max-width:74ch} .crux .csub b{color:#fff;font-weight:600}
   .crux .csplit{display:grid;grid-template-columns:1fr 1fr;gap:0.2in;margin-top:0.26in}
   .crux .ax{border-radius:18px;padding:0.2in 0.22in;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16)}
@@ -131,7 +132,7 @@
           {% with cc=topic.color_category %}
           {% if cc %}<span class="cat" style="--cat:{{ cc.color_var }};--cat-tint:{{ cc.tint_var }}"><i class="ph-duotone ph-{{ cc.icon|default:'squares-four' }}"></i>{{ cc.name }}</span>{% endif %}
           {% endwith %}
-          {% with n=topic.title|length %}<h1 class="title{% if n > 32 %} title-xs{% elif n > 24 %} title-sm{% endif %}">{{ topic.title }}</h1>{% endwith %}
+          {% with n=topic.title|length %}<h1 class="title{% if n > 32 %} title-xs{% elif n > 24 %} title-sm{% endif %}">{{ topic.title|title_pk }}</h1>{% endwith %}
           <p class="summary">{{ topic.summary }}</p>
         </div>
         {% if topic.primary_art %}
@@ -148,7 +149,7 @@
       <div class="basics">
         {% for stat in sec.basics.stats.all|slice:":3" %}
         <div class="tile">
-          <div class="tk">{{ stat.label|sup_exp }}{% if stat.viz == "ranked" and stat.unit or stat.log_scale %}<span class="runit">{{ stat.unit }}{% if stat.log_scale %}{% if stat.unit %} · {% endif %}log scale{% endif %}</span>{% endif %}</div>
+          <div class="tk">{{ stat.label|nbhy|sup_exp }}{% if stat.viz == "ranked" and stat.unit or stat.log_scale %}<span class="runit">{{ stat.unit }}{% if stat.log_scale %}{% if stat.unit %} · {% endif %}log scale{% endif %}</span>{% endif %}</div>
           {% if stat.viz == "ranked" %}
           <div class="vrow" style="margin-top:2px"><div class="rank">
             {% for row in stat.series_glance %}<div class="rrow{% if row.highlight %} on{% endif %}{% if row.neg %} neg{% endif %}"><span class="rk">{{ row.label }}</span><span class="rbar"><i style="{{ row.bar }}"></i>{% if stat.zero_at is not None %}<b class="rzero" style="left:{{ stat.zero_at }}%"></b>{% endif %}</span><span class="rv">{{ row.value|num }}</span></div>{% endfor %}

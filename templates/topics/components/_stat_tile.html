@@ -7,7 +7,7 @@ to reveal the deeper paragraph + source (no button/signifier). Axis 1 (breadth):
 <div class="tile{% if stat.wide or stat.widened %} wide{% endif %}{% if stat.full %} full{% endif %}{% if stat.is_extra %} tile-xtra{% endif %}{% if stat.detail or stat.source_label %} tile-x{% endif %}" data-xid="{{ stat.id }}"
      {% if stat.detail or stat.source_label %}:class="{ 'tile-open': open[{{ stat.id }}] }" @click="toggle($el)"{% endif %}>
   {% if stat.detail or stat.source_label %}<button type="button" class="xtoggle" @click.stop="toggle($el.closest('.tile'))" :aria-expanded="!!open[{{ stat.id }}]" aria-label="Toggle details"><i class="ph-duotone ph-caret-down"></i></button>{% endif %}
-  <div class="tk">{{ stat.label|sup_exp }}</div>
+  <div class="tk">{{ stat.label|nbhy|sup_exp }}</div>
 
   {% if stat.viz == "ranked" %}
     <div class="vrow"><div class="rank">

@@ -84,15 +84,35 @@ def amp_nbsp(text):
 
 
 @register.filter
+def name_list(names):
+    """Proponents joined by " · ", breaking only between names: a name up to 32
+    characters never splits ("Andrej / Karpathy"), and the dot stays with the
+    name before it. A longer name (an organization) may wrap, so a phone
+    column cannot overflow."""
+    return " · ".join(n.replace(" ", " ") if len(n) <= 32 else n for n in names)
+
+
+@register.filter
+def title_pk(text):
+    """A display title: amp_nbsp, then , . ; : wrapped in <span class="pk"> so
+    the card and poster CSS can pull them in at the heavy title weight."""
+    return mark_safe(_pk(amp_nbsp(text)))
+
+
+@register.filter
 def nbhy(text):
-    """Glance text: a short two-part compound ("low-income", "net-zero")
-    gets a non-breaking hyphen so a phone never splits it across lines.
-    Longer compounds keep the break, so a narrow column cannot overflow."""
-    return re.sub(
-        r"(?<![\w-])\w+-\w+(?![\w-])",
-        lambda m: m.group().replace("-", "\u2011") if len(m.group()) <= 16 else m.group(),
+    """Glance text: a short compound ("low-income", "1-in-100-year") gets
+    non-breaking hyphens so a phone never splits it across lines, and a number
+    range ("2003\u20132019") never breaks at its en dash. Compounds over 16
+    characters keep the break, so a narrow column cannot overflow."""
+    s = re.sub(
+        r"(?<![\w-])\w+(?:-\w+)+(?![\w-])",
+        lambda m: (
+            m.group().replace("-", "\u2011") if len(m.group()) <= 16 else m.group()
+        ),
         str(text),
     )
+    return re.sub(r"(?<=\d)\u2013(?=\d)", "\u2060\u2013\u2060", s)
 
 
 @register.filter

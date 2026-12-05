@@ -5,7 +5,7 @@
   <div class="ttlrow">
     {% if topic.primary_art %}<span class="ticon tart"><img src="{% static topic.primary_art %}" alt="" /></span>
     {% else %}<span class="ticon"><i class="ph-duotone ph-{{ topic.glyph }}"></i></span>{% endif %}
-    <h1 class="ttl">{{ topic.title|amp_nbsp }}</h1>
+    <h1 class="ttl">{{ topic.title|title_pk }}</h1>
   </div>
   <p class="summary">{{ topic.summary }}</p>
   <div class="cta">Explore the full debate<i class="ph-fill ph-arrow-right"></i></div>
