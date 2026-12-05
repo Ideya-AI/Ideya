@@ -93,10 +93,20 @@ def name_list(names):
 
 
 @register.filter
+def punct_pk(text):
+    """The poster title: , . ; : pulled in, line breaks left to the browser
+    (binding "&" there costs the poster a third title line)."""
+    return mark_safe(_pk(str(text)))
+
+
+@register.filter
 def title_pk(text):
-    """A display title: amp_nbsp, then , . ; : wrapped in <span class="pk"> so
-    the card and poster CSS can pull them in at the heavy title weight."""
-    return mark_safe(_pk(amp_nbsp(text)))
+    """A share-card title: amp_nbsp, then , . ; : wrapped in <span class="pk"> so
+    the card CSS can pull them in at the heavy title weight. After a
+    short opening word the "&" binds back instead ("AI & / Copyright", never
+    "AI / & Copyright")."""
+    s = re.sub(r"^(\w{1,3}) & ", "\\1\u00a0& ", str(text))
+    return mark_safe(_pk(amp_nbsp(s)))
 
 
 @register.filter

@@ -621,10 +621,11 @@ class Stat(models.Model):
     def series_glance(self):
         """The ranked rows the poster has room for (POSTER_ROWS), in file
         order. A cut must never hide the row a reader needs, so it keeps, in
-        priority: the highlighted row, the largest value, the last row (often
-        the latest year or the smallest estimate a note compares against),
-        the first row; then the rows nearest the highlight, so a trend keeps
-        its shape."""
+        priority: the highlighted row, the largest value, the rows the note
+        names (in the note's order: a chart must show what its note compares),
+        the last row (often the latest year or the smallest estimate a note
+        compares against), the first row; then the rows nearest the highlight,
+        so a trend keeps its shape."""
         rows = self.series
         n = self.POSTER_ROWS
         if len(rows) <= n:
@@ -639,8 +640,14 @@ class Stat(models.Model):
 
         hi = next((i for i, r in enumerate(rows) if r.get("highlight")), 0)
         top = max(range(len(rows)), key=lambda i: num(rows[i]))
+        note = (self.note or "").lower()
+        named = sorted(
+            (m.start(), i)
+            for i, r in enumerate(rows)
+            if (m := re.search(rf"\b{re.escape(str(r.get('label', '')).lower())}\b", note))
+        )
         keep = []
-        for i in [hi, top, len(rows) - 1, 0] + sorted(
+        for i in [hi, top, *(i for _, i in named), len(rows) - 1, 0] + sorted(
             range(len(rows)), key=lambda i: (abs(i - hi), -i)
         ):
             if i not in keep:
