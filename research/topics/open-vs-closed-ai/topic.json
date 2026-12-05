@@ -2,7 +2,7 @@
  "slug": "open-vs-closed-ai",
  "title": "Open vs. Closed AI",
  "status": "ready",
- "authored_at": "2026-11-23T11:01:45+00:00",
+ "authored_at": "2026-12-05T01:36:35+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Releasing model weights openly versus controlled APIs. Release policy, not government regulation.",
@@ -120,16 +120,11 @@
        "label": "Cover story",
        "value": "64",
        "highlight": false
-      },
-      {
-       "label": "Safeguarded Claude",
-       "value": "0",
-       "highlight": false
       }
      ],
      "range_min": "",
      "range_max": "",
-     "note": "Using simple techniques, Anthropic’s red team got Z.ai’s open-weight GLM-5.3 to engage with overtly harmful cyber requests 64 to 100 percent of the time; safeguarded Claude models engaged 0 percent.",
+     "note": "Using simple techniques, Anthropic’s red team got Z.ai’s open-weight GLM-5.3 to engage with overtly harmful cyber requests 64 to 100 percent of the time; Claude models, served through Anthropic’s API, refused the cover-story requests, and the other two techniques cannot be applied to them.",
      "detail": "Anthropic writes that GLM-5.3 “is unlike other frontier models in that it has been released without meaningful safeguards to limit misuse” and that “a critical threshold in freely accessible capabilities has now been crossed.” The top row is after abliteration, which removes refusal behavior from the weights themselves. On ExploitBench, 410 attempts on Chrome V8 bugs, GLM-5.3 produced 50 end-to-end exploits against 56 for Claude Mythos Preview; on Anthropic’s internal binary exploitation benchmark it achieved full control-flow hijacks in 4 percent of 100 tasks, against 6 percent for Mythos Preview and none for Claude Opus 4.6 or GLM-5.2. The comparison sets a downloadable model against API-served models behind monitoring and classifiers, so the Claude results reflect those system safeguards, not only the model. Anthropic is a competitor of Z.ai and a party to the open-weights dispute, which supporters of open release point out; the report cites NIST’s CAISI as independently finding GLM-5.3 the most cyber-capable open-weight model to date.",
      "source_label": "Anthropic Frontier Red Team, GLM-5.3 and the spread of advanced cyber capabilities, September 2026",
      "source_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
@@ -408,8 +403,8 @@
     "kind": "value",
     "why": "Both sides argue from security. One fears single points of failure that a company or a government can switch off for everyone; the other fears copies of a dangerous model that can never be recalled.",
     "detail": "The case that concentration is the bigger risk says that when a few companies hold every capable model, an outage, a policy change, a commercial dispute or one government’s directive can cut off businesses, hospitals and governments everywhere at once. It also puts the judgment about what billions of people may ask an AI in a few private hands, and countries building their own capacity cannot rely on a foreign API.\n\nThe case that proliferation is the bigger risk says concentration can be governed: providers can be regulated, audited, sued and required to share access, and a provider that can switch a model off can also stop a misuse in progress. Proliferation cannot be undone. Once a model that can write exploits or assist with a pathogen is downloaded, every copy is permanent and unmonitored, and no later discovery about its capabilities can be acted on. A resilience problem has resilience answers, such as multiple providers, contracts and local use of less capable models; a proliferation problem has none.",
-    "lean_label_a": "Concentration worse",
-    "lean_label_b": "Proliferation worse",
+    "lean_label_a": "Concentration",
+    "lean_label_b": "Proliferation",
     "id": "is-dependence-on-a-few-closed"
    },
    {
@@ -417,8 +412,8 @@
     "kind": "empirical",
     "why": "Most of the 2026 evidence is about cyber, and the same skill that writes an exploit also finds and fixes the flaw. The open-weights letter and safety researchers draw opposite conclusions about which side gains.",
     "detail": "The case for defenders says they vastly outnumber attackers, and most of them, hospitals, utilities, small firms and governments abroad, cannot send sensitive code and logs to a foreign company’s API or pay frontier prices. Open models let them scan their own systems privately, cheaply and at scale; a CNAS analysis reports that open models were used to analyze the July 2026 agent attack on Hugging Face quickly. The attackers who matter already have capable tools, so it is defenders who are left without them when the best models are locked away or switched off.\n\nThe case for attackers says offense needs one working exploit while defense must patch everything, and patches take weeks to reach users, weeks in which a published fix doubles as a map for attackers. Defenders can be given closed frontier models through vetted access, as when Anthropic kept Claude Mythos Preview and its June 2026 update, Mythos 5, to selected partners hardening their systems, while a downloaded model cannot be handed to defenders alone.",
-    "lean_label_a": "Defenders gain more",
-    "lean_label_b": "Attackers gain more",
+    "lean_label_a": "Defenders gain",
+    "lean_label_b": "Attackers gain",
     "id": "do-open-models-help-cyber-defenders"
    },
    {
@@ -453,8 +448,8 @@
     "kind": "value",
     "why": "Almost every model called open in 2026 publishes its weights but withholds its training data and code, and some add licenses with revenue thresholds or use bans. The Open Source Initiative’s definition of open-source AI asks for much more.",
     "detail": "The case that weights are enough says they are what users need to run, adapt, fine-tune and deploy a model on their own, the freedom that matters to almost everyone who uses open models. Releasing training data is often impossible because of copyright, privacy and licensing, and insisting on it would leave almost no capable open models at all. Licenses that require a separate deal from the largest hosting companies are a reasonable way to fund the work while keeping it free for nearly everyone else.\n\nThe case for the whole stack says that without the data, code and training recipe a model cannot be reproduced, audited for what it learned, or improved at the root. Custom licenses with revenue thresholds, attribution rules and use bans keep for the releasing company the control that the word “open” implies it has given up. Models released with far more of the stack show it can be done, and only that kind of release lets science check what a model is.",
-    "lean_label_a": "Weights are enough",
-    "lean_label_b": "Whole stack needed",
+    "lean_label_a": "Weights alone",
+    "lean_label_b": "Whole stack",
     "id": "should-open-mean-the-weights-alone"
    }
   ],
@@ -463,17 +458,25 @@
     "name": "Release openly only below a tested danger line",
     "color_key": "green",
     "steelman": "Open models below the danger line are a public good, but published weights can never be recalled, so test every capable model and hold back only what fails.",
-    "detail": "We want more open models, not fewer: they are cheap, adaptable and private, essential to research and to countries that cannot rely on a foreign API. But safety training on a downloaded model can be stripped for a tiny fraction of what the model cost to train. For most models that does not matter. For one that can find and chain software vulnerabilities, or give real help toward a biological weapon, it is the whole question, because the safeguards that make such a model safe to offer, monitoring, classifiers, the power to cut off an abuser or patch a flaw, exist only while the developer holds the weights. So draw the line by testing, not ideology: evaluate every sufficiently capable model, open or closed, American or Chinese, for the specific dangerous capabilities, release what passes, and keep behind controlled access what does not until safeguards or defenses catch up. Anthropic, which holds this view, has never called for a ban; it wants that testing to be mandatory for every developer.\n\nTold that capability spreads within months anyway, we answer that months are what defense runs on: a flaw a closed model finds can be patched before the same skill is downloadable. Testing every capable model wherever it is made is the opposite of a unilateral sacrifice, and we do not ask anyone to stop releasing open models, only to release ones that pass. Distillation and theft are reasons to secure weights better and act against abuse, not reasons to publish them. We differ among ourselves on who should draw the line, independent testers or each lab under its own framework, and on whether it has already been crossed.",
+    "detail": "We want more open models, not fewer: they are cheap, adaptable and private, essential to research and to countries that cannot rely on a foreign API. But safety training on a downloaded model can be stripped for a tiny fraction of what the model cost to train. For most models that does not matter. For one that can find and chain software vulnerabilities, or give real help toward a biological weapon, it is the whole question, because the safeguards that make such a model safe to offer, monitoring, classifiers, the power to cut off an abuser or patch a flaw, exist only while the developer holds the weights. So draw the line by testing, not ideology: evaluate every sufficiently capable model, open or closed, American or Chinese, for the specific dangerous capabilities, release what passes, and keep behind controlled access what does not until safeguards or defenses catch up. Anthropic, which holds this view, has never called for a ban; it wants that testing to be mandatory for every developer.\n\nTold that capability spreads within months anyway, we answer that months are what defense runs on: a flaw a closed model finds can be patched before the same skill is downloadable. Testing every capable model wherever it is made is the opposite of a unilateral sacrifice, and we do not ask anyone to stop releasing open models, only to release ones that pass. Distillation and theft are reasons to secure weights better and act against abuse, not reasons to publish them. We differ on who should draw the line, independent testers, each lab under its own framework or nations agreeing a fixed capability red line, and on whether it has already been crossed.",
     "proponents": "Anthropic; SaferAI; OpenAI; Mark MacCarthy; Vivek Chilukuri; Bengüsu Özcan; Alex Petropoulos; Max Reddel",
     "id": "release-openly-only-below-a-tested"
    },
    {
-    "name": "Release frontier models openly",
+    "name": "Let anyone release frontier models openly",
     "color_key": "blue",
     "steelman": "Open source built the internet; open weights let anyone inspect, adapt and run AI on their own terms, and misuse should be fought where it happens, not by locking models away.",
     "detail": "Open weights let a hospital keep patient data on its own servers, a startup build without paying rent to a competitor, a researcher check a safety claim, a country run AI under its own laws, and a defender use the same tools as the attacker. Closed frontier models are single points of failure: they can be breached, misused or switched off in ways outsiders cannot see, as customers learned in June 2026 when a US directive led Anthropic to cut off two of its models for everyone at short notice. The risks of open release are real, and our letter says so, but they are marginal: every capability in an open model existed in a closed one months earlier, the attackers who matter already have tools, and the harms are already crimes. Go after the misuse, and give defenders the best models.\n\nTold that a downloaded model can never be recalled, we answer that the same capability reaches the world within months whether or not any one model is opened, through rivals’ releases, distillation, theft and independent research, so a lab that withholds delays little while denying defenders, researchers and smaller countries the tools. Withholding has not stopped diffusion; it has handed the lead in open models to China. The durable defense is hardening the targets and patching faster. Some of us release everything under permissive licenses, others attach revenue thresholds and use bans, and several of our signers keep their own best models closed and join only in opposing limits on others.",
     "proponents": "Nvidia; Microsoft; Meta; Hugging Face; Mistral; Andreessen Horowitz; Yann LeCun; Arvind Narayanan; Sayash Kapoor; DeepSeek; Moonshot AI; Alibaba",
     "id": "release-frontier-models-openly"
+   },
+   {
+    "name": "Keep frontier model weights closed",
+    "color_key": "rust",
+    "steelman": "A test shows only what the testers thought to look for, and a release cannot be undone, so keep the most capable models closed whatever the tests say, and open everything below them.",
+    "detail": "The trained weights of a frontier model are the scarce ingredient: training one costs a fortune, and copying it costs nothing. While the developer holds them, an attacker still has to get past monitoring, account bans and a company that can switch the model off. Publish them and that barrier is gone for good. Testing before release does not change this, because a test shows only what its authors looked for on the day they looked; abilities that appear once someone fine-tunes the model or pairs it with new tools come to light after release, when nothing can be done. So draw the line by what can be known in advance, scale: models at or near the frontier stay behind controlled access, everything below can be opened, and the line moves as evidence of safety builds.\n\nTo those who say capability leaks out within months regardless: what is already out cannot be recalled, but the next, stronger generation is not, and one lab’s release is no reason for others to follow; theft and copying are reasons to secure weights, and the rule we want binds every country, not one. To those who say a blanket rule wastes safe models: it touches only a sliver of open-model use, frontier capability stays available through monitored services, and a safe model loses little by waiting a year, while one wrongly judged safe can never be taken back. We differ on the instrument: Gladstone AI wants a legal ban above a compute threshold set by a new agency, PauseAI’s proposal would keep weights with an international agency until it approves deployment, and Geoffrey Hinton, who urged labs not to release, still calls it a mistake but said in August 2026 that the battle has been lost.",
+    "proponents": "Gladstone AI; Geoffrey Hinton; Holly Elmore",
+    "id": "keep-frontier-model-weights-closed"
    },
    {
     "name": "Build public AI instead of relying on company releases",
@@ -521,7 +524,7 @@
     "title": "Read the “Open Weights and American AI Leadership” letter",
     "description": "The July 2026 industry letter, hosted by Microsoft, setting out the case for open weights and against restricting them, with the full list of signers.",
     "url": "https://www.microsoft.com/en-us/corporate-responsibility/topics/open-weight/",
-    "for_position": "Release frontier models openly",
+    "for_position": "Let anyone release frontier models openly",
     "id": "read-the-open-weights-and-american"
    },
    {
@@ -545,7 +548,7 @@
     "title": "Run an open-weight model on your own computer",
     "description": "Ollama is a free tool for downloading and running open-weight models locally, so a reader can see what open release means in practice: a capable model working offline, with no account.",
     "url": "https://ollama.com/",
-    "for_position": "Release frontier models openly",
+    "for_position": "Let anyone release frontier models openly",
     "id": "run-an-open-weight-model-on"
    },
    {
@@ -558,11 +561,11 @@
    },
    {
     "kind": "learn_more",
-    "title": "On the Societal Impact of Open Foundation Models",
-    "description": "The 2024 paper by Sayash Kapoor, Rishi Bommasani and 23 co-authors that set out the benefits of open models and the marginal-risk framework for judging whether a release adds harm.",
-    "url": "https://arxiv.org/abs/2403.07918",
-    "for_position": "Release frontier models openly",
-    "id": "on-the-societal-impact-of-open"
+    "title": "Gladstone AI’s Action Plan on advanced AI",
+    "description": "The page for the State Department-commissioned 2024 plan whose recommendations included urgently considering a ban on publishing the weights of frontier-scale models; the plan is shared on request.",
+    "url": "https://www.gladstone.ai/action-plan",
+    "for_position": "Keep frontier model weights closed",
+    "id": "gladstone-ai-s-action-plan-on"
    },
    {
     "kind": "policy",

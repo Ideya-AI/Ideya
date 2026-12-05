@@ -1,7 +1,7 @@
 # Audit: Treating Aging as a Disease
-2026-11-26, ready.
+2026-11-29, ready.
 
-Re-audit after the fix. All six issues from the earlier packet are fixed, and nothing around them broke. The inequality question's why now gives each answer a foothold: expensive private products on one side, cheap generic candidate drugs on the other, then the survey expectation. The record-lifespan detail ends on the demographers' disagreement and no longer speaks in one camp's voice. ARPA-H is off the proponents. The first Basics tile is a plain big number (10.5 years) with no axis to misread. The fixed-limit detail now gives each side one study and one quote of about the same length. "Per disease" fits on one line in its pill at 390. The page still tells one story, from the burden of aging, through the evidence and the money, to the two arguments the summary names. The four camps split evenly on those two axes, the crux follows from the questions, and the share cards match the page. check_links again flags afar.org/donate and the Longevity.Technology report as dead, but both return 200 to a browser user agent over HTTP/1.1. I read them as bot-walled, not dead. The glance hash matches renders/glance.hash, and every render is newer than topic.json.
+I re-audited the page after the reader-review fix, which had one item. The rapamycin tile's note now ends with "As of 2026, no drug has been shown to extend human lifespan." Its detail no longer ends with the same point, so a reader meets it once. The point now sits at the glance, beside the only two evidence tiles, and the main empirical question asks this very thing. The fix broke nothing nearby. The tile still fits its three-tile row at 1440 and reads cleanly at 390. The camps, their order and the action for_position tags are unchanged, so the share cards still match the page. The views stage reports the poster fits with 81px of slack. The glance hash matches renders/glance.hash, and every render is newer than topic.json. check_topic_text reports no errors. Its one warning is "ageing" inside WHO's quoted ICD-11 label, which keeps the source's spelling. check_links finds 26 links ok, 1 redirect and none dead. On a full read the page still tells one story: the burden of aging, the evidence and the money, the two arguments the summary names, four even camps, and a crux that follows from the questions.
 
 ## Issues for editorial
 none
@@ -13,4 +13,4 @@ none
 none
 
 ## Notes for the human
-- topics/management/commands/check_links.py `_BOT_WALLED_HOSTS` (line 54): afar.org and longevity.technology close the connection on urllib (and on HTTP/2 curl) but serve 200 over HTTP/1.1 with a browser user agent. Until they are listed, or a closed connection is treated like a timeout, this topic will fail the link gate on every run.
+none

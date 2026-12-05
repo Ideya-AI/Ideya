@@ -1,7 +1,15 @@
 # Audit: School Choice
-2026-11-23, verdict: ready
+2026-11-29, verdict: ready
 
-Re-audit after one editorial fix. The page still tells one story. The overview and why-now (Democrats who ran against private choice won four governorships in November 2026) belong to the topic. Basics runs from how big private choice is, to who uses it and what it costs, to the evidence, then charters and public spending. The eight questions lead to a crux that follows from them. The five camps are distinct, each named for what it wants, and written at even length, energy and evidence. The summary, why-now, question whys, lean-label pairs, crux and highlighted rows are neutral, and EdChoice's and the charter alliance's advocacy is flagged wherever their figures carry an argument. The one issue the last audit raised is fixed: the charter tile's detail now names the 2025 critique as Gregory Camilli's arXiv working paper and gives its title, so a reader can find the source of the factor-of-three claim. The two dollar figures the last packet noted ($783 billion against $842.3 billion, and Arizona's $1.16 billion against $886 million) are now explained in the spending-share detail, so those notes are dropped. Mechanical checks: 0 errors, 5 date warnings (November and December 2026 references, still current); links 24 ok, 3 blocked, 1 redirect, none dead or placeholder. The glance hash matches the renders, and the expanded render shows the fixed sentence. The 1440 and 390 renders and the three share cards are clean, and the art (a bus on a road between an old schoolhouse and a modern school) is neutral.
+Re-audit after the reader-review fix and the 2026-11-29 addendum. Both items are in place and nothing around them broke. The Louisiana tile's note now says the losses faded by year three and math losses came back in year four, which matches its detail. The new Ohio EdChoice tile (college enrollment 64 against 48 percent, bachelor's degrees 23 against 15) sits directly after Louisiana. Question 1's why sets up a split between test scores and attainment, and the glance now shows both sides of it: a lottery test-score loss next to a matched attainment gain. The Ohio detail keeps the authors' limits (matched rather than randomized, a more fragile degree result, a targeted program), cites the Louisiana null on college enrollment, and gives the Oberndorf funding line, which parallels the Walton line on the RAND tile. The highlighted row (College, voucher) is the note's lead figure.
+
+The glance rows stay even. At 1440 the six glance tiles pack as three rows, each a narrow tile beside a wide one. Arizona ESA and Studies now share row 4, the first row behind Go deeper, and every later row pairs one wide tile with one narrow tile, all clean in the expanded render. At 390 the tiles stack in file order.
+
+Question 3's lean labels, "Improves them" and "Drains them", answer the question as asked and are a stance each side would claim. Question 4's labels, "Modest net cost" and "Large new cost", are also even. The shortened ranked labels (Ohio's "College, voucher" style, the survey's "ESAs, described" and "ESAs, no description", and "Private, no program" and "Choice program") each read correctly against their note. Each sits on one line at 1440 and above its bar at 390.
+
+Camp order matches on the page and all three share cards. Every action's for_position matches a camp name. The poster fits with 106px to spare. The Ohio study appears only in the new tile and in Q1's detail, so it is not over-repeated.
+
+Mechanical checks: 0 errors and 5 date warnings (November and December 2026 references, still current). Links: 25 ok, 3 blocked, 1 redirect, none dead or placeholder. The renders are newer than topic.json, and the glance hash matches.
 
 ## Issues for editorial
 none
@@ -13,4 +21,4 @@ none
 none
 
 ## Notes for the human
-none
+- Ohio tile: the glance gaps (64 − 48 = 16 points, 23 − 15 = 8 points) differ by a point from the detail's stated effects (15 and 9 points). These are probably the authors' adjusted estimates set against group means. No conclusion changes.

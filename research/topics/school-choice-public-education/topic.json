@@ -2,7 +2,7 @@
  "slug": "school-choice-public-education",
  "title": "School Choice",
  "status": "ready",
- "authored_at": "2026-11-24T05:46:44+00:00",
+ "authored_at": "2026-11-29T08:41:36+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Public funds following students to private and charter schools.",
@@ -73,7 +73,7 @@
        "highlight": false
       },
       {
-       "label": "Private choice program",
+       "label": "Choice program",
        "value": "2.8",
        "highlight": true
       }
@@ -154,6 +154,61 @@
      "id": "private-school-choice-spending-as-a"
     },
     {
+     "label": "Effect of Louisiana’s voucher on math scores after one year",
+     "viz": "range",
+     "wide": false,
+     "value": "-0.4",
+     "unit": "SD",
+     "series": [],
+     "range_min": "-0.5",
+     "range_max": "+0.5",
+     "note": "In a lottery study, Louisiana’s voucher lowered users’ math scores by 0.4 standard deviations after one year; a later team found the losses faded by year three, but math losses returned in year four.",
+     "detail": "The Louisiana Scholarship Program served low-income students in low-rated public schools, and 2012–13 was the first school year after its statewide expansion. Scores in reading, science and social studies fell by less. The authors suggest that low-quality private schools entering the program may explain part of the loss. The later team, at the University of Arkansas and including Jonathan Mills and Patrick Wolf, found negative math effects again after four years. Effects of this size are measured in standard deviations of the test-score distribution; zero means no difference between voucher users and similar students who stayed in public school.",
+     "source_label": "Abdulkadiroğlu, Pathak and Walters, American Economic Journal: Applied Economics",
+     "source_url": "https://www.aeaweb.org/articles?id=10.1257/app.20160634",
+     "source_published": "2018",
+     "source_accessed": "2026-11-23",
+     "id": "effect-of-louisiana-s-voucher-on"
+    },
+    {
+     "label": "Ohio voucher users’ college enrollment and bachelor’s degrees",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "College, voucher",
+       "value": "64",
+       "highlight": true
+      },
+      {
+       "label": "College, public",
+       "value": "48",
+       "highlight": false
+      },
+      {
+       "label": "Bachelor’s, voucher",
+       "value": "23",
+       "highlight": false
+      },
+      {
+       "label": "Bachelor’s, public",
+       "value": "15",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a matched, not randomized, study, 64 percent of Ohio EdChoice voucher users enrolled in college and 23 percent earned a bachelor’s, against 48 and 15 percent of similar public school students.",
+     "detail": "The students first used the voucher between 2007–08 and 2013–14, when EdChoice served mainly low-income students from low-rated public schools. The authors put the effects at 15 percentage points for enrollment, a 32 percent increase, and 9 points for a bachelor’s degree, a 60 percent increase. Enrollment counts any college within two years of expected graduation for 6,243 users; the degree result counts a bachelor’s within six years for the 1,650 old enough to be observed. Each user was matched to public school students with similar prior scores, demographics and schools; the authors report that the enrollment result passes standard checks for unmeasured differences, while the degree result is more sensitive to them. The program has since more than quintupled and opened to all, and the study includes very few higher-income students, so the authors say it is unclear whether the results hold for universal programs. A Louisiana study by Erickson, Mills and Wolf (2021) found no statistically significant effect on college enrollment. The report was funded by the Bill and Susan Oberndorf Foundation; Bill Oberndorf chairs the American Federation for Children, a school choice advocacy group (Education Next, 2022).",
+     "source_label": "Chingos, Figlio and Karbownik, The Effects of Ohio’s EdChoice Voucher Program on College Enrollment and Graduation",
+     "source_url": "https://www.hks.harvard.edu/sites/default/files/Taubman/PEPG/research/PEPG25_06.pdf",
+     "source_published": "2008–2020",
+     "source_accessed": "2026-11-29",
+     "id": "ohio-voucher-users-college-enrollment-and"
+    },
+    {
      "label": "Arizona universal ESA students previously in private school or homeschooled",
      "viz": "radial",
      "wide": false,
@@ -169,23 +224,6 @@
      "source_published": "2025",
      "source_accessed": "2026-11-23",
      "id": "arizona-universal-esa-students-previously-in"
-    },
-    {
-     "label": "Effect of Louisiana’s voucher on math scores after one year",
-     "viz": "range",
-     "wide": false,
-     "value": "-0.4",
-     "unit": "SD",
-     "series": [],
-     "range_min": "-0.5",
-     "range_max": "+0.5",
-     "note": "In a lottery study, Louisiana’s voucher lowered users’ math scores by 0.4 standard deviations after one year, a large drop; a later team found no significant overall effect after three years.",
-     "detail": "The Louisiana Scholarship Program served low-income students in low-rated public schools, and 2012–13 was the first school year after its statewide expansion. Scores in reading, science and social studies fell by less. The authors suggest that low-quality private schools entering the program may explain part of the loss. The later team, at the University of Arkansas and including Jonathan Mills and Patrick Wolf, found negative math effects again after four years. Effects of this size are measured in standard deviations of the test-score distribution; zero means no difference between voucher users and similar students who stayed in public school.",
-     "source_label": "Abdulkadiroğlu, Pathak and Walters, American Economic Journal: Applied Economics",
-     "source_url": "https://www.aeaweb.org/articles?id=10.1257/app.20160634",
-     "source_published": "2018",
-     "source_accessed": "2026-11-23",
-     "id": "effect-of-louisiana-s-voucher-on"
     },
     {
      "label": "Studies finding public school students gain from private school choice",
@@ -322,7 +360,7 @@
        "highlight": false
       },
       {
-       "label": "Tax-credit scholarships",
+       "label": "Credit scholarships",
        "value": "72",
        "highlight": false
       },
@@ -525,8 +563,8 @@
     "kind": "empirical",
     "why": "Studies of smaller programs mostly find small gains for students who stay in public schools. Today’s programs are far larger, and what big, concentrated enrollment losses do to district finances had not been studied at scale as of 2026.",
     "detail": "Those who see improvement argue that institutions do not improve without pressure, and that districts that can lose students and money have reason to listen to parents. They point to the weight of competition studies, most of which find positive or neutral effects on public school students. They add that public enrollment has been falling mainly because of birth rates, that private choice has not made a major dent in aggregate public enrollment (Education Week, January 2026), and that public per-pupil spending has kept rising.\n\nThose who see a drain argue that district costs such as buildings, buses, special education and pensions do not fall when a few students leave each school, so losing per-student funding means cuts for the children who remain, who are disproportionately poor or have disabilities. The competition studies measured programs a fraction of today’s size, they say, and the effect of a state moving a tenth of its education department’s budget into private choice, as Arizona has, is untested. Rural districts with few or no private schools nearby bear the costs without gaining options, which is why rural Republicans in states such as Texas and Tennessee long resisted vouchers.",
-    "lean_label_a": "Pushes improvement",
-    "lean_label_b": "Drains resources",
+    "lean_label_a": "Improves them",
+    "lean_label_b": "Drains them",
     "id": "does-private-school-choice-push-public"
    },
    {

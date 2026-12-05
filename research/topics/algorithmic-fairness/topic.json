@@ -2,7 +2,7 @@
  "slug": "algorithmic-fairness",
  "title": "Algorithmic Fairness",
  "status": "ready",
- "authored_at": "2026-11-26T09:54:00+00:00",
+ "authored_at": "2026-11-29T08:32:39+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Fairness in automated decisions on lending, hiring and policing.",
@@ -60,8 +60,8 @@
      ],
      "range_min": "",
      "range_max": "",
-     "note": "Among defendants who did not reoffend, COMPAS had labeled 44.85 percent of Black and 23.45 percent of white defendants higher risk.",
-     "detail": "Among those who did reoffend, the error ran the other way: 47.72 percent of white and 27.99 percent of Black defendants had been labeled lower risk. COMPAS, sold by Northpointe (now Equivant), scores the likelihood of rearrest and informs pretrial, sentencing and supervision decisions. ProPublica matched the scores of all 18,610 people scored in Broward County, Florida, in 2013 and 2014 to later criminal records; its error table covers 7,214 defendants. The same analysis found the score correctly predicted recidivism at roughly the same rate for both groups, 63 percent for Black and 59 percent for white defendants, and Northpointe’s rebuttal rested on that: a given score meant about the same chance of reoffending whatever the defendant’s race. Both findings are true of the same data, and the clash between them launched the modern fairness debate.",
+     "note": "Among defendants who did not reoffend, COMPAS labeled 44.85 percent of Black and 23.45 percent of white defendants higher risk; a given score still meant about the same chance of reoffending for both.",
+     "detail": "Among those who did reoffend, the error ran the other way: 47.72 percent of white and 27.99 percent of Black defendants had been labeled lower risk. COMPAS, sold by Northpointe (now Equivant), scores the likelihood of rearrest and informs pretrial, sentencing and supervision decisions. ProPublica matched the scores of all 18,610 people scored in Broward County, Florida, in 2013 and 2014 to later criminal records; its error table covers 7,214 defendants. The same analysis found the score correctly predicted recidivism at roughly the same rate for both groups, 63 percent for Black and 59 percent for white defendants, and Northpointe’s rebuttal rested on that consistency. Both findings are true of the same data, and the clash between them launched the modern fairness debate.",
      "source_label": "ProPublica, How We Analyzed the COMPAS Recidivism Algorithm (May 2016)",
      "source_url": "https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm",
      "source_published": "2013–2014",
@@ -561,20 +561,20 @@
     "id": "rely-on-existing-anti-discrimination-law"
    },
    {
-    "name": "Ban predictive tools from policing and criminal justice",
-    "color_key": "rust",
-    "steelman": "Police records measure where officers looked, not where crime happened, so no audit can make crime prediction fair; where liberty is at stake, the answer is no score at all.",
-    "detail": "The data these tools learn from are records of police activity, arrests, stops and calls, and they reflect decades of heavier policing in Black and poor neighborhoods. A tool trained on them sends officers back to the same blocks and flags the same people, producing more records that confirm the prediction. Better measurement cannot fix that, because the bias sits in the thing being predicted. Many of the tools also simply do not work, and they shift responsibility for taking someone’s liberty from accountable officials to software a defendant cannot cross-examine. Amnesty International UK, which found almost three-quarters of UK police forces using crime-predicting technology, concluded in 2025 that “these systems have been built with discriminatory data and serve only to supercharge racism.”\n\nWe are told human judgment is worse. But the choice is not between a biased human and a fair machine: the machine is trained on the biased human’s records and then lends them false authority. Reducing bias in policing and pretrial detention means changing what police and courts do, fewer stops and arrests for minor offenses and release unless there is specific evidence of danger, not adding a prediction layer to the same system. So end predictive policing, end police face recognition and make release the default. Some of us would ban only person-based prediction and face recognition, others hot-spot forecasting too; the Stop LAPD Spying Coalition rejects reformed versions of data-driven policing as well. Groups that seek audits for hiring and lending tools, the ACLU among them, join us on police face recognition.",
-    "proponents": "Amnesty International UK; Pretrial Justice Institute; Stop LAPD Spying Coalition; Fair Trials; Ruha Benjamin",
-    "id": "ban-predictive-tools-from-policing-and"
-   },
-   {
     "name": "Replace human judgment with algorithms built to be fairer",
     "color_key": "purple",
     "steelman": "The real choice is between algorithms and people, and people are the more biased and less correctable; a model can be tested on every decision, fixed and tested again.",
     "detail": "Loan officers, recruiters and judges carry biases they cannot see and will not admit, decide inconsistently and leave no record that could prove discrimination. A well-built algorithm can be inspected, checked against every group and retrained, and its trade-offs between accuracy and fairness are explicit numbers rather than hidden instincts. Used properly, algorithms find the creditworthy borrowers traditional scores miss, the strong candidates from unfamiliar schools and the defendants who can safely go home. As Kleinberg, Ludwig, Mullainathan and Sunstein wrote in 2018, “with the right safeguards, they can be a potential positive force for equity.” So adopt them faster, with the right requirements: data and objectives disclosed to regulators, outcomes measured by group, fairness built into how predictions are used, and limits on human overrides that bring the bias back.\n\nThe objection is that algorithms learn from biased data and that real deployments have not delivered what simulations promise. Both are problems of design and use, not of algorithms as such. Biased labels can be identified and replaced, which is what the Algorithmic Bias Playbook published at the University of Chicago walks organizations through. Where pretrial tools fell short, it was partly because judges overrode them, which argues for making them more binding, not for abandoning them. Academics among us support transparency to regulators and outcome measurement, and some support disparate-impact law; lenders among us generally prefer existing fair lending law to new AI statutes. We differ on whether models should use protected traits to correct bias.",
     "proponents": "Jon Kleinberg; Jens Ludwig; Sendhil Mullainathan; Cass Sunstein; Ziad Obermeyer; Upstart; Center for Applied Artificial Intelligence at Chicago Booth",
     "id": "replace-human-judgment-with-algorithms-built"
+   },
+   {
+    "name": "Ban predictive tools from policing and criminal justice",
+    "color_key": "rust",
+    "steelman": "Police records measure where officers looked, not where crime happened, so no audit can make crime prediction fair; where liberty is at stake, the answer is no score at all.",
+    "detail": "The data these tools learn from are records of police activity, arrests, stops and calls, and they reflect decades of heavier policing in Black and poor neighborhoods. A tool trained on them sends officers back to the same blocks and flags the same people, producing more records that confirm the prediction. Better measurement cannot fix that, because the bias sits in the thing being predicted. Many of the tools also simply do not work, and they shift responsibility for taking someone’s liberty from accountable officials to software a defendant cannot cross-examine. Amnesty International UK, which found almost three-quarters of UK police forces using crime-predicting technology, concluded in 2025 that “these systems have been built with discriminatory data and serve only to supercharge racism.”\n\nWe are told human judgment is worse. But the choice is not between a biased human and a fair machine: the machine is trained on the biased human’s records and then lends them false authority. Reducing bias in policing and pretrial detention means changing what police and courts do, fewer stops and arrests for minor offenses and release unless there is specific evidence of danger, not adding a prediction layer to the same system. So end predictive policing, end police face recognition and make release the default. Some of us would ban only person-based prediction and face recognition, others hot-spot forecasting too; the Stop LAPD Spying Coalition rejects reformed versions of data-driven policing as well. Groups that seek audits for hiring and lending tools, the ACLU among them, join us on police face recognition.",
+    "proponents": "Amnesty International UK; Pretrial Justice Institute; Stop LAPD Spying Coalition; Fair Trials; Ruha Benjamin",
+    "id": "ban-predictive-tools-from-policing-and"
    }
   ],
   "crux": {

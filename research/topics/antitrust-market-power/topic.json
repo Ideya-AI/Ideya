@@ -2,7 +2,7 @@
  "slug": "antitrust-market-power",
  "title": "Antitrust & Market Power",
  "status": "ready",
- "authored_at": "2026-11-27T05:53:48+00:00",
+ "authored_at": "2026-11-29T08:46:41+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Corporate concentration and what antitrust enforcement is for: consumer prices alone, or competition and power more broadly.",
@@ -24,7 +24,7 @@
    "summary": "The central argument is what antitrust law is for: preventing harm to buyers, or checking corporate power itself, with Big Tech and mergers close behind.",
    "scope_covered": "US antitrust law and enforcement, with the EU and UK for comparison: market concentration, Big Tech, mergers, labor markets, digital rules, remedies and agency independence.",
    "scope_excluded": "Personal data and surveillance, tariffs and trade, drug pricing, whom corporations should serve, and unions, except where antitrust reaches them.",
-   "why_now": "On October 6, 2026, Paramount Skydance completed its takeover of Warner Bros. Discovery, joining two Hollywood studios with CBS, CNN and HBO. The Justice Department had cleared the deal without conditions; a coalition of states sued and settled for commitments on film releases, jobs and newsroom independence.",
+   "why_now": "On October 6, 2026, Paramount Skydance completed its takeover of Warner Bros. Discovery, joining two Hollywood studios with CBS, CNN and HBO. A coalition of states sued and settled for commitments including a CNN editorial-independence board and more spending on films.",
    "why_now_source_label": "The Philadelphia Inquirer",
    "why_now_source_url": "https://www.inquirer.com/entertainment/paramount-warner-brothers-deal-closes-20261006.html"
   },
@@ -76,6 +76,34 @@
      "id": "share-of-us-industries-where-concentration"
     },
     {
+     "label": "Median concentration of US consumer product markets",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "HHI",
+     "series": [
+      {
+       "label": "1994",
+       "value": "2,362",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "2,045",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In narrowly defined US consumer product markets, the median concentration index fell from 2,362 in 1994 to 2,045 in 2019, in one working paper that leaves out labor markets and most digital platforms.",
+     "detail": "C. Lanier Benkard, Ali Yurukoglu and Anthony Lee Zhang scored markets on the Herfindahl-Hirschman index as the market-research firm MRI defines them, such as glue or new cars, in 29 US state groups. They used consumer surveys of which brands people buy, matched to each brand’s corporate owner, so imports and owners of several brands are counted. They describe these markets as close to those an antitrust case would define, unlike the broad Census industry categories of earlier studies. Levels were high: on average 44.4 percent of markets were above 2,500, the 2010 Merger Guidelines’ “highly concentrated” line, a share that fell from 47.1 percent in 1994 to 39 percent in 2019. The declines came mostly in manufactured goods, often where new brands or store brands took share; most service sectors changed little, and car rental rose from 1,451 to 3,788. Shares count buyers, not spending. Reviewing this literature, Carl Shapiro and Ali Yurukoglu (NBER, 2024) concluded that the evidence on concentration, markups and mergers “does not actually show a widespread decline in competition.” Those who favor tougher enforcement reply that the concern lies less in branded consumer goods than in platforms, hospitals, agriculture and labor markets. The paper has not been peer reviewed.",
+     "source_label": "Benkard, Yurukoglu and Zhang, “Concentration in Product Markets,” NBER Working Paper 28745 (2021, revised 2023)",
+     "source_url": "https://www.nber.org/system/files/working_papers/w28745/w28745.pdf",
+     "source_published": "2019",
+     "source_accessed": "2026-11-29",
+     "id": "median-concentration-of-us-consumer-product"
+    },
+    {
      "label": "Google’s share of US general search queries",
      "viz": "radial",
      "wide": false,
@@ -91,23 +119,6 @@
      "source_published": "2020",
      "source_accessed": "2026-11-26",
      "id": "google-s-share-of-us-general"
-    },
-    {
-     "label": "Google’s payments for default search placement",
-     "viz": "bar",
-     "wide": false,
-     "value": "26.3",
-     "unit": "$ billion",
-     "series": [],
-     "range_min": "",
-     "range_max": "",
-     "note": "In 2021 Google paid Apple, Mozilla, Android device makers and wireless carriers $26.3 billion to be the default search engine on their browsers and devices.",
-     "detail": "The court found that these revenue-share payments were Google’s largest search-related expense that year, almost four times all its other search costs combined, research and development included. Defaults are powerful because few users change them; on Android, 80 percent of queries flow through search access points that default to Google. The government argued that the payments shut rivals out of the most valuable distribution; Google argued that partners chose it because it is the best search engine and that users can switch in seconds. Judge Mehta’s 2025 remedies barred exclusivity but let Google keep paying for default placement, partly because cutting off the payments could harm Apple, Mozilla and device makers.",
-     "source_label": "US District Court for the District of Columbia, United States v. Google LLC, memorandum opinion (August 5, 2024)",
-     "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
-     "source_published": "2021",
-     "source_accessed": "2026-11-26",
-     "id": "google-s-payments-for-default-search"
     },
     {
      "label": "US local labor markets that are highly concentrated",
@@ -210,6 +221,23 @@
      "source_published": "2023",
      "source_accessed": "2026-11-26",
      "id": "index-level-at-which-a-market"
+    },
+    {
+     "label": "Google’s payments for default search placement",
+     "viz": "bar",
+     "wide": false,
+     "value": "26.3",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In 2021 Google paid Apple, Mozilla, Android device makers and wireless carriers $26.3 billion to be the default search engine on their browsers and devices.",
+     "detail": "The court found that these revenue-share payments were Google’s largest search-related expense that year, almost four times all its other search costs combined, research and development included. Defaults are powerful because few users change them; on Android, 80 percent of queries flow through search access points that default to Google. The government argued that the payments shut rivals out of the most valuable distribution; Google argued that partners chose it because it is the best search engine and that users can switch in seconds. Judge Mehta’s 2025 remedies barred exclusivity but let Google keep paying for default placement, partly because cutting off the payments could harm Apple, Mozilla and device makers.",
+     "source_label": "US District Court for the District of Columbia, United States v. Google LLC, memorandum opinion (August 5, 2024)",
+     "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1033.0_3.pdf",
+     "source_published": "2021",
+     "source_accessed": "2026-11-26",
+     "id": "google-s-payments-for-default-search"
     },
     {
      "label": "Mergers the FTC and Justice Department acted against",
@@ -676,7 +704,7 @@
     "kind": "learn_more",
     "title": "Equitable Growth’s Competitive Edge series",
     "description": "Essays by economists and former enforcers on market power, merger enforcement and the evidence behind proposals to strengthen antitrust within its economic framework.",
-    "url": "https://equitablegrowth.org/category/competitive-edge/",
+    "url": "https://equitablegrowth.org/series/competitive-edge/",
     "for_position": "Enforce the consumer welfare standard harder",
     "id": "equitable-growth-s-competitive-edge-series"
    },
