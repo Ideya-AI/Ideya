@@ -1,7 +1,7 @@
 # Audit: Israel & Palestine
-2026-11-29, verdict: ready (re-audit after the reader-review fix)
+2026-12-04, verdict: ready (re-audit after an index-field change)
 
-This is a re-audit after the reader-review fix. The review raised one item and it is fixed. The "Foreclosed" side of "Is a two-state solution still achievable?" no longer reads as if Israel's election were still ahead. It now names the October 27, 2026 vote and its two leading candidates, Netanyahu and Eisenkot, says both opposed a Palestinian state, and says the vote left neither bloc with a majority, citing Al Jazeera, October 29, 2026. Nothing around the fix broke. Camp 2 still names Eisenkot as a centrist who opposes a state for now, which agrees with the new sentence, and no other field on the page reads as pre-election. That question detail is the only content change. The glance hash matches the renders, so camp order, the share cards, the poster fit and the action `for_position` tags are untouched. The rest of the page still tells one story and is even-handed. The summary, why-now, question whys and lean labels, and the crux are neutral. Each casualty figure names its counter and the dispute over it. The five camps are argued at similar length and energy.
+This is a re-audit after an index-field change the human decided on. The last audit was ready, with a note that the category "Existential & Global Catastrophic Risk" and the related topic "Nuclear Weapons" suggested a framing the page does not make. Both are now removed: `categories` is ["ethics"] with primary governance, and `related` is liberal-order-vs-multipolarity and the-future-of-war-cyber-drones-gray-zone-conflict. The diff against the committed file touches only those two fields, and the glance hash matches the renders, so content is unchanged. `check_topic_text` reports 0 errors. `check_links` reports 0 dead and 0 placeholder (5 redirect, 4 blocked). At 1440 and at 390 the overview shows the primary chip "Governance & Political Order" alone. "Connects to" shows "Ethics & Philosophy" and "Liberal Order vs. Multipolarity", and at 390 it wraps cleanly to two rows. Neither the global-risk category nor the nuclear link appears. The future-of-war topic is not linked because it is unpublished, which is correct, and it will appear once that topic is published. The earlier note on the framing is resolved. The earlier note on the long "Foreclosed" sentence in question 4 concerned content this change did not touch and is not carried forward.
 
 ## Issues for editorial
 none
@@ -13,5 +13,4 @@ none
 none
 
 ## Notes for the human
-- The fix was inserted verbatim, so the "Foreclosed" paragraph of question 4 now has one long list with two "and" joins: "…opposed a Palestinian state (JNS, August 2026), and the vote left neither bloc with a majority (…), and 58 percent of Palestinians say…". It is not misleading. Making the election clause its own sentence would read more cleanly.
-- "Connects to" shows the category "Existential & Global Catastrophic Risk" (`categories: global-risk`) and the related topic "Nuclear Weapons" (`nuclear-deterrence-vs-disarmament`). Both suggest a framing this page does not make. They are index fields, so the call is yours.
+none
