@@ -226,12 +226,12 @@ def _probe(url: str, timeout: float) -> ProbeResult:
     # doesn't match the client's TLS fingerprint, yet answer an honest script
     # (degrees.ngo, ipes-food.org, judicialpowerproject.org.uk, 2026-11-27).
     # Others answer the spoofed UA with 404 or a 5xx (againstmalaria.com 404,
-    # worldaffairscouncils.org 520, 2026-11-29); a page that is really gone
-    # fails for the honest UA too.
+    # worldaffairscouncils.org 520, 2026-11-29; ai.meta.com 400, 2026-12-05);
+    # a page that is really gone fails for the honest UA too.
     code = res.status_code
     if (
         res.error_kind == "connection"
-        or code == 404
+        or code in (400, 404)
         or (code is not None and code >= 500)
     ):
         res = _request(
