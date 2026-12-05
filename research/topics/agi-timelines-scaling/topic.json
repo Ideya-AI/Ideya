@@ -2,7 +2,7 @@
  "slug": "agi-timelines-scaling",
  "title": "AGI Timelines",
  "status": "ready",
- "authored_at": "2026-11-29T08:35:24+00:00",
+ "authored_at": "2026-12-05T06:06:25+00:00",
  "published_at": null,
  "reviewed_at": [],
  "scope": "Capability forecasts and the scaling hypothesis. Timelines, not safety or regulation.",
@@ -70,7 +70,7 @@
      "range_min": "",
      "range_max": "",
      "note": "The best public AI agents in November 2026 finished, half the time, tasks that take a skilled human about 40 hours; the earlier rows are METR’s January 2026 estimates on an easier task suite.",
-     "detail": "METR’s time horizon is the length of task, measured by how long skilled professionals take, at which an AI agent succeeds half the time. It has become the most cited single trend in the timelines debate because it tracks something like autonomy rather than knowledge. The intervals are wide because few tasks are that long: 13 to 2,645 hours for GPT-6 Astra, with Opus 5.5 at 39 hours. Across both suites the doubling time is about 3.6 months (95 percent interval 2.08 to 4.94), against 130.8 days since 2023 on the earlier suite. Models saturated the original suite, with tasks up to 30 hours, within about a year, so METR built a harder one; naive extrapolation reaches its longest threshold, 200 hours, around July 2027. METR found no strong acceleration across public frontier models on its composite capability index, while writing that “current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years.” Those expecting long timelines note that these are well-specified, automatically scored tasks, and that success half the time is far from the reliability real jobs require.",
+     "detail": "METR’s time horizon is the length of task, measured by how long skilled professionals take, at which an AI agent succeeds half the time. It has become the most cited single trend in the timelines debate because it tracks something like autonomy rather than knowledge. The intervals are wide because few tasks are that long: 13 to 2,645 hours for GPT-6 Astra, with Opus 5.5 at 39 hours. Across both suites the doubling time is about 3.6 months (95 percent interval 2.08 to 4.94), or 110 days, similar to the 105 days METR now finds on the earlier suite alone. Models saturated the original suite, with tasks up to 30 hours, within about a year, so METR built a harder one; naive extrapolation reaches its longest threshold, 200 hours, around July 2027. METR found no strong acceleration across public frontier models on its composite capability index, while writing that “current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years.” Those expecting long timelines note that these are well-specified, automatically scored tasks, and that success half the time is far from the reliability real jobs require.",
      "source_label": "METR, Q4 2026 capability update (November 20, 2026) and Time Horizon 1.1 (January 29, 2026)",
      "source_url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
      "source_published": "2026",
@@ -139,7 +139,7 @@
      "range_min": "",
      "range_max": "",
      "note": "METR estimated Anthropic improved its models on well-specified tasks 1.9 times as fast in October 2026 as in March 2024 to October 2025, mostly via its own AI; other analyses gave 1.1 to 2.9.",
-     "detail": "This is the first outside measurement of the feedback loop at the center of short timelines: AI speeding up the work of building better AI. METR staff worked inside Anthropic from August 12 to October 29, 2026. The 95 percent interval on its benchmark-based estimate is 1.5 to 2.8, METR says it would not be surprised by a true figure nearer 1.3 or 3, and using only non-Anthropic models gave about 1.4. Its guess is that about 80 percent of the acceleration came from Anthropic’s use of AI in its research. METR reported early signs of fully autonomous AI contributions to research and a significant risk of even faster acceleration over the following year. The report states its limits: Anthropic redacted most of the evidence METR found most informative, METR lacked staff-level access, Anthropic’s own staff disagreed on how much of the speed-up was due to AI, and the benchmarks used are saturating. Those expecting longer timelines note that it covers one company and rests on judgment the public cannot check.",
+     "detail": "This is the first outside measurement of the feedback loop at the center of short timelines: AI speeding up the work of building better AI. METR staff worked inside Anthropic from August 12 to October 29, 2026. The 95 percent interval on its benchmark-based estimate is 1.5 to 2.8, METR says it would not be surprised by a true figure nearer 1.3 or 3, and plotting all developers’ frontier models instead of only Anthropic’s gave about 1.4. Its guess is that about 80 percent of the acceleration came from Anthropic’s use of AI in its research. METR reported early signs of fully autonomous AI contributions to research and a significant risk of even faster acceleration over the following year. The report states its limits: Anthropic redacted most of the evidence METR found most informative, METR lacked staff-level access, Anthropic’s own staff disagreed on how much of the speed-up was due to AI, and the benchmarks used are saturating. Those expecting longer timelines note that it covers one company and rests on judgment the public cannot check.",
      "source_label": "METR, Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (November 5, 2026)",
      "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
      "source_published": "2026",
@@ -154,49 +154,54 @@
      "unit": "%",
      "series": [
       {
-       "label": "Gemini 3 Pro",
-       "value": "1.25",
-       "highlight": false
-      },
-      {
-       "label": "Grok 4",
-       "value": "2.08",
-       "highlight": false
-      },
-      {
        "label": "GPT-5.2",
        "value": "2.50",
        "highlight": false
       },
       {
-       "label": "Opus 4.6 (Cowork)",
-       "value": "4.17",
-       "highlight": false
-      },
-      {
        "label": "GPT-5.5",
-       "value": "6.3",
+       "value": "6.25",
        "highlight": false
       },
       {
        "label": "Opus 4.8",
-       "value": "8.3",
+       "value": "8.33",
        "highlight": false
       },
       {
        "label": "Fable 5",
-       "value": "15.8",
+       "value": "15.83",
+       "highlight": false
+      },
+      {
+       "label": "GPT-6 Astra",
+       "value": "20.83",
+       "highlight": false
+      },
+      {
+       "label": "Opus 5.5",
+       "value": "21.25",
+       "highlight": false
+      },
+      {
+       "label": "Gemini 4 Neon",
+       "value": "23.33",
+       "highlight": false
+      },
+      {
+       "label": "Fable 5.2",
+       "value": "41.25",
        "highlight": true
       }
      ],
      "range_min": "",
      "range_max": "",
-     "note": "On the Remote Labor Index, paid freelance projects judged by people, the best agent in July 2026 matched or beat the professional on 15.8 percent, up from a field best of 2.5 percent in October 2025.",
-     "detail": "The index, built by the Center for AI Safety and Scale AI, uses whole projects from freelance platforms, such as design, video, data and writing jobs, rather than tasks written for AI, so it measures the gap between benchmark scores and economically complete work. A project counts as automated when human evaluators judge the AI’s work as good as or better than the professional’s; agents had up to 24 hours and a budget of $50 per project ($150 for Fable 5). The authors found an AI judge overstated the newest models (17.9 percent for GPT-5.5, against 6.25 percent from human judges), so they keep human evaluation. Short-timeline forecasters point to the sixfold rise in nine months; long-timeline forecasters point out that the best agent still fails about five projects in six.",
-     "source_label": "Center for AI Safety and Scale AI, Remote Labor Index update (July 1, 2026)",
-     "source_url": "https://safe.ai/blog/significant-increase-in-digital-labor-automation",
+     "note": "On the Remote Labor Index, paid freelance projects judged by people, the best agent in December 2026 matched or beat the professional on 41 percent, up from a field best of 2.5 percent in October 2025.",
+     "detail": "The index, built by the Center for AI Safety and Scale AI, uses whole projects from freelance platforms, such as design, video, data and writing jobs, rather than tasks written for AI, so it measures the gap between benchmark scores and economically complete work. A project counts as automated when human evaluators judge the AI’s work as good as or better than the professional’s; in the July 2026 round agents had up to 24 hours and a budget of $50 per project ($150 for Fable 5). The authors found an AI judge overstated the newest models (17.9 percent for GPT-5.5, against 6.25 percent from human judges), so they keep human evaluation. Short-timeline forecasters point to the rise from 2.5 to 41 percent in about a year; long-timeline forecasters point out that the best agent still falls short on more than half the projects.",
+     "source_label": "Center for AI Safety and Scale AI, Remote Labor Index leaderboard (December 2026) and July 1, 2026 update",
+     "source_url": "https://labs.scale.com/leaderboard/rli",
      "source_published": "2026",
-     "source_accessed": "2026-11-26",
+     "source_accessed": "2026-12-04",
      "id": "freelance-projects-ai-agents-complete-as"
     },
     {
@@ -209,7 +214,7 @@
      "range_min": "",
      "range_max": "",
      "note": "The computing power used to train frontier language models has grown about fivefold each year since 2020, a doubling roughly every five months.",
-     "detail": "Epoch AI, which tracks the inputs to AI, puts the 90 percent interval at 4 to 6 times a year. Compute is the core input of the scaling hypothesis: the empirical scaling laws of 2020 to 2022 showed predictable gains in model performance as compute, parameters and data grew together. Epoch’s site summary lists Grok 4, at roughly 5 × 10^26 floating point operations, as the largest known training run; GPT-4 in 2023 is estimated at about 2 × 10^25, roughly 25 times less. Epoch also reports that the largest AI data center, SpaceXAI’s Colossus 2 in Memphis, holds an estimated 1.1 million H100-equivalent chips. Whether compute keeps growing this fast depends on power, chips and money; whether more compute keeps buying general capability is the scaling question itself.",
+     "detail": "Epoch AI, which tracks the inputs to AI, puts the 90 percent interval at 4 to 6 times a year. Compute is the core input of the scaling hypothesis: the empirical scaling laws of 2020 to 2022 showed predictable gains in model performance as compute, parameters and data grew together. Epoch’s site summary lists Grok 4, at roughly 5 × 10^26 floating point operations, as the largest known training run; GPT-4 in 2023 is estimated at about 2 × 10^25, roughly 25 times less. Epoch also reports that the largest AI data center, SpaceXAI’s Colossus 2 in Memphis, has an estimated 1.5 million H100-equivalents of computing capacity. Whether compute keeps growing this fast depends on power, chips and money; whether more compute keeps buying general capability is the scaling question itself.",
      "source_label": "Epoch AI, Trends in Artificial Intelligence (updated November 5, 2026)",
      "source_url": "https://epoch.ai/trends",
      "source_published": "2026",
@@ -260,7 +265,7 @@
      "range_min": "",
      "range_max": "",
      "note": "After third-quarter earnings, Amazon, Alphabet, Meta, Microsoft and SpaceX were forecast to spend $803 billion to $828 billion on capital in 2026, mostly on AI data centers.",
-     "detail": "The figure tallies company guidance after October 2026 earnings: Amazon kept about $220 billion in cash capital spending, Microsoft guided to about $170 billion for the calendar year, and SpaceX, which now includes xAI, to about $48.1 billion; the five spent about $227 billion in the third quarter alone. The International Energy Agency noted in June 2026 that capital spending by five technology companies, largely on data centers, now exceeds global investment in oil and gas production. Epoch AI separately counts more than $370 billion raised by frontier AI labs. The spending assumes demand for AI keeps growing, and whether revenue keeps pace decides how long it can be sustained.",
+     "detail": "The figure tallies company guidance after October 2026 earnings: Amazon kept about $220 billion in cash capital spending, Microsoft guided to about $170 billion for the calendar year, and SpaceX, which now includes xAI, was the smallest spender, at $48.1 billion so far in the year; the five spent about $227 billion in the third quarter alone. The International Energy Agency noted in June 2026 that capital spending by five technology companies, largely on data centers, now exceeds global investment in oil and gas production. Epoch AI separately counts more than $370 billion raised by frontier AI labs. The spending assumes demand for AI keeps growing, and whether revenue keeps pace decides how long it can be sustained.",
      "source_label": "Hargreaves Lansdown (Business Insider), AI hyperscalers’ 2026 capex forecast (October 30, 2026)",
      "source_url": "https://www.hl.co.uk/news/ai-hyperscalers-are-expected-to-finish-the-year-spending-a-whopping-828-billion-on-capex",
      "source_published": "2026",
