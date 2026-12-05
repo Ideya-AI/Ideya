@@ -58,8 +58,10 @@
   /* A long unit drops to its own line under the number instead of breaking mid-phrase. */
   .tv{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.12em}
   .vrow{margin-top:auto;padding-top:14px}
-  .rank{display:flex;flex-direction:column;gap:8px}
-  .rrow{display:grid;grid-template-columns:1.25in 1fr 0.6in;align-items:center;gap:10px}
+  /* one grid for the whole series: the value column grows to the widest value
+     ("17,838,422") and every bar keeps the same track length */
+  .rank{display:grid;grid-template-columns:1.25in 1fr minmax(0.6in,max-content);align-items:center;gap:8px 10px}
+  .rrow{display:contents}
   .rk{font-size:10pt;line-height:1.25;color:var(--ink-500)}
   .rbar{position:relative;height:11px;border-radius:9999px;background:var(--ink-100);overflow:hidden}
   .rzero{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink-700)}
