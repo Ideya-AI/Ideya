@@ -71,6 +71,8 @@ _BOT_WALLED_HOSTS = {
     # load in a browser.
     "press.un.org",
     "news.un.org",
+    # Resets scripted requests at the HTTP/2 layer; articles load in a browser.
+    "washingtonpost.com",
 }
 
 # HEAD outcomes that mean "the server didn't really answer" — retry with GET.
