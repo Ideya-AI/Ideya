@@ -22,7 +22,6 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 from django.utils import timezone
 from django.utils.dateparse import parse_datetime
-from django.utils.text import slugify
 
 from topics.item_ids import ensure_ids
 from topics.item_status import topics_dir

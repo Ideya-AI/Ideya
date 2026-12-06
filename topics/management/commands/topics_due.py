@@ -26,7 +26,7 @@ class Command(BaseCommand):
         p.add_argument(
             "--status",
             choices=[c for c, _ in Topic.STATUS_CHOICES],
-            help="Limit to one status (draft|published).",
+            help="Limit to one status.",
         )
         p.add_argument(
             "--json", action="store_true", help="Emit machine-readable JSON."

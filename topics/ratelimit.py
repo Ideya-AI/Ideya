@@ -11,6 +11,7 @@ increment is not atomic across processes, so a burst can slip a few requests
 past the cap; for a soft limit that is fine.
 """
 
+import ipaddress
 import time
 
 from django.core.cache import cache
@@ -36,12 +37,24 @@ def client_ip(request) -> str:
     )
 
 
+def client_key(request) -> str:
+    """Who the limit counts. An IPv6 client controls a whole /64, so one
+    address per request would walk past the cap; count the /64 instead."""
+    ip = client_ip(request)
+    if ":" in ip:
+        try:
+            return str(ipaddress.ip_network(f"{ip}/64", strict=False))
+        except ValueError:
+            pass
+    return ip
+
+
 def rate_limited(request, scope: str, limit: int, window: int) -> bool:
     """Fixed-window counter: True once this IP exceeds `limit` hits on `scope`
     within `window` seconds. The window's end is stored with the count and every
     write keeps it, so hits never extend the window (cache.incr would: it re-sets
     the key with the cache's default timeout)."""
-    key = f"rl:{scope}:{client_ip(request)}"
+    key = f"rl:{scope}:{client_key(request)}"
     now = time.time()
     count, ends = cache.get(key, (0, now + window))
     if count >= limit:

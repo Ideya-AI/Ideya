@@ -4,8 +4,8 @@ the open questions, and a free-text catch-all) plus the per-item follow-ups
 that open in a modal when a reader upvotes a question or a position, leans
 to one of a question's poles, taps the respond button under an expanded
 fact / question / position, or a section's Something-missing button (one to
-three each, always with an open-ended one). Idempotent — clears the topic's prior prompts
-and reseeds, so re-running never accumulates. The loader calls
+three each, always with an open-ended one). Idempotent — upserts in place and removes
+only the prompts a run did not produce, so re-running never accumulates. The loader calls
 `seed_topic_prompts` after every load so no authored topic ships without its
 participation endcap."""
 

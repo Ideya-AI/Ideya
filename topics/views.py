@@ -330,13 +330,12 @@ def topic_detail(request, slug):
         Topic.objects.select_related("primary_category").prefetch_related("categories"),
         slug=slug,
     )
-    # Drafts render in full for staff/DEBUG previews; the public gets the
-    # coming-soon stub treatment (no sections, noindex) instead of a 404.
+    # Drafts render in full for staff/DEBUG previews; to the public an
+    # unpublished topic does not exist (every one now is a withdrawn topic).
     can_preview = settings.DEBUG or request.user.is_staff
     if topic.status != Topic.PUBLISHED and not can_preview:
-        sections = []
-    else:
-        sections = _ordered_sections("topic", topic)
+        raise Http404
+    sections = _ordered_sections("topic", topic)
     # Related chips link only to published topics.
     related = topic.outgoing_edges.filter(
         target__status=Topic.PUBLISHED

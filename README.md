@@ -34,9 +34,11 @@ That’s our core editorial goal, and it means two things.
 
 **Every position at its strongest.** Where something is a matter of fact, we report the evidence. Where it’s a matter of values, we give each side its strongest reasonable case. If your view is stated poorly or missing, tell us. Mapping what people actually think and care about is the whole point.
 
+Found an error or a missing view? [Report it](https://github.com/Ideya-AI/Ideya/issues/new/choose) or [start a discussion](https://github.com/Ideya-AI/Ideya/discussions).
+
 ## Topics
 
-50 topics are live, with more coming soon: [ideya1.org](https://ideya1.org)
+100 topics are live: [ideya1.org](https://ideya1.org)
 
 <table>
   <tr>

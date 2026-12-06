@@ -8,8 +8,8 @@ readiness, and it knows nothing about how it was earned.
 
 So the whole command is: check the status, move it to `published` in the topic's
 file and its row, stamp `published_at`, move the search
-index. It reads no
-files, loads no content, and judges no quality. If the topic in the database is
+index. It loads no content and judges no quality (`--refresh` is the exception:
+it folds the ready twin's files in and reloads the topic). If the topic in the database is
 not the one you want public, fix that with `load_topic_draft` — which clears the
 readiness flag, because what was verified is then no longer what is loaded — and
 have it certified again before publishing.
@@ -187,6 +187,10 @@ class Command(BaseCommand):
             for d, ext in ((social, "png"), (posters, "pdf")):
                 if (d / f"{twin}.{ext}").exists():
                     shutil.move(d / f"{twin}.{ext}", d / f"{slug}.{ext}")
+            # The twin's art is a copy of the live art unless the refresh redid it.
+            for src, dst in zip(art_paths(twin), art_paths(slug)):
+                if src.exists():
+                    shutil.move(src, dst)
             call_command(
                 "load_topic_draft", file=str(path), slug=slug, allow_published=True, verbosity=0
             )

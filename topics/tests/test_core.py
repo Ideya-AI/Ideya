@@ -133,13 +133,11 @@ class ContentManagementTests(NuclearFixtureMixin, TestCase):
             title="Carbon Capture", slug="carbon-capture", status=Topic.IN_PROGRESS
         )
 
-    def test_draft_gets_coming_soon_stub_not_content(self):
-        # Drafts are public teaser pages (2026-08-10): stub note + noindex,
-        # never sections — and they stay out of home and search.
+    def test_draft_is_not_found_publicly(self):
+        # Unpublished topics do not exist to the public (2026-12-05: every one
+        # is a withdrawn topic) — and they stay out of home and search.
         resp = self.client.get("/carbon-capture/")
-        self.assertEqual(resp.status_code, 200)
-        self.assertContains(resp, "on the map, but not yet written")
-        self.assertContains(resp, "noindex")
+        self.assertEqual(resp.status_code, 404)
         self.assertNotContains(self.client.get("/"), "Carbon Capture")
         self.assertNotContains(self.client.get("/search/?q=carbon"), "Carbon Capture")
 

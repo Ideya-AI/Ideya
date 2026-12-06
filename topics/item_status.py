@@ -1,6 +1,6 @@
 """Move one topic between the four stops of its life, in the file AND the database.
 
-`research/topics/<slug>.json` is the source of truth, so a lifecycle change has
+`research/topics/<slug>/topic.json` is the source of truth, so a lifecycle change has
 to land there first — otherwise rebuilding the database from the directory would
 undo it. The database is updated in the same breath because that is what the
 site reads.

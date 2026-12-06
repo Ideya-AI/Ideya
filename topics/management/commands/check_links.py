@@ -50,8 +50,8 @@ _HEADERS = {
 
 # Hosts known to wall off scripted clients while being perfectly live for
 # browsers. A network-level failure (or 403) to one of these is "needs manual
-# check", not "dead". The .gov suffix already covers these two; they are listed
-# for documentation and as a home for any future non-.gov additions.
+# check", not "dead". The .gov suffix already covers the first two; they are
+# listed for documentation.
 _BOT_WALLED_HOSTS = {
     "regulations.gov",
     "nrc.gov",

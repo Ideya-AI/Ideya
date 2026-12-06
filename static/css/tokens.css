@@ -209,60 +209,6 @@ body {
   line-height: var(--leading-normal);
 }
 
-/* Topic / page title */
-.h1 {
-  font-size: var(--text-4xl);
-  font-weight: var(--weight-semibold);
-  letter-spacing: var(--tracking-tight);
-  line-height: var(--leading-tight);
-  color: var(--fg1);
-}
-@media (max-width: 640px) { .h1 { font-size: var(--text-3xl); } }
-
-/* Section label — the quiet uppercase eyebrow over each section */
-.section-label {
-  font-size: var(--text-xs);
-  font-weight: var(--weight-medium);
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-wide);
-  color: var(--fg3);
-}
-
-/* Card / directory heading */
-.h-card {
-  font-size: var(--text-lg);
-  font-weight: var(--weight-medium);
-  letter-spacing: var(--tracking-tight);
-  color: var(--fg1);
-}
-
-/* Stat value */
-.stat-value {
-  font-size: var(--text-2xl);
-  font-weight: var(--weight-semibold);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: var(--tracking-tight);
-  color: var(--fg1);
-}
-
-/* Body / prose */
-.p, .prose {
-  font-size: var(--text-base);
-  line-height: var(--leading-prose);
-  color: var(--fg2);
-  max-width: var(--measure);
-  text-wrap: pretty;
-}
-
-.small { font-size: var(--text-sm); color: var(--fg2); }
-.meta  { font-size: var(--text-xs); color: var(--fg3); }
-
-.mono {
-  font-family: var(--font-mono);
-  font-feature-settings: normal;
-  font-size: 0.92em;
-}
-
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 2px; }
 
@@ -280,17 +226,6 @@ a:hover { text-decoration: underline; text-underline-offset: 2px; }
   transition: border-color var(--dur) var(--ease);
 }
 .card:hover { border-color: var(--border-hover); }
-
-.chip {
-  display: inline-flex;
-  align-items: center;
-  font-size: var(--text-xs);
-  font-weight: var(--weight-medium);
-  color: var(--fg2);
-  background: var(--ink-100);
-  border-radius: var(--radius-pill);
-  padding: 4px 10px;
-}
 
 /* Crux — the editorial centerpiece. Set apart by a hard left rule, not color. */
 .crux {

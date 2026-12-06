@@ -35,7 +35,7 @@ class Command(BaseCommand):
     def add_arguments(self, parser):
         parser.add_argument(
             "--base-url",
-            default="http://localhost:8000",
+            default="http://localhost:8641",
             help="Origin of a running dev server (default: %(default)s).",
         )
         parser.add_argument("--out", default=None, help="Output dir.")

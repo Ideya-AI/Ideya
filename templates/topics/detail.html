@@ -40,7 +40,7 @@
 
 {% block content %}
 <div class="topic" x-data="{ active: 'overview' }" x-init="
-  const secs = [...$el.querySelectorAll('.content .sec:not(.prompt-block)')];
+  const secs = [...$el.querySelectorAll('.content .sec')];
   const obs = new IntersectionObserver((es) => {
     es.forEach(e => { if (e.isIntersecting) active = e.target.id; });
   }, { rootMargin: '-15% 0px -75% 0px', threshold: 0 });
