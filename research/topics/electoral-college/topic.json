@@ -1,17 +1,637 @@
 {
  "slug": "electoral-college",
  "title": "The Electoral College",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-05T21:44:12+00:00",
+ "published_at": "2026-12-06T02:09:29.587041+00:00",
  "reviewed_at": [],
  "scope": "Whether the US should elect its president by national popular vote instead of state electoral votes, by constitutional amendment or an interstate compact.",
  "primary_category": "governance",
+ "icon": "certificate",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large sealed paper envelope standing upright and tilted slightly as the dominant focal mass in the foreground, filled, closed with one big plain round wax seal with a ribbon tail; a medium capitol building with a round dome on the crest of a broad gently curved filled hill behind it, its base partly hidden by the envelope; a few small simple state house buildings with tiny pitched roofs spread along the hill at the smallest scale, each with one tiny sealed envelope beside it; a winding road crossing the hill from edge to edge, joining the small state houses to the capitol, as the connective element.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #6a62b0, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: people, hands, faces, flags, eagles, stars, red and blue, party logos, donkeys, elephants, maps, map outlines, district patches, pencils, ballot boxes, scales, seesaws, balances, gavels, arrows, charts, pie charts, scoreboards, check marks, crosses, slashes, prohibition signs, broken or cracked things, text, letters, numbers.",
  "categories": [],
  "related": [
   "electoral-system-design",
   "gerrymandering-redistricting",
   "democratic-backsliding-populism",
   "constitutional-interpretation"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "The central argument is one national vote for president or a count state by state. Close behind: whether states may make the switch by compact.",
+   "scope_covered": "The case for and against the Electoral College, the National Popular Vote Interstate Compact and its legal footing, proposed amendments, and splitting electors by district or vote share.",
+   "scope_excluded": "How congressional districts are drawn, voting methods for Congress and the states, voting-access rules, campaign finance and the presidential nominating process.",
+   "why_now": "In the November 3, 2026 elections, Democrats won full control of state government in Arizona, Michigan, Nevada, Pennsylvania and Wisconsin, none of them members of the national popular vote compact. Enough of them joining would give the compact the electoral-vote majority it needs to take effect.",
+   "why_now_source_label": "Ballotpedia News, November 11, 2026",
+   "why_now_source_url": "https://news.ballotpedia.org/2026/11/11/new-democratic-trifectas-in-five-states-could-provide-enough-electoral-votes-for-national-popular-vote-interstate-compact/"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Electoral votes held by members of the national popular vote compact",
+     "viz": "range",
+     "wide": false,
+     "value": "222",
+     "unit": "electors",
+     "series": [],
+     "range_min": "0",
+     "range_max": "270 needed",
+     "note": "Eighteen states and the District of Columbia, holding 222 electoral votes, have enacted the compact; it takes effect only once its members hold 270.",
+     "detail": "Members pledge to give all their electors to the winner of the national popular vote, but only once states with a majority of the 538 electoral votes have joined; until then each keeps its current rules. Virginia, the latest member, joined in April 2026. National Popular Vote lists six small jurisdictions (Delaware, Hawaii, Maine, Rhode Island, Vermont and the District of Columbia), ten medium-sized states and three large ones (California, Illinois and New York). Under the compact’s text, as enacted in Vermont (17 V.S.A. § 2753), it governs a presidential election only if it is in effect on July 20 of that year, so the 2027 and 2028 legislative sessions decide whether it could apply in 2028. A member that withdraws within six months of the end of a presidential term stays bound until the next president is qualified (17 V.S.A. § 2754).",
+     "source_label": "National Popular Vote, “Written Explanation” (membership as listed December 2026)",
+     "source_url": "https://www.nationalpopularvote.com/written-explanation",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "electoral-votes-held-by-members-of"
+    },
+    {
+     "label": "Popular-vote winners who lost the Electoral College",
+     "viz": "bar",
+     "wide": false,
+     "value": "4",
+     "unit": "elections",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Four presidents won the Electoral College with fewer popular votes than an opponent: in 1876, 1888, 2000 and 2016.",
+     "detail": "Some counts add 1824, when no candidate won an electoral majority and the House chose John Quincy Adams over Andrew Jackson, who had led in both electoral and popular votes; not every state held a popular vote that year. The two modern cases differ in size. In 2000 Al Gore led nationally by 537,179 votes while George W. Bush carried Florida, and with it the election, by 537 votes (FEC, Federal Elections 2000). In 2016 Hillary Clinton led nationally by 2,868,686 votes (FEC, Federal Elections 2016). All four went to the Republican candidate. In 2024 the same candidate won both counts.",
+     "source_label": "National Archives, “Electoral College: Frequently Asked Questions”",
+     "source_url": "https://www.archives.gov/electoral-college/faq",
+     "source_published": "1789–2024",
+     "source_accessed": "2026-12-05",
+     "id": "popular-vote-winners-who-lost-the"
+    },
+    {
+     "label": "Share of 2024 general-election campaign events held in seven battleground states",
+     "viz": "radial",
+     "wide": false,
+     "value": "94",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of 262 public events by the major-party nominees and running mates after the conventions, 246 were in Arizona, Georgia, Michigan, Nevada, North Carolina, Pennsylvania and Wisconsin.",
+     "detail": "The count, compiled by FairVote, covers public in-person events featuring the Democratic and Republican presidential and vice-presidential nominees from the conventions to Election Day. FairVote’s own write-up counts 261 events, 16 of them in the rest of the country combined, and 32 states with no visit. National Popular Vote says the seven states hold a little less than 20 percent of the US population, and that with New Hampshire and Minnesota added, nine states hosted 251 of the 262 events. Earlier cycles look similar on its count: 98 percent of events in battleground states in 2008, 100 percent in 2012, 94 percent in 2016 and 96 percent in 2020, though those years count 12 to 14 states as battlegrounds, so the series shows a pattern rather than a strict comparison. Both organizations advocate a national popular vote.",
+     "source_label": "National Popular Vote, from FairVote’s campaign-event tracker",
+     "source_url": "https://www.nationalpopularvote.com/node/431",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "share-of-2024-general-election-campaign"
+    },
+    {
+     "label": "Electoral votes in the five non-member states under full Democratic control from 2027",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "electors",
+     "series": [
+      {
+       "label": "Pennsylvania",
+       "value": "19",
+       "highlight": true
+      },
+      {
+       "label": "Michigan",
+       "value": "15",
+       "highlight": false
+      },
+      {
+       "label": "Arizona",
+       "value": "11",
+       "highlight": false
+      },
+      {
+       "label": "Wisconsin",
+       "value": "10",
+       "highlight": false
+      },
+      {
+       "label": "Nevada",
+       "value": "6",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Together the five hold 61 electoral votes. All five joining would bring the compact to 283; any four would cross the threshold only with Michigan and Pennsylvania among them.",
+     "detail": "Electoral votes per state are from the FEC’s official 2024 results. The arithmetic: the 222 current members plus Pennsylvania, Michigan and Arizona make 267, so a fourth state is still needed, and Pennsylvania, Arizona, Wisconsin and Nevada together reach only 268. All five were among the seven states the campaigns contested most heavily in 2024, so each would give up swing-state attention by joining. Ballotpedia records that Nevada’s legislature passed the compact in 2019 and Democratic Gov. Steve Sisolak vetoed it, and that Michigan did not pass it during its 2023–24 Democratic trifecta. Wisconsin state Sen. Kelda Roys said, “National popular vote will be something that we’ll prioritize early in the session”; Arizona Gov. Katie Hobbs, Michigan Gov.-elect Jocelyn Benson and Nevada Gov.-elect Aaron Ford had not commented as of November 11, 2026. Pennsylvania Gov. Josh Shapiro said on November 7, 2026, “I think the national popular vote makes sense,” while noting “we’re the ultimate swing state in Pennsylvania” (WNEP, 2026).",
+     "source_label": "Ballotpedia News, November 11, 2026; electoral votes per state from the FEC’s official 2024 results",
+     "source_url": "https://news.ballotpedia.org/2026/11/11/new-democratic-trifectas-in-five-states-could-provide-enough-electoral-votes-for-national-popular-vote-interstate-compact/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "electoral-votes-in-the-five-non"
+    },
+    {
+     "label": "Americans who prefer that the national popular-vote winner become president",
+     "viz": "radial",
+     "wide": false,
+     "value": "63",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In Pew’s 2024 survey, 63 percent of adults preferred that the candidate with the most votes nationwide win and 35 percent preferred the Electoral College; other polls vary with wording.",
+     "detail": "Pew surveyed 9,720 adults from August 26 to September 2, 2024 and asked about a preference, not about amending the Constitution; adults under 50 were more supportive than those 50 and older, 66 to 59 percent. Gallup, asking in September 2024 whether to amend the Constitution so the popular vote decides, found 58 percent in favor and 39 percent for keeping the Electoral College, and it reports 80 percent approval of abolishing the Electoral College in a differently worded question in November 1968 (Gallup, 2024). Support falls when trade-offs are named: in an April 2026 Napolitan News survey of 1,000 registered voters, 59 percent favored a direct popular vote, but only 42 percent did after hearing that a candidate could win with 25 or 30 percent of the vote in a large field (Napolitan News, 2026).",
+     "source_label": "Pew Research Center, “Majority of Americans continue to favor moving away from Electoral College” (September 25, 2024)",
+     "source_url": "https://www.pewresearch.org/short-reads/2024/09/25/majority-of-americans-continue-to-favor-moving-away-from-electoral-college/",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "americans-who-prefer-that-the-national"
+    },
+    {
+     "label": "States needed to ratify a constitutional amendment",
+     "viz": "bar",
+     "wide": false,
+     "value": "38",
+     "unit": "of 50 states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Replacing the Electoral College by amendment takes a two-thirds vote in each house of Congress and ratification by 38 of the 50 states.",
+     "detail": "That means 13 states can block ratification. In 2024 Trump carried 31 states and Harris 19 plus the District of Columbia (FEC, 2024), and small states that gain weight from their two Senate-based electors would be asked to give it up. That arithmetic is why popular-vote advocates turned to an interstate compact after 2000, and why its opponents call the compact an attempt to do by statute what Article V reserves for amendment. Whether the compact needs Congress’s consent under the Compact Clause has never been decided by a court.",
+     "source_label": "Congressional Research Service, “The National Popular Vote (NPV) Initiative,” R43823 (updated October 25, 2018)",
+     "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R43823/R43823.3.pdf",
+     "source_published": "2018",
+     "source_accessed": "2026-12-05",
+     "id": "states-needed-to-ratify-a-constitutional"
+    },
+    {
+     "label": "Residents per electoral vote, largest and smallest states",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "residents",
+     "series": [
+      {
+       "label": "California",
+       "value": "732,903",
+       "highlight": false
+      },
+      {
+       "label": "Texas",
+       "value": "729,582",
+       "highlight": false
+      },
+      {
+       "label": "Vermont",
+       "value": "214,501",
+       "highlight": false
+      },
+      {
+       "label": "Wyoming",
+       "value": "192,573",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Each of Wyoming’s three electoral votes stands for about 193,000 residents and each of California’s 54 for about 733,000, roughly 3.8 times as many.",
+     "detail": "These figures are computed from the Census Bureau’s 2020 apportionment table by dividing each state’s apportionment population by its House seats plus two; they apply to the 2024 and 2028 elections. Every state gets two electors for its senators regardless of size, plus one per House seat, so the smallest states have the most electoral votes per resident. Across the 50 states the average is about 619,000 residents per electoral vote; the District of Columbia’s three electors are not in the table. The figures count all residents, not voters or eligible voters, and the apportionment population includes federal employees overseas. Defenders of the Electoral College describe the small-state bonus as a deliberate federal feature, parallel to the Senate; critics describe it as an inequity.",
+     "source_label": "US Census Bureau, 2020 Census apportionment, Table 1 (per-elector figures computed from it)",
+     "source_url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-table01.xlsx",
+     "source_published": "2020",
+     "source_accessed": "2026-12-05",
+     "id": "residents-per-electoral-vote-largest-and"
+    },
+    {
+     "label": "Votes between the 2020 winner and an Electoral College tie, three closest states",
+     "viz": "bar",
+     "wide": false,
+     "value": "42,918",
+     "unit": "votes",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Joe Biden won the 2020 popular vote by about 7.06 million, but his combined margin in Arizona, Georgia and Wisconsin, which stood between him and a 269–269 tie, was 42,918.",
+     "detail": "The Council on Foreign Relations lists the three state margins as 10,457 in Arizona, 11,779 in Georgia and 20,682 in Wisconsin, which sum to 42,918 (its text gives 42,921). A tie would have gone to the House, voting by state delegation. Computed the same way from certified FEC totals, the decisive margins were 77,744 votes across Michigan, Pennsylvania and Wisconsin in 2016, and 229,766 across the same three states in 2024, when carrying them would have given Kamala Harris exactly 270, out of 155.2 million votes cast (FEC, 2016 and 2024). Popular-vote advocates read such figures as showing that a few thousand voters in a few states outweigh millions elsewhere; defenders read them as showing that the system confines close counts and recounts to a few states rather than spreading them nationwide.",
+     "source_label": "Council on Foreign Relations, “The 2020 Election by the Numbers”",
+     "source_url": "https://www.cfr.org/blog/2020-election-numbers",
+     "source_published": "2020",
+     "source_accessed": "2026-12-05",
+     "id": "votes-between-the-2020-winner-and"
+    },
+    {
+     "label": "Trump’s 2024 share of electoral votes and of the popular vote",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Electoral votes",
+       "value": "58.0",
+       "highlight": true
+      },
+      {
+       "label": "Popular vote",
+       "value": "49.8",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Donald Trump won 312 of 538 electoral votes, 58 percent, with 49.8 percent of the popular vote in 2024.",
+     "detail": "Winner-take-all allocation usually turns a narrow popular plurality into a larger electoral majority. Earlier winners show the same pattern in the FEC’s certified results for each year: Joe Biden won 306 electoral votes, 56.9 percent, with 51.3 percent of the popular vote in 2020; Donald Trump 304 cast electoral votes, 56.5 percent, with 46.1 percent in 2016; and George W. Bush 271, 50.4 percent, with 47.9 percent in 2000. Defenders count this amplification as a strength, since it produces a clear winner even when no candidate wins a popular majority. Critics answer that it exaggerates mandates and can hand a majority of electors to the popular-vote loser.",
+     "source_label": "Federal Election Commission, Official 2024 Presidential General Election Results",
+     "source_url": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "trump-s-2024-share-of-electoral"
+    },
+    {
+     "label": "Republicans who favor electing the president by national popular vote, by survey",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Pew, 2024",
+       "value": "46",
+       "highlight": false
+      },
+      {
+       "label": "Gallup, 2024",
+       "value": "32",
+       "highlight": false
+      },
+      {
+       "label": "Napolitan, 2026",
+       "value": "46",
+       "highlight": false
+      },
+      {
+       "label": "Civiqs, 2026",
+       "value": "11",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Republican support ranges from 11 percent (Civiqs, 2026) to 46 percent (Pew, 2024; Napolitan, 2026), depending on the survey and question; Democrats run from 71 to 87 percent.",
+     "detail": "The rows are not a time series: each pollster asks a different question of a different population. Civiqs pools 80,906 online panel responses from registered voters collected from July 27, 2023 through November 28, 2026, and shows 51 percent for a national popular vote, 42 percent for the Electoral College and 7 percent unsure, with independents at 52 to 42. Pew (2024) asked adults which they preferred; Gallup (September 2024) asked adults about amending the Constitution and found Republicans at 32 percent and Democrats at 82; Napolitan News (April 2026) asked registered voters whether they favored a direct popular vote. Gallup reports that Republican support fell to 17 percent right after the 2016 election, and that in the 1960s to 1980s the two parties’ voters favored a change at similar rates.",
+     "source_label": "Civiqs, “National Popular Vote” tracker (through November 28, 2026); Pew, Gallup and Napolitan as labeled",
+     "source_url": "https://civiqs.com/results/national_popular_vote",
+     "source_published": "2024–2026",
+     "source_accessed": "2026-12-05",
+     "id": "republicans-who-favor-electing-the-president"
+    },
+    {
+     "label": "How much more Republican the tipping-point state voted than the nation",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "points",
+     "series": [
+      {
+       "label": "2016",
+       "value": "2.86",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "4.0",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "0.2",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "On the standard measure, the state that put the winner over the top voted 4.0 points more Republican than the nation in 2020 and 0.2 points in 2024; another method gives 3.5 and 2.1.",
+     "detail": "The tipping-point state is the one that delivers the winner’s 270th electoral vote when states are ranked by margin, and the gap between its margin and the national margin is a common gauge of the Electoral College’s partisan tilt in a given year. In 2024 Trump won Pennsylvania, the tipping point, by 1.7 points and the national vote by 1.5. In 2016 Wisconsin was the tipping point at 2.86 points more Republican than the nation, which Clinton won by 2.1. Elections Daily proposes an alternative method that also weighs the other close states; it makes Pennsylvania the 2016 tipping point at 2.30 and gives 3.5 for 2020 and 2.1 for 2024. Popular-vote advocates read the swings as arbitrary partisan effects; defenders read a tilt that changes size from cycle to cycle as evidence of no built-in bias.",
+     "source_label": "Elections Daily, “Why We Need to Rethink the Definition of Tipping Point State” (July 28, 2025)",
+     "source_url": "https://elections-daily.com/?p=18214",
+     "source_published": "2016–2024",
+     "source_accessed": "2026-12-05",
+     "id": "how-much-more-republican-the-tipping"
+    },
+    {
+     "label": "Expected chance the popular-vote winner loses an election decided by one point or less",
+     "viz": "radial",
+     "wide": false,
+     "value": "40",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Economists Geruso, Spears and Talesara estimate that about 40 percent of elections decided by one point or less would go to the candidate who lost the popular vote.",
+     "detail": "The authors model state-level vote swings around each election’s actual results from 1836 to 2016 and conclude that such inversions “have been ex ante likely since the early 1800s” rather than flukes. They report that about one presidential election in eight has had a popular-vote margin within one point. The figure is an expected rate from a model, not an observed frequency. Defenders of the Electoral College accept that close elections can split this way, but hold that the result is legitimate because the rules are known in advance and both campaigns plan to win electors, not the national tally.",
+     "source_label": "Geruso, Spears & Talesara, “Inversions in US Presidential Elections: 1836–2016,” AEJ: Applied Economics (2022)",
+     "source_url": "https://www.aeaweb.org/articles?id=10.1257/app.20200210",
+     "source_published": "2022",
+     "source_accessed": "2026-12-05",
+     "id": "expected-chance-the-popular-vote-winner"
+    },
+    {
+     "label": "Proposals in Congress to reform or abolish the Electoral College",
+     "viz": "bar",
+     "wide": false,
+     "value": "700+",
+     "unit": "proposals",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "More than 700 proposals to reform or eliminate the Electoral College had been introduced in Congress since the first in 1800, the Congressional Research Service counted in 2018.",
+     "detail": "Between 1948 and 1979 reform amendments were the subject of 17 committee hearings, and proposals won the required two-thirds twice in the Senate and once in the House, but never in the same Congress. The closest call followed the near-deadlock of 1968: the House approved a direct-election amendment in September 1969, and President Richard Nixon wrote, “I endorse the direct election approach and urge the Senate also to adopt it” (American Presidency Project). The Senate twice failed to end a filibuster, 54 to 36 on September 17, 1970 and 53 to 34 on September 29, 1970, short of the two-thirds then required (US Senate cloture record). CRS counts 41 reform amendments in the 95th Congress (1977–78) and no direct-election amendment in the 113th. Democratic senators and Rep. Steve Cohen have reintroduced abolition amendments since 2019.",
+     "source_label": "Congressional Research Service, “The National Popular Vote (NPV) Initiative,” R43823 (updated October 25, 2018)",
+     "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R43823/R43823.3.pdf",
+     "source_published": "2018",
+     "source_accessed": "2026-12-05",
+     "id": "proposals-in-congress-to-reform-or"
+    },
+    {
+     "label": "States that split their electoral votes by congressional district",
+     "viz": "bar",
+     "wide": false,
+     "value": "2",
+     "unit": "states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Maine and Nebraska give two electors to the statewide winner and one to the winner of each congressional district; both split their votes in 2024.",
+     "detail": "In 2024 Maine gave Harris 3 electoral votes and Trump 1, and Nebraska gave Trump 4 and Harris 1; the National Archives notes it was the third time each state’s votes were split between the two major tickets. Maine first used the method in 1972 and Nebraska in 1992 (270toWin). Every other state and the District of Columbia gives all its electors to the statewide winner, a practice set by state law, not by the Constitution. Nebraska Republicans, backed by Gov. Jim Pillen, tried to return the state to winner-take-all in April 2025; the bill failed when two Republican state senators, Merv Riepe and Dave Wordekemper, would not vote to end a filibuster, Riepe calling it “a poison pill for my district” (Bangor Daily News, 2025).",
+     "source_label": "National Archives, “2024 Electoral College Results”",
+     "source_url": "https://www.archives.gov/electoral-college/2024",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "states-that-split-their-electoral-votes"
+    },
+    {
+     "label": "Projected change in House seats, and so electoral votes, after the 2030 census",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "seats",
+     "series": [
+      {
+       "label": "Texas",
+       "value": "4",
+       "highlight": false
+      },
+      {
+       "label": "Florida",
+       "value": "4",
+       "highlight": false
+      },
+      {
+       "label": "California",
+       "value": "−4",
+       "highlight": true
+      },
+      {
+       "label": "New York",
+       "value": "−2",
+       "highlight": false
+      },
+      {
+       "label": "Pennsylvania",
+       "value": "−1",
+       "highlight": false
+      },
+      {
+       "label": "Wisconsin",
+       "value": "−1",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "If recent trends hold, the Brennan Center projects Texas and Florida each gaining four House seats and California losing four after the 2030 census.",
+     "detail": "Each House seat is an electoral vote, so the shift would apply from the 2032 election. The projection also has North Carolina gaining one seat and Illinois, Minnesota, Oregon and Rhode Island each losing one. The Brennan Center notes that in 2024 Harris could have won with the states she carried, Nebraska’s 2nd District and the Blue Wall of Michigan, Pennsylvania and Wisconsin, and that by 2032 that path “would no longer work”; adding Arizona and Nevada would yield a projected 276–262 win. Projections depend on migration and immigration trends and have missed before. The shift also changes the compact’s arithmetic: Pennsylvania and Wisconsin, two of the states now being courted, would each lose a seat.",
+     "source_label": "Brennan Center for Justice, “Big Changes Ahead for Voting Maps After the Next Census” (Michael Li, December 20, 2024)",
+     "source_url": "https://www.brennancenter.org/our-work/analysis-opinion/big-changes-ahead-voting-maps-after-next-census",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "projected-change-in-house-seats-and"
+    },
+    {
+     "label": "Extra federal grant money estimated for four swing states in 2008",
+     "viz": "bar",
+     "wide": false,
+     "value": "1+",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Kriner and Reeves estimate that Florida, Michigan, Ohio and Pennsylvania received more than $1 billion in extra federal grants in 2008 because they were swing states.",
+     "detail": "The political scientists Douglas Kriner and Andrew Reeves used county-level federal grant data from 1984 to 2008, controlling for other drivers of spending. They find that presidents “systematically channel a disproportionate share of federal dollars to swing states,” with larger effects in election years and especially in reelection years, and that counties in states that reliably back the president’s party also do better than comparable counties elsewhere. Popular-vote advocates cite the study as evidence that the Electoral College’s effects reach from campaigning into governing. Defenders note that any electoral system rewards some constituencies, and that under a national vote spending incentives would shift toward populous metropolitan areas rather than disappear.",
+     "source_label": "Kriner and Reeves, LSE US Centre blog (April 6, 2015), summarizing their APSR article",
+     "source_url": "https://blogs.lse.ac.uk/usappblog/2015/04/06/presidents-create-political-inequality-by-allocating-federal-dollars-to-electorally-useful-constituencies-across-the-country",
+     "source_published": "2008",
+     "source_accessed": "2026-12-05",
+     "id": "extra-federal-grant-money-estimated-for"
+    },
+    {
+     "label": "Electors who voted against their pledged candidate in 2016",
+     "viz": "bar",
+     "wide": false,
+     "value": "7",
+     "unit": "electors",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Seven presidential electors in 2016 voted for someone other than the candidate who carried their state: four in Washington, two in Texas and one in Hawaii.",
+     "detail": "In Washington three voted for Colin Powell and one for Faith Spotted Eagle; in Texas one voted for John Kasich and one for Ron Paul; in Hawaii one voted for Bernie Sanders. None changed the outcome. The Supreme Court unanimously upheld, in a 2020 Washington case, state laws that penalize such “faithless electors,” which supporters of the compact cite for a state’s power over how its electors vote, and opponents read as limited to binding electors to a state’s own voters. Congress also tightened the counting of electoral votes in the Electoral Count Reform Act of 2022, after the disputes over the 2020 count.",
+     "source_label": "Federal Election Commission, Federal Elections 2016",
+     "source_url": "https://www.fec.gov/documents/1890/federalelections2016.pdf",
+     "source_published": "2016",
+     "source_accessed": "2026-12-05",
+     "id": "electors-who-voted-against-their-pledged"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Should the president be chosen by one national count of voters, or by a count in each state?",
+    "kind": "value",
+    "why": "Both sides accept that a vote’s weight now depends on the voter’s state. They differ on whether the president answers to one national electorate or to a union of states, as the Senate does.",
+    "detail": "The case for counting each voter: the president is the one official the whole country elects, and the one-person, one-vote principle the Supreme Court applies to districts within states should apply to that office too. Under the present system a vote’s weight depends on where the voter lives and whether that state is close, so votes in safe states, Republican votes in California and Democratic votes in Texas alike, rarely affect the result. Only a national tally makes every voter equal and every voter worth courting.\n\nThe case for counting by state: the United States is a federal republic, not a single national electorate. The framers apportioned electors like Congress so that a president would need support across many states and regions, and the Senate-based electors give smaller states a voice in choosing the officer who governs them all. States run elections under their own laws, and counting each state’s result separately respects that. On this view equality means each state’s voters choose its electors on equal terms, which they do, and a national majority built by running up margins in a few regions should not outweigh broad support across the country.",
+    "lean_label_a": "Count each voter",
+    "lean_label_b": "Count by state",
+    "id": "should-every-vote-for-president-count"
+   },
+   {
+    "text": "Can states lawfully adopt the national popular vote by compact, without Congress or an amendment?",
+    "kind": "empirical",
+    "why": "No court has ruled: a 2019 voter’s challenge in Washington was dismissed for lack of standing. Article II gives legislatures wide power over electors, but the Compact Clause requires Congress’s consent for some agreements among states.",
+    "detail": "The case that states may do it: Article II lets each state appoint electors “in such Manner as the Legislature thereof may direct,” and in Chiafalo v. Washington (2020) the Supreme Court called that power “far-reaching.” Pledging electors to the national winner is one more choice of method, which each member could make alone; the compact only coordinates the start date. It creates no interstate body and takes no federal power, so supporters argue it falls outside the Compact Clause, and that Congress could consent if needed.\n\nThe case that states cannot do it alone: the compact exists to change a constitutional design, and Article V is the lawful way to do that. Under the Court’s test since Virginia v. Tennessee (1893), an agreement needs Congress’s consent if it increases the states’ political power in a way that encroaches on federal supremacy, and opponents read U.S. Steel v. Multistate Tax Commission (1978) to reach power gained at other states’ expense: member states would decide the outcome for voters in states that never joined. Critics such as law professor Norman R. Williams add that non-members need not report certified totals on time. Attorney General Todd Blanche said in November 2026 that the federal government would challenge the compact (Just the News, November 2026). Election law professor Josh Douglas told Votebeat, “I really think this is a close call.”",
+    "lean_label_a": "States may do it",
+    "lean_label_b": "Not on their own",
+    "id": "can-states-lawfully-adopt-the-national"
+   },
+   {
+    "text": "Is a compact of states with a majority of electoral votes a legitimate way to change presidential elections?",
+    "kind": "value",
+    "why": "The amendment route needs supermajorities in Congress and the states; the compact needs only states with a majority of electoral votes. Sixteen of its 18 members enacted it under Democratic control, and no Republican-led state has joined (Ballotpedia, 2026).",
+    "detail": "The case that a majority of electoral votes is enough: the Constitution left the method of choosing electors to the states so it could change by ordinary law, and winner-take-all itself spread state by state in the early 1800s without an amendment. The amendment route is closed in practice, since the states that benefit from the present system can block it. States holding a majority of electoral votes represent a majority of the population, and the rule they would adopt treats every voter, Republican or Democratic, identically; in 2024 it would have elected Donald Trump, the popular-vote winner.\n\nThe case for national consensus: rules for choosing the president should change only with the broad agreement that makes losers accept the result. A compact assembled by one party’s legislatures, timed to the moment that party controls enough of them, invites the other side to treat the next election as illegitimate and to answer in kind, for instance with the litigation and changes in vote reporting that ALEC’s 2026 model resolution invites. A single member’s withdrawal could undo it. Even Norman R. Williams, who thinks the Electoral College flawed, calls the compact “a cure worse than the disease” and says only an amendment would bind every state.",
+    "lean_label_a": "Majority enough",
+    "lean_label_b": "Needs consensus",
+    "id": "if-a-handful-of-states-can"
+   },
+   {
+    "text": "Would a national popular vote change where and how candidates campaign?",
+    "kind": "empirical",
+    "why": "Both sides expect campaigns to change under a national vote but predict different changes. No US presidential race has been run under those rules, so each side reasons from a different analogy.",
+    "detail": "The case for wider campaigns: when every vote counts the same, a vote in rural Montana is worth as much as one in Philadelphia, and campaigns go wherever votes are cheapest to win or turn out. In statewide races such as governors’ contests, where every vote counts equally, candidates campaign across rural and urban areas alike. A national vote would also end the incentive to favor a few states in policy, from trade to disaster aid, and would give voters in dozens of ignored states a reason to be courted and to turn out.\n\nThe case for a big-city focus: a national vote would reward candidates who maximize turnout in the densest, cheapest-to-reach media markets, where most voters live. Rural and small-state voters, now valuable in swing states such as Wisconsin and Nevada, would matter less. The present system makes candidates win diverse states that mix rural, suburban and urban voters, rather than pile up margins in their bases. And the swing-state list is not fixed: Ohio, Colorado and Virginia were battlegrounds within recent memory, and Georgia and Arizona have become ones.",
+    "lean_label_a": "Wider campaigns",
+    "lean_label_b": "Big-city focus",
+    "id": "would-a-national-popular-vote-change"
+   },
+   {
+    "text": "Would a national popular vote make close and disputed elections more or less dangerous?",
+    "kind": "empirical",
+    "why": "A national count ends the fight over a few thousand votes in one state, but a close national margin could mean recounts in every state under different rules, with no national authority to order them.",
+    "detail": "The case that it would be less dangerous: close national margins are much rarer than close state margins, and with one national pool no small set of officials or voters could swing the result; fraud or interference would have to be enormous to matter. Under the present system pressure concentrates wherever the decisive states are close, as the certification fights, lawsuits and alternate-elector schemes of 2020 did. The Center for American Progress notes that more than 30 county officials in eight states have voted to delay or refuse certification since 2020; under a national vote, each such act would move a tiny share of the total.\n\nThe case that it would be more dangerous: the Electoral College contains disputes, so a problem in one state stays in that state. Under a national vote, a margin of a few tens of thousands out of more than 150 million would put every state’s count in play, under recount rules, deadlines and ballot standards that differ from state to state, with no national body to run a recount. The compact relies on each state’s certified totals, which non-member states have no duty to provide on time. And a fraudulent vote cast anywhere would count toward the national total, not just inside one state.",
+    "lean_label_a": "Less dangerous",
+    "lean_label_b": "More dangerous",
+    "id": "would-a-national-popular-vote-make"
+   },
+   {
+    "text": "Should states end winner-take-all even if the Electoral College stays?",
+    "kind": "value",
+    "why": "Winner-take-all is set by state law, so any state can change it alone. But a state that splits its electors while others do not shrinks its own weight and may help the party weaker there, so such bills usually come from that party.",
+    "detail": "The case for splitting electors: winner-take-all, not the Electoral College itself, discards the votes of each state’s minority and makes only swing states matter. Allocating electors by vote share, as the Election Reformers Network proposes by constitutional amendment, would give every vote in every state weight in the national result while keeping the state-based structure; it would also make a split between the popular and electoral winners far less likely and give third parties a path. Lawrence Lessig’s Equal Citizens argued in federal court that winner-take-all violates one person, one vote; the First Circuit rejected the claim in Lyman v. Baker (2020), but the policy case stands apart from the legal one. In 2025 a Republican proposed splitting Connecticut’s electors by vote share and a Democrat proposed the same for Oklahoma.\n\nThe case for keeping winner-take-all: a state speaks with one voice when it chooses its electors, and splitting them dilutes its weight while other large states stay whole. Splitting by one state alone is a partisan weapon, adopted where it would help the party in power, and the district method brings gerrymandering into presidential elections. Many popular-vote advocates agree on this point, preferring a national vote to a patchwork of splits that would create new inequities.",
+    "lean_label_a": "Split electors",
+    "lean_label_b": "Winner takes all",
+    "id": "should-states-end-winner-take-all"
+   },
+   {
+    "text": "Does the Electoral College protect small states and rural voters, or only a few swing states?",
+    "kind": "empirical",
+    "why": "Defenders point to the extra electors every small state receives; critics point to campaign visits, which skip most small states. The disagreement is over whether protection means weight in the count or attention from candidates.",
+    "detail": "The case that it protects small states: every state, however small, gets at least three electors, so residents of the smallest states carry several times the weight per electoral vote of those in the largest, and candidates must win states whose interests, from agriculture to energy, differ from the coasts’. The battleground list shifts over time, and small states such as New Hampshire, Nevada and Iowa have repeatedly been courted. Candidates also cannot ignore rural America, because they must win rural-heavy states like Wisconsin, Georgia and North Carolina.\n\nThe case that it protects only swing states: formal weight does not bring attention. In 2024 Wyoming and Vermont, the two most-weighted states per resident, drew no general-election visits (FairVote), while the seven swing states, mostly large and mid-sized, drew almost all of them. Winner-take-all, not the Senate-based electors, decides where candidates go, so the system protects whichever states happen to be closely divided, whatever their size. Rural voters in safe states, like urban voters in safe states, are bystanders.",
+    "lean_label_a": "Small states",
+    "lean_label_b": "Swing states",
+    "id": "does-the-electoral-college-protect-small"
+   },
+   {
+    "text": "Should a president be able to win with a plurality, without a majority of voters?",
+    "kind": "value",
+    "why": "The compact elects whoever has the most votes nationwide, however far short of half. The present system requires a majority of electors or sends the choice to the House, and people differ on whether a president needs majority support.",
+    "detail": "The case that the most votes should win: most American elections, for Congress, governor and mayor, are decided by plurality, and the winner is accepted. The present system elects plurality winners too: Bill Clinton, George W. Bush and Donald Trump each won without a popular majority. Fear of a president elected with a quarter of the vote is speculative, since two-party competition has persisted under plurality rules across the country, and states could add ranked-choice voting or runoffs to a national count.\n\nThe case for requiring a majority: the need for a majority of electors pushes candidates to build broad coalitions and discourages fringe or regional candidacies, since a third party that cannot win states wins nothing; defenders credit this with sustaining two broad parties. A pure plurality national vote would invite many candidates, splinter parties and let a candidate with a committed minority win, as Save Our States’ Trent England argues. If the country moves to a national vote, it should come with a runoff or ranked-choice voting, which the compact does not provide.",
+    "lean_label_a": "Most votes wins",
+    "lean_label_b": "Require majority",
+    "id": "should-a-president-be-able-to"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Elect the president by national popular vote",
+    "color_key": "green",
+    "steelman": "The president is the one official every American votes for, so every one of those votes should count the same, and whoever gets the most should win.",
+    "detail": "Under the present system a vote in Wisconsin can decide the election and a vote in California or Oklahoma cannot. So candidates spend almost all their time in a few swing states, presidents steer policy and grants toward them, and four times the candidate more Americans chose has lost. Economists expect close races to keep producing that result. The rule we want is the one already used for every governor, senator and mayor.\n\nThe Constitution lets each state decide how to appoint its electors, and states holding a majority of electoral votes can use that power together, without waiting for an amendment that small and swing states will always block. One national pool also makes a close count safer, because no single state’s officials, lawsuits or alternate electors can swing it. And the reform is not partisan. It treats a Republican in Massachusetts and a Democrat in Texas the same; Republicans in our ranks, such as Patrick Rosenstiel of National Popular Vote, say it makes “every voter in every precinct” politically relevant, and in 2024 it would have elected the same president. Some of us also press a constitutional amendment, which would settle the legal doubts, and some would add ranked-choice voting or a runoff so the winner has majority support.",
+    "proponents": "National Popular Vote; Center for American Progress; FairVote; League of Women Voters of the United States; Abigail Spanberger; Josh Shapiro; Brian Schatz; Steve Cohen; Patrick Rosenstiel",
+    "id": "elect-the-president-by-national-popular"
+   },
+   {
+    "name": "Keep the state-by-state Electoral College",
+    "color_key": "blue",
+    "steelman": "A federal republic of 50 states should choose its president state by state, and changing that design takes a constitutional amendment, not a compact.",
+    "detail": "The Electoral College makes candidates win states, which means building coalitions across regions, economies and ways of life instead of running up margins in the most populous places. It gives smaller states a voice, as the Senate does, and lets each state run its own election under its own laws, so a disputed count stays inside one state instead of dragging the whole country into a national recount. It turns narrow pluralities into clear outcomes and rewards broad, moderate parties over regional or fringe ones. Its partisan tilt is not fixed: on the usual measure it shrank to almost nothing in 2024, and the battleground list keeps changing. The framers considered a national popular vote and rejected it.\n\nIf Americans want a different design, Article V tells them how. The compact is an attempt by one party’s states to do by statute what the Constitution reserves for amendment, and to bind voters in states that never agreed to it; no state under Republican control has joined. Support for a direct vote also falls once voters hear its trade-offs. Should the compact take effect, states should defend the Electoral College in court, as ALEC’s 2026 model resolution urges, and some of us would extend winner-take-all to the two states that split their electors.",
+    "proponents": "Save Our States; American Legislative Exchange Council; Heritage Foundation; Trent England; Todd Blanche; John McGuire; Jim Pillen",
+    "id": "keep-the-state-by-state-electoral"
+   },
+   {
+    "name": "Mend the Electoral College rather than end it",
+    "color_key": "amber",
+    "steelman": "The flaw is winner-take-all, which the Constitution never required. Fix how states award electors and keep what works in a state-by-state system.",
+    "detail": "Forty-eight states hand every elector to whoever wins by a single vote. That rule, not the Electoral College itself, silences the minority in every safe state, confines campaigns to a few swing states and makes splits between the popular and electoral winners likely in close races. Repair it and the system’s defensible features survive: elections stay state-run and state-counted, disputes stay contained, and candidates still need support across the country. Dividing every state’s electors by vote share, calculated to fractions, would give every vote weight; enlarging the House, which needs only a federal statute, would bring electoral votes closer to population.\n\nThese are repairs both parties can accept, unlike a compact one party is assembling in the states it controls and that a court could strike down. We differ on routes and ends. Some of us support a national vote as well and see these reforms as complementary; others, like former Carter aide Simon Lazarus, call the compact “unconstitutional and unworkable” and oppose a national popular vote by any route. A state can adopt district or proportional allocation on its own, but one that splits while others do not gives up weight, which is why many of us prefer a single rule applied everywhere at once.",
+    "proponents": "Election Reformers Network; Equal Citizens; Lawrence Lessig; American Academy of Arts and Sciences; Simon Lazarus; Merv Riepe; Mitch Bolinsky; Andy Fugate",
+    "id": "mend-the-electoral-college-rather-than"
+   }
+  ],
+  "crux": {
+   "lead": "Do Americans choose a president as one national electorate, or as citizens of 50 states?",
+   "lead_highlight": "as one national electorate, or as citizens of 50 states",
+   "subtitle": "Most of the other arguments turn on this one. If the voter is the unit, unequal weight and campaigns confined to a few states are flaws to fix. If the state is the unit, they are features of a federal design, and changing that design takes broad agreement across the states.",
+   "empirical": "Some of it can be tested. Would candidates chasing a national vote campaign broadly or crowd into big media markets? Is a close national count rarer, or more dangerous, than a close count in one decisive state? Would a pure plurality vote splinter the two parties? Can states pool their electoral votes without Congress? A court will settle the last, and the rest would move anyone who holds a view for its consequences.",
+   "values": "Even perfect predictions would leave people weighing differently whether political equality means equal weight for each voter or equal standing for each state’s voters; whether a president needs broad support across regions or simply the most votes; whether a change made by states with a majority of electoral votes is legitimate or needs a constitutional amendment; and how much a change’s partisan look should count against it."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read Congress’s nonpartisan guide to the popular vote compact",
+    "description": "The Congressional Research Service explains how the compact would work, the history of amendment attempts and both sides of the Compact Clause question. Its membership figures date from 2018.",
+    "url": "https://www.congress.gov/crs_external_products/R/PDF/R43823/R43823.3.pdf",
+    "for_position": null,
+    "id": "read-congress-s-nonpartisan-guide-to"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Track which states have joined the compact",
+    "description": "The National Conference of State Legislatures lists each state that has enacted the compact, its electoral votes and the total still needed, updated as legislatures act.",
+    "url": "https://www.ncsl.org/elections-and-campaigns/national-popular-vote",
+    "for_position": null,
+    "id": "track-which-states-have-joined-the"
+   },
+   {
+    "kind": "local",
+    "title": "Tell your state legislators what you think",
+    "description": "State legislatures decide whether the compact takes effect, above all in Arizona, Michigan, Nevada, Pennsylvania and Wisconsin in 2027 and 2028. Open States finds your legislators by address.",
+    "url": "https://openstates.org/find_your_legislator/",
+    "for_position": null,
+    "id": "tell-your-state-legislators-what-you"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Volunteer for a national popular vote",
+    "description": "National Popular Vote, the organization behind the compact, recruits volunteers to contact legislators in states that are considering it.",
+    "url": "https://www.nationalpopularvote.com/volunteer",
+    "for_position": "Elect the president by national popular vote",
+    "id": "volunteer-for-a-national-popular-vote"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the defense of the Electoral College",
+    "description": "Save Our States campaigns against the compact in state legislatures and publishes the case for keeping the state-by-state Electoral College.",
+    "url": "https://saveourstates.com/donate",
+    "for_position": "Keep the state-by-state Electoral College",
+    "id": "support-the-defense-of-the-electoral"
+   },
+   {
+    "kind": "policy",
+    "title": "Read the proposal to split every state’s electors by vote share",
+    "description": "The Election Reformers Network’s Proportional Allocation Amendment would end winner-take-all in every state while keeping each state’s results counted separately.",
+    "url": "https://www.electionreformers.org/articles/electoral-college-reform-the-proportional-solution",
+    "for_position": "Mend the Electoral College rather than end it",
+    "id": "read-the-proposal-to-split-every"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how the Electoral College works, from the official source",
+    "description": "The National Archives, which administers the Electoral College process, explains the rules and the calendar and posts the certified results of every election.",
+    "url": "https://www.archives.gov/electoral-college",
+    "for_position": null,
+    "id": "see-how-the-electoral-college-works"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See where the 2024 campaign actually went",
+    "description": "FairVote’s tracker of 2024 general-election campaign events maps how candidate visits concentrated in seven states, with past cycles for comparison.",
+    "url": "https://fairvote.org/presidential-campaign-events-in-2024/",
+    "for_position": "Elect the president by national popular vote",
+    "id": "see-where-the-2024-campaign-actually"
+   },
+   {
+    "kind": "policy",
+    "title": "Read the model resolution opposing the compact",
+    "description": "The American Legislative Exchange Council’s 2026 model resolution commits a state legislature to defend the Electoral College and to consider litigation if the compact takes effect.",
+    "url": "https://alec.org/model-policy/resolution-calling-for-an-active-defense-of-the-electoral-college-in-opposition-to-the-national-popular-vote-interstate-compact/",
+    "for_position": "Keep the state-by-state Electoral College",
+    "id": "read-the-model-resolution-opposing-the"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Explore the case for a larger House and a fairer Electoral College",
+    "description": "The American Academy of Arts and Sciences recommends a 585-seat House and explains how enlarging it would reduce the Electoral College’s small-state bias.",
+    "url": "https://www.amacad.org/ourcommonpurpose/enlarging-the-house/section/6",
+    "for_position": "Mend the Electoral College rather than end it",
+    "id": "explore-the-case-for-a-larger"
+   }
+  ]
+ }
 }

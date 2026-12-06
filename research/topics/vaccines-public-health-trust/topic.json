@@ -1,19 +1,795 @@
 {
  "slug": "vaccines-public-health-trust",
  "title": "Vaccines & Public Health Trust",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-05T12:18:22+00:00",
+ "published_at": "2026-12-06T02:09:25.812443+00:00",
  "reviewed_at": [],
  "scope": "Who decides which vaccines are recommended and required, what the evidence says about their safety and benefit, and whether the public still trusts health agencies, mandates included.",
  "primary_category": "bio-health",
+ "icon": "syringe",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large flat tray holding a neat row of six small glass vaccine vials of slightly different heights, each with a stoppered cap, as the dominant focal mass in the foreground, every vial softly filled; a capped syringe resting diagonally across the front of the tray, overlapping two vials; a small soft baby rattle lying beside the tray at the smallest scale; behind, on a gently rounded hill, a small simple family house on the left and a small low clinic building on the right; a winding path running over the hill from the house to the clinic and down toward the tray as the connective element.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b0567f, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: virus particles or spiky germs, face masks, skulls, warning signs, hazard symbols, padlocks, chains, gavels, handcuffs, shields, flags, the red cross emblem, check marks or X marks, crossed-out symbols, dripping needles, needles pointing at anything, arms or bodies, babies, crowds, protest signs, documents with text, scales of justice, broken objects, cracks",
  "categories": [
   "society"
  ],
  "related": [
-  "vaccine-mandates",
   "the-replication-crisis-trust-in-science",
   "gain-of-function-research",
   "epistemic-crisis-deepfakes"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Who decides which vaccines children get or must have, and why trust in health agencies fell. The central argument is whether that distrust was earned.",
+   "scope_covered": "Who recommends and who requires vaccines in the United States; the evidence on safety and benefit, including autism, aluminum, hepatitis B at birth and myocarditis; school and workplace mandates and their exemptions; injury compensation; and public trust. Comparisons with Europe and global data.",
+   "scope_excluded": "Research on dangerous pathogens, the reliability of published science in general, the origins of COVID-19, and pandemic emergency powers other than vaccine requirements.",
+   "why_now": "On November 17, 2026, the Pan American Health Organization ruled that endemic measles transmission had been re-established in the United States, Mexico and Bolivia, after one lineage circulated for 12 months or more. The US had held elimination status since 2000.",
+   "why_now_source_label": "Pan American Health Organization, 17 November 2026",
+   "why_now_source_url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Confirmed measles cases in the United States",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "cases",
+     "series": [
+      {
+       "label": "1991",
+       "value": "9,643",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "1,274",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "2,289",
+       "highlight": false
+      },
+      {
+       "label": "2026, to Dec 3",
+       "value": "6,943",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The US recorded 6,943 confirmed measles cases in 2026 by December 3, the most since 1991. Rows before 2026 are Our World in Data’s compilation of CDC figures.",
+     "detail": "Cases came from 47 jurisdictions, a CDC count that treats New York City and DC separately from states. Of the 2026 cases, 95 percent were linked to outbreaks and 97 percent were in people unvaccinated or of unknown vaccination status, and 43 new outbreaks were reported during the year. The CDC counts 12 measles deaths in 2026, a figure it says is subject to change. The surge is regional: the Pan American Health Organization counted 58,213 confirmed cases and 82 deaths across the Americas in 2026 through November 13, against 12,806 cases in the same period of 2025.",
+     "source_label": "CDC, Measles Cases and Outbreaks; Our World in Data",
+     "source_url": "https://www.cdc.gov/measles/data-research/index.html",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "confirmed-measles-cases-in-the-united"
+    },
+    {
+     "label": "US kindergartners with both doses of MMR vaccine",
+     "viz": "range",
+     "wide": false,
+     "value": "92.4",
+     "unit": "%",
+     "series": [],
+     "range_min": "0%",
+     "range_max": "100%",
+     "note": "92.4 percent of US kindergartners had both MMR doses in 2025–26, below the 95 percent generally needed to stop measles spreading.",
+     "detail": "About 280,000 kindergartners started the 2025–26 school year without documentation of a complete MMR series. Coverage was 95.2 percent in 2019–20 and has fallen every year since apart from 2022–23, when it held steady, so most of the decline came before the 2025 change of leadership at HHS. Those who want the old system changed read that as proof it was already losing parents; those who defend it read it as a warning that the fall will speed up. Coverage with DTaP (92.0 percent) and polio vaccine (92.4 percent) fell too, and KFF counts 39 states below 95 percent MMR coverage and 18 below 90 percent.",
+     "source_label": "CDC, SchoolVaxView, Vaccination Coverage and Exemptions among Kindergartners",
+     "source_url": "https://www.cdc.gov/schoolvaxview/data/index.html",
+     "source_published": "2025–26",
+     "source_accessed": "2026-12-05",
+     "id": "us-kindergartners-with-both-doses-of"
+    },
+    {
+     "label": "Diseases covered by routine childhood vaccine recommendations",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "diseases",
+     "series": [
+      {
+       "label": "US before 2026",
+       "value": "17",
+       "highlight": false
+      },
+      {
+       "label": "US from Jan 2026",
+       "value": "11",
+       "highlight": true
+      },
+      {
+       "label": "Denmark",
+       "value": "10",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "HHS cut the diseases covered by routine childhood vaccine recommendations from 17 to 11 in January 2026; a federal court stayed the change that March.",
+     "detail": "Vaccines against rotavirus, COVID-19, influenza, hepatitis A, hepatitis B and meningococcal disease moved to “shared clinical decision-making,” in which parents and clinicians decide case by case, and HPV stayed routine at one dose instead of two or three. KFF says the new list matches Denmark’s except that the US recommends varicella and Denmark does not, and that no other of the 20 peer countries HHS compared covers so few diseases; ten of them, including Germany, Japan and the United Kingdom, cover 14 or more. On August 10, 2026, Executive Order 14420 declared the 11-disease list national policy, but the government appealed only the part of the March order covering committee appointments, and the stay of the schedule change still held as of December 2026, with the appeal argued in October and undecided (STAT; The Hill, 2026). The American Academy of Pediatrics’ own 2026 schedule covers 18 diseases. Counting injections rather than diseases gives far larger totals: the lawyer Aaron Siri, in 2025 Senate testimony, counted 84 on the CDC’s maternal and childhood schedules.",
+     "source_label": "KFF, The New Federal Vaccine Schedule for Children: What Changed and What Are the Implications?",
+     "source_url": "https://www.kff.org/other-health/the-new-federal-vaccine-schedule-what-changed/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "diseases-covered-by-routine-childhood-vaccine"
+    },
+    {
+     "label": "States no longer following federal vaccine advice for children",
+     "viz": "range",
+     "wide": false,
+     "value": "30",
+     "unit": "states + DC",
+     "series": [],
+     "range_min": "0",
+     "range_max": "50 states",
+     "note": "By August 2026, 30 states and DC had said they would no longer follow CDC recommendations for one or more childhood vaccines, 27 of them for all.",
+     "detail": "Most of them follow the American Academy of Pediatrics, often through regional alliances such as the West Coast Health Alliance of California, Hawaii, Oregon and Washington and the Northeast Public Health Collaborative of ten states and New York City. KFF counted 9 states departing for all childhood vaccines in September 2025 and 25 in January 2026. Its January 2026 tracker found that every state with a Democratic governor had left federal guidance, along with four with Republican governors, Alaska, Mississippi, New Hampshire and Vermont, some only for hepatitis B or COVID-19. The split matters because federal recommendations are written into state laws on school requirements, pharmacist authority and insurance coverage. In the other direction, KFF counts at least nine states that have made nonmedical school exemptions easier to obtain since 2025.",
+     "source_label": "KFF, Midterm Election Update: Vaccines",
+     "source_url": "https://www.kff.org/elections/midterm-election-update-vaccines/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "states-no-longer-following-federal-vaccine"
+    },
+    {
+     "label": "US kindergartners with an exemption from at least one required vaccine",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2011–12",
+       "value": "1.6",
+       "highlight": false
+      },
+      {
+       "label": "2015–16",
+       "value": "2.1",
+       "highlight": false
+      },
+      {
+       "label": "2019–20",
+       "value": "2.5",
+       "highlight": false
+      },
+      {
+       "label": "2021–22",
+       "value": "2.6",
+       "highlight": false
+      },
+      {
+       "label": "2023–24",
+       "value": "3.3",
+       "highlight": false
+      },
+      {
+       "label": "2025–26",
+       "value": "4.2",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "4.2 percent of US kindergartners had an exemption from at least one required vaccine in 2025–26, the highest national rate on record.",
+     "detail": "That is about 157,000 children. Nearly all of the rise is in nonmedical exemptions, for religious or personal belief, which went from 1.9 percent in 2020–21 to 4.0 percent in 2025–26; medical exemptions held at 0.2 percent. Exemptions rose in 41 states and DC, and 24 states exceeded 5 percent. An exemption is a legal status, not a vaccination record: some exempt children have had some vaccines, and some children without an exemption are simply behind or undocumented.",
+     "source_label": "CDC, SchoolVaxView, Vaccination Coverage and Exemptions among Kindergartners",
+     "source_url": "https://www.cdc.gov/schoolvaxview/data/index.html",
+     "source_published": "2025–26",
+     "source_accessed": "2026-12-05",
+     "id": "us-kindergartners-with-an-exemption-from"
+    },
+    {
+     "label": "US adults who trust the CDC for reliable vaccine information",
+     "viz": "radial",
+     "wide": false,
+     "value": "47",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "47 percent of US adults trusted the CDC at least a fair amount on vaccines in January 2026, KFF’s lowest reading since the pandemic began: 55 percent of Democrats, 43 percent of Republicans.",
+     "detail": "Which way trust moved depends on party. In KFF’s May 2025 report, Democrats’ trust stood at 88 percent in September 2023 and 70 percent in April 2025, while Republicans’ had risen from 40 to 51 percent after the change of administration; all adults stood at 59 percent. Among adults who had heard at least some about the January 2026 schedule changes, 53 percent said the changes made them less trusting of federal health agencies, 14 percent more trusting, and 33 percent said it made no difference. Trust in science broadly has held up better: Pew found 77 percent of adults with at least a fair amount of confidence in scientists to act in the public’s best interests in October 2025, against 87 percent in April 2020.",
+     "source_label": "KFF, Trust in the CDC and Views of Federal Childhood Vaccine Schedule Changes (January 2026)",
+     "source_url": "https://www.kff.org/health-information-trust/trust-in-cdc-and-views-of-federal-childhood-vaccine-schedule-changes/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-adults-who-trust-the-cdc"
+    },
+    {
+     "label": "US adults who say childhood vaccination is extremely or very important",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2001",
+       "value": "94",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "69",
+       "highlight": false
+      },
+      {
+       "label": "2026",
+       "value": "72",
+       "highlight": true
+      },
+      {
+       "label": "Democrats, 2026",
+       "value": "91",
+       "highlight": false
+      },
+      {
+       "label": "Republicans, 2026",
+       "value": "50",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "72 percent of US adults told Gallup in October 2026 that it is extremely or very important for parents to vaccinate their children, against 94 percent in 2001.",
+     "detail": "The share choosing “extremely important” was 64 percent in 2001, 40 percent in 2024 and 47 percent in 2026. The partisan gap on that answer was 4 to 15 points in Gallup’s 2001, 2015 and 2019 readings and 39 points in 2026, when 27 percent of Republicans chose it. The share saying vaccines are more dangerous than the diseases they prevent was 6 to 11 percent from 2001 to 2019 and 17 percent in 2026, including 32 percent of Republicans and 5 percent of Democrats. The 2026 survey of 1,200 adults by telephone has a margin of error of plus or minus 4 points.",
+     "source_label": "Gallup, Perceived Importance of Childhood Vaccines Edges Up",
+     "source_url": "https://news.gallup.com/poll/717203/perceived-importance-childhood-vaccines-edges.aspx",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-adults-who-say-childhood-vaccination"
+    },
+    {
+     "label": "Deaths prevented by routine childhood vaccination in the United States",
+     "viz": "bar",
+     "wide": false,
+     "value": "1,129,000",
+     "unit": "deaths",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "CDC researchers estimate routine childhood vaccination will have prevented about 1,129,000 deaths over the lifetimes of US children born from 1994 to 2023.",
+     "detail": "The estimate is modeled: for nine vaccines, it compares disease rates before vaccination with current rates and applies them over each birth cohort’s lifetime. The same model gives 508 million illnesses and 32 million hospitalizations prevented, $540 billion in direct savings and $2.7 trillion in societal savings. Those who favor the full schedule cite it as the payoff of the system now in dispute; those who want the schedule re-examined say such models count disease prevented but cannot capture rare or long-term harms that trials did not look for. Globally, a WHO-led study in The Lancet (2024) estimated that immunization saved 154 million lives over 50 years, 60 percent of them through measles vaccination.",
+     "source_label": "Zhou and colleagues (CDC), “Health and Economic Benefits of Routine Childhood Immunizations,” MMWR, 2024",
+     "source_url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7331a2.htm",
+     "source_published": "1994–2023",
+     "source_accessed": "2026-12-05",
+     "id": "deaths-prevented-by-routine-childhood-vaccination"
+    },
+    {
+     "label": "US adults who say vaccines cause autism",
+     "viz": "radial",
+     "wide": false,
+     "value": "16",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In Gallup’s October 2026 poll, 16 percent of US adults said vaccines cause autism, the highest share since 2015; 46 percent said they do not and 38 percent were unsure.",
+     "detail": "Opinion became more settled in both directions: the share saying vaccines do not cause autism rose from 36 percent in 2024, and the unsure share fell to a new low. Among Republicans, 29 percent said vaccines cause autism, up from 19 percent in 2024, 53 percent were unsure and 18 percent said they do not. Among Democrats, 5 percent said they do and 70 percent said they do not. Gallup’s report notes that in November 2025 HHS Secretary Robert F. Kennedy Jr. directed the CDC to revise its web page on vaccines and autism.",
+     "source_label": "Gallup, Perceived Importance of Childhood Vaccines Edges Up",
+     "source_url": "https://news.gallup.com/poll/717203/perceived-importance-childhood-vaccines-edges.aspx",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-adults-who-say-vaccines-cause"
+    },
+    {
+     "label": "Autism risk in MMR-vaccinated compared with unvaccinated children",
+     "viz": "range",
+     "wide": false,
+     "value": "0.93",
+     "unit": "hazard ratio",
+     "series": [],
+     "range_min": "0.5",
+     "range_max": "1.5",
+     "note": "In a study of 657,461 Danish children, those given MMR were no more likely to be diagnosed with autism; a hazard ratio of 1.0 would mean equal risk.",
+     "detail": "The 95 percent confidence interval ran from 0.85 to 1.02. The children were born from 1999 to 2010 and followed to August 2013, and 6,517 of them were diagnosed with autism. The study found no increased risk in any subgroup, including children with autistic siblings, or in any period after vaccination. It is among the largest of many cohort studies on the question; as an observational study, it compares children whose families chose differently rather than randomly assigned groups. It was funded by the Novo Nordisk Foundation and the Danish Ministry of Health.",
+     "source_label": "Hviid and colleagues, “Measles, Mumps, Rubella Vaccination and Autism,” Annals of Internal Medicine, 2019",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/30831578/",
+     "source_published": "1999–2013",
+     "source_accessed": "2026-12-05",
+     "id": "autism-risk-in-mmr-vaccinated-compared"
+    },
+    {
+     "label": "Kindergarten MMR coverage by state, 2025–26",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "West Virginia",
+       "value": "98.9",
+       "highlight": false
+      },
+      {
+       "label": "Connecticut",
+       "value": "98.6",
+       "highlight": false
+      },
+      {
+       "label": "New York",
+       "value": "97.7",
+       "highlight": false
+      },
+      {
+       "label": "Mississippi",
+       "value": "97.0",
+       "highlight": false
+      },
+      {
+       "label": "California",
+       "value": "95.7",
+       "highlight": false
+      },
+      {
+       "label": "United States",
+       "value": "92.4",
+       "highlight": true
+      },
+      {
+       "label": "Florida",
+       "value": "88.9",
+       "highlight": false
+      },
+      {
+       "label": "Utah",
+       "value": "87.2",
+       "highlight": false
+      },
+      {
+       "label": "Idaho",
+       "value": "75.2",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Two-dose MMR coverage among kindergartners ranged from 98.9 percent in West Virginia to 75.2 percent in Idaho in 2025–26.",
+     "detail": "The top of the list is West Virginia, where a religious exemption the governor ordered was held up in the courts as of September 2026, and the states that allow only medical exemptions (Maine had 98.0 percent), along with Mississippi, which added a religious exemption only in 2023 under a federal court order. Idaho allows religious and personal-belief exemptions and in 2025 passed a Medical Freedom Act restricting medical mandates. The pattern fits the case that strict requirements raise coverage, but states differ in demography, reporting practice and how they count children without records, so the ranking alone does not prove cause. Kansas did not report a 2025–26 estimate.",
+     "source_label": "CDC, Vaccination Coverage and Exemptions among Kindergartners (data.cdc.gov)",
+     "source_url": "https://data.cdc.gov/Vaccinations/Vaccination-Coverage-and-Exemptions-among-Kinderga/ijqb-a7ye",
+     "source_published": "2025–26",
+     "source_accessed": "2026-12-05",
+     "id": "kindergarten-mmr-coverage-by-state-2025"
+    },
+    {
+     "label": "States allowing religious exemptions from school vaccine requirements",
+     "viz": "bar",
+     "wide": false,
+     "value": "45",
+     "unit": "states + DC",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "45 states and DC allow religious exemptions from school vaccine requirements; four allow only medical exemptions.",
+     "detail": "Every state allows medical exemptions. Of the 45, 16 also allow personal or philosophical exemptions, and Minnesota allows only a personal-belief exemption. The four medical-only states, California, Connecticut, Maine and New York, repealed their nonmedical exemptions after outbreaks: California in 2015, New York and Maine in 2019, Connecticut in 2021. West Virginia has no nonmedical exemption in statute; Governor Patrick Morrisey ordered one in January 2025, the state Board of Education told schools to disregard it, and as of September 2026 the dispute was before the state’s Supreme Court of Appeals.",
+     "source_label": "National Conference of State Legislatures, State Non-Medical Exemptions from School Immunization Requirements",
+     "source_url": "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "states-allowing-religious-exemptions-from-school"
+    },
+    {
+     "label": "Reported myocarditis after a second mRNA COVID-19 dose, by group",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "per million",
+     "series": [
+      {
+       "label": "Boys 16–17, Pfizer",
+       "value": "105.9",
+       "highlight": true
+      },
+      {
+       "label": "Boys 12–15, Pfizer",
+       "value": "70.7",
+       "highlight": false
+      },
+      {
+       "label": "Men 18–24, Moderna",
+       "value": "56.3",
+       "highlight": false
+      },
+      {
+       "label": "Men 18–24, Pfizer",
+       "value": "52.4",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Myocarditis was reported after about 106 of every million second Pfizer-BioNTech doses among 16- and 17-year-old boys, the highest rate of any group in 2020–21.",
+     "detail": "Of 1,991 reports to the federal Vaccine Adverse Event Reporting System from December 2020 to August 2021, 1,626 met the case definition, out of 354 million doses given. Rates were far lower in women and older adults. The authors wrote that “This risk should be considered in the context of the benefits of COVID-19 vaccination.” Critics of the agencies say the risk was acknowledged late and advice for young men and children was not narrowed fast enough; defenders say the CDC’s own surveillance detected and published the signal within months. On May 27, 2025, HHS Secretary Robert F. Kennedy Jr. announced that COVID-19 vaccines were no longer recommended for healthy children and healthy pregnant women (PBS NewsHour).",
+     "source_label": "Oster and colleagues (CDC), “Myocarditis Cases Reported After mRNA-Based COVID-19 Vaccination,” JAMA, 2022",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/35076665/",
+     "source_published": "2020–2021",
+     "source_accessed": "2026-12-05",
+     "id": "reported-myocarditis-after-a-second-mrna"
+    },
+    {
+     "label": "Decline in hepatitis B infections among US infants and children",
+     "viz": "bar",
+     "wide": false,
+     "value": "99",
+     "unit": "% decline",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Hepatitis B infections among US infants and children fell about 99 percent after universal infant vaccination began in 1991, according to a 2025 evidence review.",
+     "detail": "The review, by the University of Minnesota’s Vaccine Integrity Project, which supports the birth dose, was written ahead of the advisory committee’s December 2025 vote and draws on CDC data and published studies. It puts infections among infants and young children at about 16,000 a year in the early 1990s and reported perinatal infections at fewer than 20 a year recently. It says about 90 percent of infants infected at birth develop chronic infection and a quarter of those die early of liver disease, that more than 17,000 infants are born each year to women with hepatitis B, and that 18 percent of pregnant women are not tested. On December 5, 2025, the committee voted 8 to 3 to replace the universal birth dose, for infants of mothers who test negative, with individual decision-making; infants of mothers who test positive or of unknown status are still to be vaccinated within 12 hours. The CDC adopted the change on December 16, 2025, and a federal court stayed it in March 2026; that stay, which the government did not appeal, still held as of December 2026.",
+     "source_label": "Vaccine Integrity Project (CIDRAP, University of Minnesota), Universal Hepatitis B Vaccination at Birth",
+     "source_url": "https://www.cidrap.umn.edu/sites/default/files/searchable-download/Universal%20Hepatitis%20B%20Vaccination%20at%20Birth%202Dec2025.pdf",
+     "source_published": "1991–2023",
+     "source_accessed": "2026-12-05",
+     "id": "decline-in-hepatitis-b-infections-among"
+    },
+    {
+     "label": "US adults supporting school vaccine requirements and religious opt-outs",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Requirement, 2019",
+       "value": "71",
+       "highlight": false
+      },
+      {
+       "label": "Requirement, 2025",
+       "value": "52",
+       "highlight": true
+      },
+      {
+       "label": "Religious opt-out, 2019",
+       "value": "20",
+       "highlight": false
+      },
+      {
+       "label": "Religious opt-out, 2025",
+       "value": "39",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Annenberg found support for school vaccine requirements falling from 71 to 52 percent between 2019 and January 2025, and for religious opt-outs rising from 20 to 39; other polls find more support.",
+     "detail": "The requirement question asked about requiring vaccination for public or private school “to protect children who cannot be vaccinated for medical reasons”; strong support fell from 47 to 24 percent. Support for medical opt-outs rose from 36 to 63 percent, and for personal or philosophical ones from 17 to 35 percent. The 2025 sample was small, 538 respondents, with a margin of error of 5.2 points either way, so the direction is clearer than the size. Polls worded differently find more support: 65 percent of adults in an Economist/YouGov poll of August 2026 said K-12 students should be required to be vaccinated, including 87 percent of Democrats and 54 percent of Republicans, and 81 percent of parents in a 2025 KFF/Washington Post survey said public schools should require measles and polio vaccines “with some medical or religious exceptions.”",
+     "source_label": "Annenberg Public Policy Center, University of Pennsylvania",
+     "source_url": "https://www.annenbergpublicpolicycenter.org/most-americans-favor-school-vaccine-requirements-but-support-is-rising-for-opt-out-options/",
+     "source_published": "2019–2025",
+     "source_accessed": "2026-12-05",
+     "id": "us-adults-supporting-school-vaccine-requirements"
+    },
+    {
+     "label": "Workers covered by the blocked federal COVID-19 vaccinate-or-test rule",
+     "viz": "bar",
+     "wide": false,
+     "value": "84",
+     "unit": "million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In January 2022 the Supreme Court blocked a rule requiring 84 million workers to be vaccinated or tested weekly, and upheld one covering about 10 million health care workers.",
+     "detail": "The Court held 6–3 that the Occupational Safety and Health Administration’s workplace-safety power did not reach what it called a broad public health measure, and 5–4 that the health department could require vaccination of staff at facilities funded by Medicare and Medicaid; that rule was withdrawn in 2023. The military’s COVID-19 vaccine requirement, under which more than 8,000 service members were discharged, was rescinded on January 10, 2023, after Congress ordered its repeal. A January 2025 executive order offered reinstatement, and the Pentagon said in July 2026 that more than 230 had rejoined.",
+     "source_label": "Supreme Court of the United States, NFIB v. OSHA and Biden v. Missouri",
+     "source_url": "https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf",
+     "source_published": "2022",
+     "source_accessed": "2026-12-05",
+     "id": "workers-covered-by-the-blocked-federal"
+    },
+    {
+     "label": "Parents who trust each source for vaccine information",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Their pediatrician",
+       "value": "85",
+       "highlight": true
+      },
+      {
+       "label": "CDC",
+       "value": "59",
+       "highlight": false
+      },
+      {
+       "label": "Robert F. Kennedy Jr.",
+       "value": "36",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In mid-2025, 85 percent of US parents trusted their child’s pediatrician at least a fair amount for vaccine information, against 59 percent for the CDC and 36 percent for HHS Secretary Kennedy.",
+     "detail": "The survey of 2,716 parents ran from July 18 to August 4, 2025, and found that 16 percent had ever skipped or delayed at least one childhood vaccine other than flu or COVID-19. In KFF’s September 2026 survey, 48 percent of parents said children are healthier when vaccines are spaced out rather than given several at a visit, a view KFF says the evidence does not support, and 52 percent said there is no strong evidence for it; 69 percent of Republican parents held the first view. Executive Order 14420 calls for childhood immunizations to be given at separate visits “to the maximum extent feasible.”",
+     "source_label": "KFF/Washington Post Survey of Parents",
+     "source_url": "https://www.kff.org/public-opinion/kff-the-washington-post-survey-of-parents/",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "parents-who-trust-each-source-for"
+    },
+    {
+     "label": "Compensated vaccine injury claims per million doses",
+     "viz": "bar",
+     "wide": false,
+     "value": "1.89",
+     "unit": "per million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The federal vaccine injury program found about 1.89 petitions compensable for every million vaccine doses distributed from 2006 to 2024.",
+     "detail": "The no-fault National Vaccine Injury Compensation Program, created by the National Childhood Vaccine Injury Act of 1986, hears most injury claims for covered vaccines in place of lawsuits against manufacturers. It received 28,673 petitions from fiscal 1988 through fiscal 2025. For conditions on its injury table it does not require proof that a vaccine caused the injury, and many awards are settlements without a finding of cause. Those who defend the program cite the low rate as evidence that serious injuries are rare; those who want it changed cite the awards as proof that injuries are real. In KFF’s May 2026 count, a separate program for COVID-19 vaccines had decided 6,827 of 10,981 claims filed and found 95 eligible.",
+     "source_label": "KFF, Federal Vaccine Injury Compensation Programs: Overview and Current Issues",
+     "source_url": "https://www.kff.org/other-health/federal-vaccine-injury-compensation-programs-overview-and-current-issues/",
+     "source_published": "2006–2025",
+     "source_accessed": "2026-12-05",
+     "id": "compensated-vaccine-injury-claims-per-million"
+    },
+    {
+     "label": "US adults confident each childhood vaccine is safe",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Polio",
+       "value": "82",
+       "highlight": false
+      },
+      {
+       "label": "MMR",
+       "value": "81",
+       "highlight": true
+      },
+      {
+       "label": "Hepatitis B",
+       "value": "70",
+       "highlight": false
+      },
+      {
+       "label": "Flu",
+       "value": "65",
+       "highlight": false
+      },
+      {
+       "label": "COVID-19",
+       "value": "48",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In January 2026, 81 percent of US adults were confident the MMR vaccine is safe for children and 82 percent the polio vaccine; 48 percent said so of COVID-19 vaccines.",
+     "detail": "Confident means very or somewhat confident. The partisan gap is small for the oldest vaccines and wide for the newest: on COVID-19 vaccines for children, 79 percent of Democrats, 45 percent of independents and 28 percent of Republicans were confident. Among parents, confidence was 77 percent for polio, 76 percent for MMR and 31 percent for COVID-19. In KFF’s September 2026 survey, 82 percent of adults and 76 percent of parents said the benefits of the MMR vaccine outweigh the risks.",
+     "source_label": "KFF Tracking Poll on Health Information and Trust (January 2026)",
+     "source_url": "https://www.kff.org/health-information-trust/trust-in-cdc-and-views-of-federal-childhood-vaccine-schedule-changes/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-adults-confident-each-childhood-vaccine"
+    },
+    {
+     "label": "Children in a Danish study of aluminum in vaccines and chronic disease",
+     "viz": "bar",
+     "wide": false,
+     "value": "1,224,176",
+     "unit": "children",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "A study of 1.2 million Danish children found no increase in autoimmune, allergic or neurodevelopmental disorders with more aluminum from vaccines by age 2.",
+     "detail": "The study followed children born from 1997 to 2018 for 50 chronic disorders. Per extra milligram of aluminum received by age 2, the hazard ratio was 0.98 for autoimmune disorders (95 percent confidence interval 0.94 to 1.02), 0.99 for atopic or allergic disorders (0.98 to 1.01) and 0.93 for neurodevelopmental disorders including autism (0.90 to 0.97). The authors note that small relative effects, especially for rarer disorders, could not be excluded. In August 2025 HHS Secretary Robert F. Kennedy Jr. called for the paper’s retraction as badly designed; the journal’s editor in chief, Christine Laine, declined, saying his arguments did not invalidate the findings and there was no evidence of misconduct (Scientific American, 2025). Executive Order 14420 directs HHS to develop alternative adjuvants and conduct comparative safety studies.",
+     "source_label": "Andersson and colleagues, “Aluminum-Adsorbed Vaccines and Chronic Diseases in Childhood,” Ann Intern Med, 2025",
+     "source_url": "https://pubmed.ncbi.nlm.nih.gov/40658954/",
+     "source_published": "1997–2018",
+     "source_accessed": "2026-12-05",
+     "id": "children-in-a-danish-study-of"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Why did trust in US health agencies fall?",
+    "kind": "empirical",
+    "why": "Trust in the CDC fell during the pandemic, mostly among Republicans, and fell among Democrats after the 2025 change of leadership. Each side reads the decline as the other’s doing, and what would restore trust depends on which reading is right.",
+    "detail": "Those who blame the agencies’ own conduct note that trust fell while career scientists still ran them. Officials overstated what was known about masks, school closures and the vaccines’ power to stop infection; pressed boosters and mandates on young, healthy people for whom the benefit was small; and dismissed dissenting scientists. Kindergarten coverage was already falling before the new leadership acted, and UNICEF found in 2023 that the perceived importance of childhood vaccines fell during the pandemic in 52 of 55 countries studied, which they read as a reaction to how institutions behaved everywhere, not to one politician. On this view trust returns only when the institutions own their mistakes and change.\n\nThose who blame a partisan campaign note that distrust of public health became part of a political movement’s identity, amplified by social media and by longtime vaccine critics. The falls are sharpest among Republicans: in Gallup’s data the partisan gap on the importance of childhood vaccines more than doubled between 2019 and 2026, and Republicans became more likely to say vaccines cause autism. Since 2025, they add, the agencies themselves have been used to spread doubt, and Democrats’ trust has fallen in turn. Mistakes happen in any emergency; on this view the loss of trust followed a deliberate campaign, and children now pay for it in measles.",
+    "lean_label_a": "Agencies’ conduct",
+    "lean_label_b": "Partisan campaign",
+    "id": "why-did-trust-in-us-health"
+   },
+   {
+    "text": "Has the childhood vaccine schedule been tested enough for safety?",
+    "kind": "empirical",
+    "why": "Each vaccine was licensed on clinical trials and watched for decades, and very large studies have found no link to autism or chronic disease. But few trials used an inert saline placebo, and the full schedule has never been tested against no vaccination.",
+    "detail": "Those who say it has been tested enough point to phased trials before licensure and to monitoring sensitive enough to catch real but rare problems: federal surveillance found a small rise in intussusception after rotavirus vaccination and myocarditis after mRNA vaccines. The Institute of Medicine’s 2013 review concluded that “the available evidence underscores the safety of the federal childhood immunization schedule” and that a randomized trial of vaccinated against unvaccinated children “cannot be safely and efficiently performed.” Once a vaccine protects against a deadly disease, a saline control group would leave children unprotected. Demanding a trial that can never ethically be run, they say, means never accepting an answer.\n\nThose who want new trials say many licensing trials compared a new vaccine with another vaccine or with an aluminum-containing control, and followed children for weeks or months, which can hide harms common to both arms or that appear years later. The same 2013 review said the schedule’s number, timing and combinations “are not well-defined in existing research and should be improved.” A schedule given to nearly every child, often as a condition of school, should meet a higher bar, and they argue that trials of new schedules, or comparisons of vaccinated and unvaccinated children in large health databases, are feasible.",
+    "lean_label_a": "Tested enough",
+    "lean_label_b": "Needs new trials",
+    "id": "has-the-childhood-vaccine-schedule-been"
+   },
+   {
+    "text": "Can vaccines be ruled out as a cause of autism?",
+    "kind": "empirical",
+    "why": "Large studies have found no link, and the 1998 paper behind the scare was retracted in 2010. But autism’s causes are not fully understood, and since late 2025 the CDC’s website has said that denying a link is “not an evidence-based claim.”",
+    "detail": "Those who call it ruled out say this has been tested as hard as anything in epidemiology. Studies of MMR and of aluminum adjuvants in Denmark, and many others elsewhere, found no increased risk, including among siblings of autistic children. The FDA asked manufacturers in 1999 to take thimerosal out of routine childhood vaccines, and diagnoses kept rising. The CDC’s monitoring network attributes the rise in identified autism among eight-year-olds, from 1 in 150 in 2000 to 1 in 31 in 2022, to earlier identification and wider access to services, and genetic studies find autism highly heritable. Calling the question open after twenty-five years of null results, they say, only makes measles more likely.\n\nThose who call it open say most studies examined one vaccine or one ingredient rather than the schedule, compared vaccinated with less-vaccinated children rather than truly unvaccinated ones, and could miss an effect concentrated in a susceptible subgroup. The federal compensation program has paid awards in cases where a vaccine injury was followed by autistic features. A rise that steep has not been explained to many parents’ satisfaction, and the agencies’ categorical assurances made those parents trust them less. Funding the studies to answer the question, they say, is what the evidence permits, and it is what HHS’s assessment of autism’s causes sets out to do.",
+    "lean_label_a": "Ruled out",
+    "lean_label_b": "Still open",
+    "id": "can-vaccines-be-ruled-out-as"
+   },
+   {
+    "text": "Who should have the final say over federal vaccine recommendations?",
+    "kind": "value",
+    "why": "For six decades the CDC director almost always adopted the votes of an outside committee of specialists. In 2025 the HHS secretary replaced the committee, then changed the schedule without it; a federal court found both steps likely unlawful.",
+    "detail": "Those who want an expert committee to decide say recommendations turn on technical evidence, and a standing committee that weighs it in public meetings produces decisions that clinicians, insurers and states can rely on whoever won the last election. Congress built that reliance into insurance and Vaccines for Children law. When one appointee can rewrite the schedule, every recommendation becomes a partisan fact, and the result, they say, is not more accountability but two rival schedules and no trusted national voice on vaccines.\n\nThose who want elected government to decide say advisory committees are not neutral. The old committee was drawn from a narrow professional network, its recommendations almost never went backward, and it backed COVID-19 boosters for young people over objections from some of its own experts. Recommendations that shape what nearly every child receives, and that states turn into school requirements, are choices about risk and liberty as much as technical judgments, and such choices belong to officials who answer to voters.\n\nAll three committee meetings scheduled for 2026 were canceled because of the litigation, according to the CDC.",
+    "lean_label_a": "Expert committee",
+    "lean_label_b": "Elected leaders",
+    "id": "who-should-have-the-final-say"
+   },
+   {
+    "text": "Would a shorter, Denmark-style schedule harm American children?",
+    "kind": "empirical",
+    "why": "The administration cites Denmark, which vaccinates against fewer diseases and has excellent child health. Critics answer that Denmark has universal health care and prenatal screening, and that the dropped vaccines prevent harms counted every year.",
+    "detail": "Those who expect harm say the vaccines moved off the routine list were added because of American data. Hepatitis B vaccination was made universal for infants in 1991 after vaccinating only those at risk failed to reach infected mothers, and prenatal screening still misses many women. Influenza killed 280 children in the 2024–25 season, and 89 percent of those eligible for vaccination whose status was known were not fully vaccinated (CDC, 2025). Denmark can rely on near-universal prenatal care in a single health system; the United States, with millions uninsured or underinsured, cannot. And “shared clinical decision-making” lowers uptake in practice, because a vaccine that is not routine is not offered by default.\n\nThose who say it is safe to trim note that Denmark, Sweden and Norway cover fewer diseases and still have excellent child health, and that HHS found the US schedule longer than any peer country’s, with more than twice as many doses as some European ones. The vaccines moved to shared decision-making stay on the market and in insurance coverage, so children at higher risk can still get them. A short, firm list, they add, keeps doubts about newer vaccines from dragging down measles, polio and whooping cough.",
+    "lean_label_a": "Causes harm",
+    "lean_label_b": "Safe to trim",
+    "id": "would-a-shorter-denmark-style-schedule"
+   },
+   {
+    "text": "Do vaccine mandates protect communities or erode trust?",
+    "kind": "empirical",
+    "why": "Coverage is highest where school requirements are strictest, and COVID-19 certificates raised uptake where it lagged. But the backlash against pandemic mandates reached childhood requirements, and whether compulsion costs more trust than it buys is disputed.",
+    "detail": "Those who say mandates protect point to coverage. The states that allow only medical exemptions sit near the top of kindergarten MMR coverage, and when California ended personal-belief exemptions in 2015, coverage rose within two years. Across 29 European countries, measles vaccine coverage was 3.71 points higher where vaccination was mandatory (Vaz and colleagues, Pediatrics, 2020), and a 2024 review of COVID-19 mandates and passports by Fayaz-Farkhad and Jung found “little evidence that these policies backfire” across whole populations. Measles returns where exemptions cluster, and trust alone, they say, does not keep 95 percent of a community vaccinated.\n\nThose who say mandates backfire argue that compulsion turns a health decision into a political one. After the COVID-19 workplace, military and venue mandates, support for school requirements fell and exemptions climbed, and Bardosh and colleagues warned in BMJ Global Health in 2022 that mandates may have “detrimental long-term impacts on trust in government and scientific institutions.” Most EU and EEA countries mandate no childhood vaccines, the Nordic countries among them, and reach high coverage anyway. Compulsion buys compliance from the persuadable, who would mostly vaccinate anyway, and hardens the resistant, at a cost to every future campaign.",
+    "lean_label_a": "Mandates protect",
+    "lean_label_b": "Mandates backfire",
+    "id": "do-vaccine-mandates-protect-communities-or"
+   },
+   {
+    "text": "Should parents be able to opt out of school vaccine requirements for religious or conscience reasons?",
+    "kind": "value",
+    "why": "It sets two things most people value against each other: a family’s freedom to raise its children by its own religious or moral lights, and every child’s safety at school, including children who cannot be vaccinated.",
+    "detail": "Those who would protect conscience hold that freedom of conscience is among the first liberties, and that making parents choose between their faith and their child’s schooling is the coercion religious liberty exists to prevent. Objectors are few, most states kept religious exemptions for decades alongside high coverage, and an exemption keeps a family in the school and in touch with the health system rather than driving it out of both. When an outbreak comes, officials can keep unvaccinated children home for its duration without abolishing the exemption.\n\nThose who would protect classmates hold that a requirement shields children who cannot be vaccinated because of cancer treatment, immune disorders or age. Exemptions cluster, so a modest state average can hide schools far past the point where measles spreads. Few religions forbid vaccination, and many exemptions labeled religious are personal objections. A parent’s liberty ends where it endangers other people’s children.\n\nThe courts are weighing whether the Constitution requires such exemptions. After the Supreme Court’s 2025 decision in Mahmoud v. Taylor on parents’ religious rights in school, federal appeals courts upheld requirements without religious exemptions in West Virginia (April 2026) and New York (June 2026), and on September 8, 2026, the Court refused emergency relief to a New York family.",
+    "lean_label_a": "Protect conscience",
+    "lean_label_b": "Protect classmates",
+    "id": "should-parents-be-able-to-opt"
+   },
+   {
+    "text": "Should vaccine makers keep their shield from injury lawsuits?",
+    "kind": "value",
+    "why": "A 1986 law moved most injury claims for childhood vaccines into a no-fault federal program after lawsuits drove makers away. It has paid $4.89 billion on 12,409 awards since 1989: proof the system works to one side, harm makers should bear to the other.",
+    "detail": "Those who would keep the shield recall that before 1986, lawsuits over the whooping cough vaccine drove manufacturers out of the US market and threatened shortages; in Bruesewitz v. Wyeth (2011) the Supreme Court quoted the remaining maker’s estimate that its potential liability exceeded its annual sales by a factor of 200. The program pays families faster and with a lower burden of proof than a lawsuit, compensating listed injuries without proof of negligence. Restoring ordinary liability, they say, would mean fewer manufacturers, higher prices and slower development of products that save far more lives than they harm.\n\nThose who would restore liability say every other medical product carries the discipline of lawsuits, and that discipline is what pushes companies to run long safety trials. Vaccine makers alone sell a product recommended for nearly every child, often required for school, and shielded from design-defect suits, as Bruesewitz confirmed. The program is slow and adversarial, and its table of compensable injuries has grown little. A shield that rescued a failing market in 1986, they argue, now protects the profits of a market worth tens of billions of dollars.",
+    "lean_label_a": "Keep the shield",
+    "lean_label_b": "Restore liability",
+    "id": "should-vaccine-makers-keep-their-shield"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Restore the expert advisory system and the full schedule",
+    "color_key": "green",
+    "steelman": "Every vaccine on the childhood schedule earned its place through open review by specialists who answer to the evidence. Restore that process, and keep the protections until it returns.",
+    "detail": "The schedule is one of the most carefully built things in medicine. Each vaccine was added after public review of trial data, disease burden and safety, and the whole has been checked for decades by surveillance that catches rare harms and by studies covering millions of children. Its record is written in what disappeared: measles was eliminated in 2000, and hepatitis B in newborns all but vanished. Since 2025 that system has been taken apart by fiat: the committee was fired and replaced with members a federal court found likely lacked the balance the law requires, the schedule was cut without it, and the CDC’s website was rewritten to cast doubt on settled findings about autism. As Michael Osterholm of the University of Minnesota put it, “Until that system is restored, however, the medical and scientific communities have a responsibility to act.” Pediatricians, states and insurers are doing that.\n\nMistakes were made in an unprecedented pandemic, and some advice for young people could have been narrowed sooner, but the system caught and published the myocarditis signal within months. The COVID-19 response was not the childhood schedule, and the remedy for overreach is better process, not removing protection from newborns or reopening the autism question by decree. Trust in the CDC fell further after the changes, including among the people they were meant to win back. Most of us want the committee and its procedures restored as they were; some want Congress to write its independence into law. On compulsion, the American Academy of Pediatrics wants only medical exemptions from school requirements, while others among us would leave exemption law alone.",
+    "proponents": "American Academy of Pediatrics; American Medical Association; Michael Osterholm; West Coast Health Alliance; Northeast Public Health Collaborative; Governors Public Health Alliance",
+    "id": "restore-the-expert-advisory-system-and"
+   },
+   {
+    "name": "Shorten the routine schedule and put parents’ choice first",
+    "color_key": "blue",
+    "steelman": "America recommended more childhood vaccines than any peer nation and called every one essential. A focused list, honest about trade-offs, with parents deciding, is how trust comes back.",
+    "detail": "The US schedule grew one addition at a time, through a committee that almost never asked whether anything should come off. Peer countries such as Denmark protect children well with a shorter list and keep coverage high through public trust and education rather than school mandates. Several of the vaccines moved off the routine list protect healthy children against diseases that are rare or mild for them, or can be aimed at those at risk: newborns of mothers who test positive for hepatitis B, children with medical conditions who face severe flu or COVID-19. Every vaccine remains available and covered, and parents who want one can have it after a conversation with their doctor. What changed is the default. In the words of Executive Order 14420, “Federal programs and funding should support maximal parental choice over childhood vaccines.” Trust collapsed because officials claimed certainties they did not have and treated questions as disloyalty.\n\nMeasles comes from falling MMR coverage, and MMR stays on the routine list. Coverage began falling in 2020 under the old committee, and the chain of transmission that cost the country its elimination status began in January 2025, before any schedule change. Within the camp, the administration keeps 11 diseases on the routine list, while Florida Surgeon General Joseph Ladapo, whose department took a proposal to drop four vaccines from the state’s school requirements to a public hearing in October 2026, has said he wants every vaccine mandate ended. Some of us, Robert F. Kennedy Jr. among them, also want autism and aluminum adjuvants studied anew; others regard those questions as settled and want only a shorter, firmer list.",
+    "proponents": "The White House; Robert F. Kennedy Jr.; Marty Makary; Joseph Ladapo; Patrick Morrisey",
+    "id": "shorten-the-routine-schedule-and-put"
+   },
+   {
+    "name": "Keep the vaccines and rebuild trust without compulsion",
+    "color_key": "amber",
+    "steelman": "The vaccines are among medicine’s great achievements; trust was lost by how public health used its power. Win it back with candor and persuasion, not with mandates or with cuts.",
+    "detail": "The evidence for the routine childhood vaccines is strong. The collapse in trust came from how public health behaved when it had power: overstating what the COVID-19 vaccines would do against infection and transmission, revising those claims without admitting error, dismissing natural immunity, sidelining dissenting scientists, and pressing mandates on workers, soldiers and students for whom the benefit was small. People who were coerced, or who watched neighbors lose their jobs, drew conclusions about every vaccine, which is why the backlash reached measles and polio. The House coronavirus subcommittee’s majority found in 2024 both that Operation Warp Speed “was highly successful and helped save millions of lives” and that “Vaccine mandates were not supported by science and caused more harm than good.”\n\nRestoring the old institutions unchanged will not bring those people back, and neither will cutting the schedule. What will is a public accounting of the pandemic, honesty about uncertainty, recommendations argued in the open, and persuasion by the pediatricians parents already trust. Coverage is falling under the existing requirements because compulsion has lost public consent, and rebuilding that consent is the only durable route back to 95 percent; in an outbreak, unvaccinated children can still be kept out of affected schools. Some of us apply this mainly to adult COVID-19 mandates and accept long-standing school requirements with religious exemptions; others favor a voluntary system on the Nordic model. We are split on the federal changes of 2025 and 2026: some welcome the narrower COVID-19 advice, others oppose ending the universal hepatitis B birth dose.",
+    "proponents": "House coronavirus subcommittee’s Republican majority; Kevin Bardosh; Roger Bate; Nuffield Council on Bioethics",
+    "id": "keep-the-vaccines-and-rebuild-trust"
+   },
+   {
+    "name": "Require placebo-controlled trials and end the liability shield",
+    "color_key": "rust",
+    "steelman": "Other medicines for healthy people face true placebo trials, and their makers answer for harm. Childhood vaccines should meet the same standard before any child is required to take them.",
+    "detail": "Childhood vaccines, given to nearly every child and required for school, were mostly licensed against other vaccines or aluminum-containing controls, with safety follow-up of weeks or months. The 1986 Act took away manufacturers’ liability for injuries, and with it the commercial reason to run long, expensive trials; the schedule then grew to dozens of doses with no study of the whole. As the lawyer Aaron Siri told a Senate subcommittee in 2025, “virtually every routine childhood vaccine recommended by the CDC was licensed without a placebo control.” Observational studies run or funded by the agencies that recommend the vaccines cannot settle the question, because they compare families who differ in other ways and are designed by people with a stake in the answer. And parents who report an injury are sent to a special court where the manufacturer is never a defendant.\n\nThe economist Catherine Pakaluk’s 2025 Heritage Foundation report would “Return to holding vaccine manufacturers potentially liable for damage and death by repealing the 1986 act” and require “randomized controlled trials, double-blind, long-term.” To those who call placebo trials of existing vaccines unethical: that assumes what the trials are meant to test. New vaccines can be tested against saline from the start, and the schedule can be studied by comparing schedules or by following children whose parents have already declined, in health databases the agencies have not opened. Some of us would keep vaccines available but out of recommendations and school requirements until new trials are done; some hold that vaccines drive the rise in chronic illness and autism, others only that the evidence is too weak to say; and some would expand the compensation program rather than replace it with lawsuits.",
+    "proponents": "Informed Consent Action Network; Catherine Pakaluk; Aaron Siri; Children’s Health Defense",
+    "id": "require-placebo-controlled-trials-and-end"
+   }
+  ],
+  "crux": {
+   "lead": "Is the public’s lost trust in health agencies a failure to persuade, or a verdict they earned?",
+   "lead_highlight": "a failure to persuade, or a verdict they earned",
+   "subtitle": "Every camp wants children protected from serious disease and a public that believes its health agencies. They split over whether the evidence behind long-standing recommendations deserves that belief, and so over whether the old system should be restored or rebuilt.",
+   "empirical": "Much of this can be tested. Large health databases, trials of new vaccines against inert placebos and comparisons of schedules can show whether rare or long-term harms were missed. Where neighboring states follow different schedules and exemption rules, coverage, outbreaks and trust can be compared within a few years.",
+   "values": "No data settles how much uncertainty is acceptable for a product given to nearly every healthy child, or who carries the burden of proof: those who recommend a vaccine or those who question it. Nor does it settle whether experts shielded from elections or officials who answer to voters should decide, or when a parent’s choice should yield to protecting other children."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "See which vaccine schedule your state follows",
+    "description": "Immunize.org maps each state’s immunization recommendations and the multistate alliances, showing whether a state follows the federal schedule, the pediatricians’ or its own.",
+    "url": "https://www.immunize.org/official-guidance/state-policies/state-vaccine-recommendations/",
+    "for_position": null,
+    "id": "see-which-vaccine-schedule-your-state"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Check your state’s school vaccine exemption law",
+    "description": "The National Conference of State Legislatures’ table of which states allow religious, personal-belief or only medical exemptions from school vaccine requirements, with statute citations.",
+    "url": "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+    "for_position": null,
+    "id": "check-your-state-s-school-vaccine"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the AAP’s childhood immunization schedule",
+    "description": "The American Academy of Pediatrics’ parent guide to its 2026 schedule, which most states that left federal guidance follow, with answers to common safety questions.",
+    "url": "https://www.healthychildren.org/English/safety-prevention/immunizations/Pages/Recommended-Immunization-Schedules.aspx",
+    "for_position": "Restore the expert advisory system and the full schedule",
+    "id": "read-the-aap-s-childhood-immunization"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the executive order on childhood vaccines",
+    "description": "The text of Executive Order 14420 (August 10, 2026), which sets out the administration’s shorter schedule, single-disease MMR shots and a policy of maximal parental choice.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-14/pdf/2026-16730.pdf",
+    "for_position": "Shorten the routine schedule and put parents’ choice first",
+    "id": "read-the-executive-order-on-childhood"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the House COVID-19 subcommittee’s findings",
+    "description": "The majority’s December 2024 final report for the House Select Subcommittee on the Coronavirus Pandemic, which credits the vaccine program with saving lives and faults the mandates that followed.",
+    "url": "https://oversight.house.gov/release/final-report-covid-select-concludes-2-year-investigation-issues-500-page-final-report-on-lessons-learned-and-the-path-forward/",
+    "for_position": "Keep the vaccines and rebuild trust without compulsion",
+    "id": "read-the-house-covid-19-subcommittee"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the push for placebo-controlled vaccine trials",
+    "description": "The Informed Consent Action Network campaigns and litigates for placebo-controlled trials, informed consent and an expanded vaccine injury table, and accepts donations.",
+    "url": "https://icandecide.org/",
+    "for_position": "Require placebo-controlled trials and end the liability shield",
+    "id": "support-the-push-for-placebo-controlled"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow how trust in vaccines and health agencies is changing",
+    "description": "KFF’s Health Information and Trust polling tracks trust in the CDC, doctors and other sources, confidence in specific vaccines and belief in common vaccine claims, updated with each survey.",
+    "url": "https://www.kff.org/public-opinion/kff-polling-on-health-information-and-trust/",
+    "for_position": null,
+    "id": "follow-how-trust-in-vaccines-and"
+   },
+   {
+    "kind": "policy",
+    "title": "Ask your senators to protect the vaccine advisory committee",
+    "description": "S.2483 would let members of the CDC’s vaccine advisory committee be removed only for cause and reinstate those removed in June 2025. Follow the bill and contact your senators.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2483",
+    "for_position": "Restore the expert advisory system and the full schedule",
+    "id": "ask-your-senators-to-protect-the"
+   },
+   {
+    "kind": "local",
+    "title": "Find a vaccine near you",
+    "description": "Vaccines.gov, run by the CDC, finds pharmacies and clinics offering vaccines near a ZIP code, whatever your view of the schedule.",
+    "url": "https://www.vaccines.gov/",
+    "for_position": null,
+    "id": "find-a-vaccine-near-you"
+   },
+   {
+    "kind": "local",
+    "title": "Report a reaction after vaccination",
+    "description": "Anyone, including parents and patients, can file a report with the Vaccine Adverse Event Reporting System, the federal early-warning system for possible vaccine side effects.",
+    "url": "https://vaers.hhs.gov/reportevent.html",
+    "for_position": null,
+    "id": "report-a-reaction-after-vaccination"
+   }
+  ]
+ }
 }

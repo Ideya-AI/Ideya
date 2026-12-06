@@ -1,12 +1,14 @@
 {
  "slug": "permitting-abundance",
  "title": "Why Can’t We Build?",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-06T00:23:45+00:00",
+ "published_at": "2026-12-06T02:09:30.292765+00:00",
  "reviewed_at": [],
  "scope": "Whether environmental review, permitting and local vetoes should be cut back so housing, power lines, transit and clean energy get built faster.",
  "primary_category": "economy",
+ "icon": "blueprint",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact landscape scene grouped in the center with wide white margins, nothing touching the edges: a large blueprint plan sheet partly unrolled from its roll as the dominant focal mass in the foreground, standing tilted upright, filled, its face showing only a simple plan drawing of a bridge and a few grid lines, no lettering; behind it a broad gently curved hill cut by a calm river; a medium plain hard hat resting on the top roll of the blueprint, overlapping it; a dashed planned line crosses the river and runs across the whole frame from left to right, marked by a few small survey stakes with tied flags; two small rounded trees and a few reeds at the river bank at the smallest scale\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #b48f2c, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: bulldozers, excavators, felled trees or stumps, bulldozed or scarred land, red tape, tangled tape, chains, stop signs, padlocks, barriers, piles of paperwork, rubber stamps, construction cranes, house keys, cooling towers, transmission pylons, data centers, protest signs, people, hands",
  "categories": [
   "climate-energy",
   "governance"
@@ -17,5 +19,643 @@
   "nuclear-energy",
   "net-zero-pace",
   "ai-data-centers"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Big US projects need reviews, permits and often local consent. The central argument is whether those steps are what holds building back, and at what cost.",
+   "scope_covered": "Environmental review, permits, the lawsuits brought under them, and local land-use control over homes, power lines, energy and transit, mainly in the US.",
+   "scope_excluded": "Whether housing is unaffordable and why, which power sources to build, how fast to cut emissions, and whether to build AI data centers.",
+   "why_now": "On December 3, 2026 President Trump signed the Bipartisan American Affordability and Jobs Act, an overhaul of federal permitting meant to speed energy and infrastructure projects. The oil industry and clean power groups backed it; the Sierra Club and the National Congress of American Indians opposed it.",
+   "why_now_source_label": "CNBC",
+   "why_now_source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "Median time to finish a federal environmental impact statement",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "years",
+     "series": [
+      {
+       "label": "2019",
+       "value": "3.6",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "3.0",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "2.5",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "2.8",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "2.5",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "2.2",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The median full federal review finished in 2024 took 2.2 years, down from 3.6 in 2019. CEQ’s 2020 report, measuring to the final decision, put the 2010–2018 average at 4.5 years.",
+     "detail": "An environmental impact statement is the most demanding review under the National Environmental Policy Act (NEPA), required for federal actions expected to have significant effects. CEQ’s 2025 report covers 1,903 statements finalized from 2010 to 2024: the median ran 3.2 years for 2010 to 2018 and 2.8 years for 2019 to 2024, and about 41 percent of those finished in 2024 took two years or less, against 24 percent in 2019. The yardstick matters. The 2020 report measured to the record of decision rather than the final statement, found a median of 3.5 years and one review in four running past six years, and its average is the figure the White House cited when the 2026 law was signed. The 2025 report prefers the median because a few very long reviews pull the average up, and notes that agencies then took a median 2.8 months to issue a decision. Since 2023 the law has set a two-year deadline for a statement. None of these numbers count the time before a review starts or the building after it.",
+     "source_label": "Council on Environmental Quality, Environmental Impact Statement Timelines (2010–2024)",
+     "source_url": "https://nepa.gov/sites/default/files/documents/CEQ_EIS_Timeline_Report_2025-1-13.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "median-time-to-finish-a-federal"
+    },
+    {
+     "label": "Federal environmental reviews that are full impact statements",
+     "viz": "radial",
+     "wide": false,
+     "value": "~1",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "CEQ estimates that about 1 percent of federal environmental reviews are full impact statements; the rest are shorter assessments or categorical exclusions.",
+     "detail": "NEPA has three tiers. A categorical exclusion covers classes of action an agency has decided rarely have significant effects and needs little or no paperwork. An environmental assessment is a shorter study that ends either in a finding of no significant impact or a decision to write a full statement. The impact statement is the full study. No government-wide count exists, and CEQ says there is no comprehensive data on how long assessments and exclusions take, though it cites Department of Transportation data showing that assessments started and finished from 2021 to 2023 averaged 9.6 months. Both sides use the 1 percent figure. Defenders of NEPA say it shows the law slows only a sliver of federal actions. Reformers answer that the sliver is where the large projects are: transmission lines, mines, pipelines, highways and big solar and wind farms on federal land, which nearly always need the full statement and draw most of the lawsuits.",
+     "source_label": "Council on Environmental Quality, Environmental Impact Statement Timelines (2010–2024)",
+     "source_url": "https://nepa.gov/sites/default/files/documents/CEQ_EIS_Timeline_Report_2025-1-13.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "federal-environmental-reviews-that-are-full"
+    },
+    {
+     "label": "Residential land where apartments are allowed by right",
+     "viz": "radial",
+     "wide": false,
+     "value": "12",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Where the National Zoning Atlas has mapped, apartments can be built by right on about 12 percent of residential land, single-family homes on about 95 percent.",
+     "detail": "“By right” means without a public hearing or discretionary approval: a project that meets the written rules gets its permit. Everywhere else an apartment building needs a rezoning, variance or special permit, which means a hearing at which neighbors can object and officials can say no. As of April 2026 the atlas had analyzed about 1.37 billion acres, which the authors describe as over 60 percent of US land, in 16 completed states plus dozens of metro areas, home to 174 million people. Those who favor upzoning read the gap as the clearest measure of the local veto over housing. Those who favor local control read it as communities choosing the form of their neighborhoods, and note that what zoning allows is not the same as what would be built.",
+     "source_label": "New America (National Zoning Atlas), Where Is Multi-Family Housing Actually Allowed?",
+     "source_url": "https://www.newamerica.org/insights/where-is-multi-family-housing-actually-allowed/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "residential-land-where-apartments-are-allowed"
+    },
+    {
+     "label": "Large energy and transport projects sued before construction",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Pipelines",
+       "value": "50",
+       "highlight": false
+      },
+      {
+       "label": "Wind",
+       "value": "38",
+       "highlight": false
+      },
+      {
+       "label": "Transmission",
+       "value": "31",
+       "highlight": false
+      },
+      {
+       "label": "All projects",
+       "value": "28",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of the 355 largest US energy and transport projects with a full review from 2010 to 2018, 28 percent were sued before construction.",
+     "detail": "Michael Bennon and Devon Wilson found that 89 percent of the lawsuits included a NEPA claim. Energy projects, mostly privately financed, saw shorter reviews but more litigation and cancellation; publicly financed transport projects saw less litigation but very long reviews, and light rail was litigated at nearly twice the rate of new highways. Solar, not charted because the study gives no exact share, had the highest rate of the major sectors at nearly two-thirds; Resources for the Future, restating the same study, puts it at 64 percent. The picture looks different across all federal decisions: a 2020 review of 1,499 court cases by John Ruple and Kayla Race found that about one NEPA decision in 450 is litigated each year, because most decisions are small categorical exclusions (summarized by the Environmental Law Institute, 2021). Both numbers are accurate; they describe different sets of projects. Agencies usually win: in Resources for the Future’s study of solar and wind projects reviewed from 2009 to 2023, defendants prevailed in 18 of 22 cases over the 12 challenged solar projects and in nine of 11 federal wind cases, though challenges helped end a few projects.",
+     "source_label": "Bennon and Wilson, Stanford Freeman Spogli Institute, Environmental Litigation on Large Energy and Transport Projects",
+     "source_url": "https://fsi.stanford.edu/node/34917",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "large-energy-and-transport-projects-sued"
+    },
+    {
+     "label": "US counties and towns with severe limits on wind or solar",
+     "viz": "bar",
+     "wide": false,
+     "value": "459",
+     "unit": "localities",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "At least 459 US counties and towns in 44 states had severe restrictions on wind or solar projects by the end of 2024, up from 395 a year earlier.",
+     "detail": "Restrictions include outright bans, moratoria, very large setbacks and caps on acreage. The same edition counted 498 contested renewable projects in 49 states and 20 significant state-level restrictions in 16 states, and says it does not claim to be exhaustive. Its September 2026 edition, as reported by pv magazine, counted 865 local restrictions and 567 contested projects, at least 227 of them canceled, and noted that 30 of Ohio’s 88 counties have enacted development bans. Federal permitting law does not reach these local rules. The Sabin Center supports renewable deployment and runs a legal defense initiative for renewable projects; residents who back the restrictions describe them as protecting farmland, views and property values.",
+     "source_label": "Sabin Center for Climate Change Law, Opposition to Renewable Energy Facilities in the United States",
+     "source_url": "https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-june-2025-edition",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "us-counties-and-towns-with-severe"
+    },
+    {
+     "label": "Wait from grid connection request to operation",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "months",
+     "series": [
+      {
+       "label": "2008",
+       "value": "22",
+       "highlight": false
+      },
+      {
+       "label": "2015",
+       "value": "36",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "61",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The median power project that came online in 2025 took 61 months from asking to connect to the grid to running, against 22 months for one finished in 2008.",
+     "detail": "Before a power plant or battery can sell electricity, the grid operator or utility must study whether the transmission system can carry its power and what upgrades it needs. This is not environmental review: grid operators run it under rules set by the Federal Energy Regulatory Commission (FERC), and both sides of the permitting debate point to it. Berkeley Lab had a valid in-service date for only 73 percent of operating projects. The wait rises with size: the median project under 5 megawatts came online in 20 months, the median of 200 megawatts or more in 59. The lab attributes recent withdrawals to process reforms, market conditions, transmission constraints and permitting barriers, among other factors. FERC’s Order 2023 required interconnection reforms, and the 2026 law requires transmission providers to speed the process further.",
+     "source_label": "Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition",
+     "source_url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "wait-from-grid-connection-request-to"
+    },
+    {
+     "label": "New high-voltage transmission lines built per year",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "miles/yr",
+     "series": [
+      {
+       "label": "2010–14 average",
+       "value": "1,781",
+       "highlight": false
+      },
+      {
+       "label": "2015–19 average",
+       "value": "942",
+       "highlight": false
+      },
+      {
+       "label": "2020–24 average",
+       "value": "536",
+       "highlight": true
+      },
+      {
+       "label": "Estimated need",
+       "value": "5,000",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The US added an average of 536 miles a year of lines at 345 kilovolts or more from 2020 to 2024, against 1,781 in 2010–2014; the report’s authors estimate about 5,000 are needed.",
+     "detail": "Long high-voltage lines carry power from windy and sunny regions, and from new plants of any kind, to cities. They cross many jurisdictions, each able to say no. Nearly 4,000 miles were completed in 2013 alone. The report first counted only 322 miles in 2024; FERC’s revised data, published in July 2025, raised that to 888. The 5,000-mile figure is the authors’ reading of the Department of Energy’s 2024 National Transmission Planning Study, a need under a particular scenario rather than a measured shortfall. Interstate gas pipelines, which by the report’s count averaged 534 miles a year over the past five years, are sited under the Natural Gas Act, which lets FERC approve them and grant eminent domain; transmission had no comparable federal siting power until the 2026 law gave FERC a backstop. Americans for a Clean Energy Grid is an advocacy coalition for transmission expansion.",
+     "source_label": "Americans for a Clean Energy Grid and Grid Strategies, Fewer New Miles",
+     "source_url": "https://gridstrategiesllc.com/wp-content/uploads/ACEG_Grid-Strategies_Fewer-New-Miles-2025_vF.pdf",
+     "source_published": "2010–2024",
+     "source_accessed": "2026-12-05",
+     "id": "new-high-voltage-transmission-lines-built"
+    },
+    {
+     "label": "Solar capacity that went through federal environmental review",
+     "viz": "radial",
+     "wide": false,
+     "value": "10",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 10 percent of the utility-scale solar capacity and 3.7 percent of the onshore wind capacity the US added from 2010 to 2023 went through a federal environmental review.",
+     "detail": "Most US wind and solar is built on private land and needs no federal permit, so it never triggers NEPA; it faces state siting, local zoning and grid connection instead. Where federal review did apply, Resources for the Future found that solar impact statements on federal and tribal land averaged 27 months from notice to decision and wind statements 45 months, against a CEQ all-project average of 54 months, and that 11 of 24 solar projects and six of 14 wind projects took more than four years after the decision to begin operating. The authors conclude that NEPA review is just one of many factors affecting timelines. Those who favor reform answer that the share is low partly because developers avoid federal land to escape review, and that future transmission, offshore wind and geothermal run through federal permits.",
+     "source_label": "Resources for the Future, How Long Does It Take? NEPA Timelines and Outcomes for Clean Energy Projects",
+     "source_url": "https://www.rff.org/publications/reports/how-long-does-it-take-national-environmental-policy-act-timelines-and-outcomes-for-clean-energy-projects/",
+     "source_published": "2010–2023",
+     "source_accessed": "2026-12-05",
+     "id": "solar-capacity-that-went-through-federal"
+    },
+    {
+     "label": "Power capacity waiting to connect to the grid",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "GW",
+     "series": [
+      {
+       "label": "Queued, end of 2025",
+       "value": "2,061",
+       "highlight": true
+      },
+      {
+       "label": "Installed US fleet",
+       "value": "1,374",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "At the end of 2025 about 2,061 gigawatts of proposed power plants and batteries were waiting to connect to the grid, more than the 1,374 gigawatts the US has installed.",
+     "detail": "The queue held 1,312 gigawatts of generation and 749 of storage across 8,244 active requests. Active capacity fell 10 percent in 2025 as over 750 gigawatts withdrew and about 600 arrived. Solar, at 773 gigawatts, remained the largest category, but queued solar, storage and wind each fell by 16 to 19 percent while natural gas rose 86 percent to 253 gigawatts. Many queued projects are speculative and will never be built, so the queue overstates the real pipeline. Those who say permitting is not the main bottleneck point to it for that reason; those who favor reform say it shows the system cannot sort good projects from bad quickly enough.",
+     "source_label": "Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition",
+     "source_url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "power-capacity-waiting-to-connect-to"
+    },
+    {
+     "label": "Grid connection requests that end up built",
+     "viz": "radial",
+     "wide": false,
+     "value": "19",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 19 percent of power projects that asked to connect to the grid from 2000 to 2020 were running by the end of 2025, 13 percent measured by capacity.",
+     "detail": "Projects drop out for many reasons: they fail to find buyers or financing, the grid upgrades assigned to them cost too much, local governments refuse land-use permits, or developers file several speculative requests for each site they intend to build. The completion rate does not separate these causes. Federal environmental review is one of several gates a power project must pass, alongside grid studies, state siting, local zoning and financing, and this figure covers all of them together.",
+     "source_label": "Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition",
+     "source_url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "source_published": "2000–2025",
+     "source_accessed": "2026-12-05",
+     "id": "grid-connection-requests-that-end-up"
+    },
+    {
+     "label": "Wind and solar on public land stalled after Interior’s 2025 order",
+     "viz": "bar",
+     "wide": false,
+     "value": "22+",
+     "unit": "GW",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Canary Media estimated from industry data that over 22 gigawatts of wind and solar planned for federal land were canceled or stalled within six months of a July 2025 Interior order.",
+     "detail": "The order required the Interior Secretary’s personal sign-off on wind and solar approvals, from leases and rights of way to construction plans. Solar made up 18 gigawatts of the total, and Canary Media reported that the Bureau of Land Management had advanced permits for one renewable project since July 2025, the 700-megawatt Libra Solar facility in Nevada. On April 21, 2026, Chief Judge Denise Casper of the federal district court in Massachusetts preliminarily enjoined the sign-off requirement in a suit brought by wind and solar developers (CT Mirror). Those who favor clean energy reform say the episode shows that discretion in the permitting system can be turned against any technology; the Interior Department has said the reviews strengthen accountability and prevent misuse of taxpayer-funded resources. The figure is a news outlet’s compilation from Wood Mackenzie data, not an official count.",
+     "source_label": "Canary Media, citing Wood Mackenzie and the Bureau of Land Management",
+     "source_url": "https://www.canarymedia.com/articles/clean-energy/22gw-renewables-under-trump-blockade",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "wind-and-solar-on-public-land"
+    },
+    {
+     "label": "House vote on the 2026 federal permitting law",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "votes",
+     "series": [
+      {
+       "label": "Yes, all",
+       "value": "249",
+       "highlight": true
+      },
+      {
+       "label": "No, all",
+       "value": "176",
+       "highlight": false
+      },
+      {
+       "label": "Democrats yes",
+       "value": "46",
+       "highlight": false
+      },
+      {
+       "label": "Republicans no",
+       "value": "11",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The House passed the law 249 to 176 on December 1, 2026, with 46 Democrats for, 165 against and 11 Republicans against; the Senate had passed it 62 to 33.",
+     "detail": "In the Senate vote on November 19, 2026, 15 Democrats and independents joined Republicans in favor and two Republicans voted no (ENR). Its sponsors were Senators Mike Lee, Shelley Moore Capito, Martin Heinrich and Sheldon Whitehouse, and it built on the SPEED Act, which the House had passed 221 to 196 on December 18, 2025. House Democratic leadership voted no, saying the bill guts NEPA, undermines tribal sovereignty and eliminates judicial review, while Senator Chuck Schumer backed it. The split ran through the Democratic Party rather than between the parties.",
+     "source_label": "CBS News, House passes permitting reform bill that divided Democrats",
+     "source_url": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "house-vote-on-the-2026-federal"
+    },
+    {
+     "label": "Modeled household power bill savings from the 2026 law in 2040",
+     "viz": "range",
+     "wide": false,
+     "value": "50–78",
+     "unit": "$ a year",
+     "series": [],
+     "range_min": "0",
+     "range_max": "251 White House",
+     "note": "Rhodium Group models savings of $50 to $78 per household a year by 2040; in October 2026 the White House claimed $178 to $251, as reported by CNBC.",
+     "detail": "Rhodium modeled the law’s transmission, interconnection and permitting provisions and found retail power prices 0.5 to 1.0 cents per kilowatt-hour, or 3 to 5 percent, lower in 2040. It projected economywide greenhouse gas emissions 5 to 148 million metric tons a year lower in 2040, depending on the scenario, with no scenario in which they rise, and interregional transmission additions 167 to 262 percent faster than the last decade’s pace. Its middle and high cases also have gas pipeline construction above the recent pace, and liquefied natural gas exports 8 to 15 percent above current policy. The White House fact sheet on the law’s signing claims a different measure, $366 in annual savings for every American. The two estimates rest on different methods, and the gap between them is part of the argument over how much process was holding building back.",
+     "source_label": "Rhodium Group, Estimating the US Energy System Impacts of the Bipartisan American Affordability and Jobs Act",
+     "source_url": "https://rhg.com/research/baaja-us-energy-system-impacts/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "modeled-household-power-bill-savings-from"
+    },
+    {
+     "label": "Clean energy share of energy projects needing a full review, per IFP",
+     "viz": "radial",
+     "wide": false,
+     "value": "60",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The Institute for Progress, a think tank that backed the 2026 law, counts clean energy as 60 percent of energy projects needing a full review in 2010–2018, fossil fuels 24 percent.",
+     "detail": "This is an advocacy memo’s claim rather than a neutral count; the memo does not name the dataset behind it. It also says an analysis of 96 large energy projects found that clean projects required ten times as much historic preservation review area as fossil projects and were eight times as likely to receive an adverse effect finding, because transmission lines and wind turbines are taller, longer and spread over more land. Opponents of the law reply that pipelines, wells and mines gained as much or more from its provisions, and that fossil projects on federal land often move under categorical exclusions that need no impact statement at all.",
+     "source_label": "Institute for Progress, BAAJA Will Reduce Emissions and Build Clean Energy",
+     "source_url": "https://ifp.org/wp-content/uploads/BAAJA-Will-Reduce-Emissions-and-Build-Clean-Energy.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "clean-energy-share-of-energy-projects"
+    },
+    {
+     "label": "Voters backing the 2026 law after hearing both sides",
+     "viz": "radial",
+     "wide": false,
+     "value": "66",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a poll for Third Way, which supported the bill, 66 percent of likely voters backed it after hearing arguments for and against, and 21 percent opposed it.",
+     "detail": "Impact Research surveyed 1,000 likely voters from October 26 to 29, 2026. Support was 79 percent on an initial description of the bill and 82 percent when it was framed as speeding permits for roads, bridges, power plants and power lines. Third Way cites a separate poll for its finding that more than half of voters know little or nothing about permitting reform. A poll taken the same week for Earthjustice, which opposed the bill, asked a different question and found a different answer; the two results do not contradict each other.",
+     "source_label": "Third Way, Polling: Americans Want Permitting Reform",
+     "source_url": "https://www.thirdway.org/memo/polling-americans-want-permitting-reform",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "voters-backing-the-2026-law-after"
+    },
+    {
+     "label": "Voters who prefer existing environmental laws even if building is slower",
+     "viz": "radial",
+     "wide": false,
+     "value": "77",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a poll for Earthjustice, which opposed the bill, 77 percent of voters chose keeping environmental laws even if some projects take longer over building faster by weakening them.",
+     "detail": "YouGov surveyed 1,000 registered voters from October 21 to 23, 2026. Support for the bill fell from 46 to 24 percent, and opposition rose from 18 to 60 percent, when its description included its trade-offs. In the same survey, 78 percent said a court should be able to pause construction while an agency corrects a violation, and 73 percent agreed that an administration should be able to change a permit if a previous one did not adequately study a project or new information reveals health risks. Read together with the Third Way poll, the pattern is broad support for building faster alongside broad support for environmental protection.",
+     "source_label": "Earthjustice, Results of a National Survey on Permitting Reform and BAAJA (YouGov)",
+     "source_url": "https://earthjustice.org/document/results-of-a-national-survey-on-permitting-reform-and-the-bipartisan-american-affordability-and-jobs-act-baaja",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "voters-who-prefer-existing-environmental-laws"
+    },
+    {
+     "label": "Average length of a final environmental impact statement",
+     "viz": "bar",
+     "wide": false,
+     "value": "661",
+     "unit": "pages",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The average final environmental impact statement from 2013 to 2018 ran 661 pages before appendices, which added an average of 1,042 more.",
+     "detail": "CEQ reviewed 656 statements. The median final statement was 447 pages and the median appendices 423; about 7 percent were 150 pages or shorter, the length CEQ’s rules then said a statement should normally not exceed. Since 2023 the statute itself has capped a statement at 150 pages, or 300 for extraordinary complexity, and an environmental assessment at 75, not counting citations or appendices (42 U.S.C. 4336a). Reformers read length as the clearest sign of what they call defensive documentation, agencies writing to survive a lawsuit rather than to inform a decision, a dynamic the Supreme Court described in 2025 when it said overly intrusive review had led litigation-averse agencies to prepare ever longer statements.",
+     "source_label": "Council on Environmental Quality, Length of Environmental Impact Statements (2013–2018)",
+     "source_url": "https://nepa.gov/sites/default/files/documents/CEQ_EIS_Length_Report_2020-6-12.pdf",
+     "source_published": "2020",
+     "source_accessed": "2026-12-05",
+     "id": "average-length-of-a-final-environmental"
+    },
+    {
+     "label": "Pages in England’s largest planning application on record",
+     "viz": "bar",
+     "wide": false,
+     "value": "359,866",
+     "unit": "pages",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The application to build the Lower Thames Crossing, a road tunnel under the Thames east of London, ran to 359,866 pages across 2,838 documents.",
+     "detail": "Britain Remade, a pro-building campaign group, found the figures, along with a planning bill for the project of about £300 million, a rounded figure. The example is the most cited in the British version of the debate, which produced the Planning and Infrastructure Act 2025 (Royal Assent December 18, 2025). It cuts both ways: those who favor reform read it as process run amok, while opponents of the road, who objected on climate and local grounds, read the volume as the cost of a project that should not be built.",
+     "source_label": "Kent Online, Lower Thames Crossing planning costs reach £300m",
+     "source_url": "https://www.kentonline.co.uk/gravesend/news/lower-thames-crossing-planning-costs-reach-300m-301419/",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "pages-in-england-s-largest-planning"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Do reviews and lawsuits mainly slow building, or do money, grid connections and staffing matter more?",
+    "kind": "empirical",
+    "why": "No dataset follows a large sample of projects from idea to operation and assigns each month of delay to a cause, so each side argues from case studies, partial counts and inference.",
+    "detail": "Those who blame process say its cost lies in the tail, not the median. The risk of years of review, a lawsuit, or a permit thrown out after construction starts shapes what developers propose at all, and projects never proposed never appear in delay statistics. They add that many of the other bottlenecks are process too: a power line stalls because every state on its route can refuse it, and an apartment building waits on a rezoning hearing. Their evidence is the litigation studies of large projects, the length of impact statements, the Supreme Court’s 2025 account of agencies writing defensively, and the Transit Costs Project’s data showing other countries building the same subways for far less.\n\nThose who look elsewhere say that when researchers follow actual projects, process explains less than its critics claim. Their evidence is the government’s own review timelines, the small share of decisions that reach court or need a full review, studies of what happened to clean energy projects after approval, and the grid queue data. On their reading the binding limits are grid connections run by utilities, fights over who pays for transmission, financing, interest rates, construction costs, labor, and agencies whose staff have been cut.",
+    "lean_label_a": "Mostly process",
+    "lean_label_b": "Mostly elsewhere",
+    "id": "do-reviews-and-lawsuits-mainly-slow"
+   },
+   {
+    "text": "Will faster permitting mainly speed clean energy or mainly speed fossil fuels?",
+    "kind": "empirical",
+    "why": "The rules are technology-neutral on paper, so one reform speeds a pipeline and a power line alike. Which gains more depends on prices, on what developers want to build, and on the administration doing the permitting.",
+    "detail": "Those who expect mostly clean energy say that is where the volume is and where the obstacles fall hardest. Wind, solar, batteries and transmission make up most proposed capacity, and they are spread out, tall and long, so they cross more land, habitat and historic views per unit of energy than a gas plant does. Their evidence is the litigation rates for solar and wind, counts of which projects need full reviews, and modeling of the 2026 law that finds emissions fall, mainly because faster transmission lets cheaper clean power reach customers.\n\nThose who expect mostly fossil fuels say the law’s fossil provisions are concrete and immediate, while its clean energy benefits depend on future rules written by an administration they see as hostile to wind and solar. Their evidence is the law’s text on wells, mining rights and pipeline expansions, the shift in grid queues toward gas, model cases with more pipeline building and gas exports, and the wind and solar held up on federal land by a review policy that no permitting reform touches. Faster permits, on this view, mean whatever the administration in office wants built.",
+    "lean_label_a": "Mostly clean",
+    "lean_label_b": "Mostly fossil",
+    "id": "will-faster-permitting-mainly-speed-clean"
+   },
+   {
+    "text": "Should states or Washington override local governments that block homes, power lines and energy projects?",
+    "kind": "value",
+    "why": "A new apartment building, power line or solar farm spreads its benefits across a region and future residents, while its costs fall on current neighbors who vote locally. Whose interest should prevail is a question about democracy.",
+    "detail": "Those who favor overrides say local control gives a veto to the people who already live somewhere over the people who would like to. When apartments need a hearing on most residential land, every building becomes a negotiation; when every state and county on a transmission route can say no, a line that would benefit all of them may never be built. A decision whose effects are regional or national belongs at that level.\n\nThose who favor local decisions say the people who live in a place know its roads, schools, water and history better than a legislature or agency far away, and they bear the consequences. Statewide rules ignore local context and the planning communities have already done. Landowners whose farms a power line would cross want a real say, and federal eminent domain removes the developer’s reason to offer fair terms. Overrides also move power to developers and large companies, which are better organized at the capitol than neighborhoods are.",
+    "lean_label_a": "Allow overrides",
+    "lean_label_b": "Keep it local",
+    "id": "should-states-or-washington-override-local"
+   },
+   {
+    "text": "When a court finds a project was approved on a flawed review, should building stop until it is fixed?",
+    "kind": "value",
+    "why": "Courts could once void a permit or halt construction; the 2026 law generally sends flawed reviews back to agencies while permits stand. The choice weighs the cost of stopping a half-built project against a law that bites.",
+    "detail": "Those who would keep building say environmental review is a procedural law: it requires agencies to look before they leap, not to choose a particular outcome, and the Supreme Court called it purely procedural in 2025. A missing paragraph in a long document should not strand billions of dollars of steel in the ground. The threat of a permit being thrown out after years of construction makes large projects hard to finance, and it is the tool opponents use against projects that meet every substantive environmental law. Sending the review back still forces the agency to do the analysis right, and the clean air, clean water and endangered species laws remain enforceable.\n\nThose who would stop building say a requirement without a remedy is a suggestion. If a project can be finished while the agency rewrites its analysis, the rewrite will conclude that the finished project was fine. Injunctions are what made agencies take review seriously and what gave communities without lobbyists any leverage. And because agencies already win most of these cases, the projects that courts do stop are mostly the ones that were reviewed badly.",
+    "lean_label_a": "Keep building",
+    "lean_label_b": "Stop and fix",
+    "id": "when-a-court-finds-a-project"
+   },
+   {
+    "text": "Should a permit, once lawfully issued, be protected from being revoked by a later administration?",
+    "kind": "value",
+    "why": "The 2026 law restricts agencies from revoking or materially changing permits already issued, with exceptions. Investors’ need for stability runs against government’s power to correct a mistake or act on new information.",
+    "detail": "Those who would lock permits in say no one will invest billions in a project that the next administration can cancel after construction starts, and both parties have done it: the Biden administration canceled the Keystone XL pipeline’s permit, and in December 2025 the Interior Department paused the leases of five offshore wind farms under construction, citing national security. Investors price that risk into every long-lived project. A firm permit protects wind and solar from a White House hostile to them and pipelines from one hostile to them, and the law still allows revocation for fraud, violations, court orders and specified threats to health and safety.\n\nThose who would keep the power to revisit say a permit issued on a flawed or rushed review should be correctable when new evidence appears. NRDC notes that the law’s limits include no exception for permits issued unlawfully, and reads its provision letting developers sue for damages over unequal treatment as exposing taxpayers to payouts that could reach billions of dollars. Locking permits in now, on this view, locks in whatever the administration in office approves.",
+    "lean_label_a": "Lock them in",
+    "lean_label_b": "Allow revisiting",
+    "id": "should-a-permit-once-lawfully-issued"
+   },
+   {
+    "text": "Whom do hearings, comment periods and lawsuits mainly serve: vulnerable communities or the well-off?",
+    "kind": "empirical",
+    "why": "Hearings and the right to sue were built to give ordinary people a voice against government and industry. Whether they still do depends on who actually uses them, which has been studied only in pieces.",
+    "detail": "Those who see protection for the vulnerable recall why environmental review exists: highways driven through Black neighborhoods and refineries placed beside poor ones without anyone asking. Review and the courts are the one forum where a tribe, a farmworker community or a fence-line neighborhood can force an agency to disclose a project’s harms, and the 2026 law’s standing limits and short filing window fall hardest on people without lawyers on retainer. Their evidence is that history, the cases such communities have won, and tribal leaders’ warning that the law will diminish tribal participation and threaten sacred sites.\n\nThose who see the well-off served say the people with the time, money and lawyers to use hearings and lawsuits are disproportionately older homeowners and established businesses defending their position. Their evidence is studies of who attends local planning meetings, state-law lawsuits brought against bike lanes, student housing and solar farms, and the Supreme Court’s 2025 observation that opponents have used review against wind, solar, geothermal and hydroelectric projects. The people who would live in the homes not built, or breathe cleaner air once a stalled power line let a coal plant close, have no seat at the hearing.",
+    "lean_label_a": "The vulnerable",
+    "lean_label_b": "The well-off",
+    "id": "whom-do-hearings-comment-periods-and"
+   },
+   {
+    "text": "When places legalize more homes by right, do many more get built?",
+    "kind": "empirical",
+    "why": "Most economists agree that what zoning allows shapes what gets built, but not by how much or how fast, and the evidence comes mostly from a few natural experiments. The answer sets how much zoning reform can deliver.",
+    "detail": "Those who expect many more homes say builders respond when a city allows more, and they read slower rent growth as the sign that supply rose. Their evidence is Auckland, which upzoned much of its residential land in 2016: a University of Auckland working paper (Ryan Greenaway-McGrevy and Yun So, 2024) estimates rents were about 26 percent lower by 2022 than they would have been, a gap they attribute to the homes the upzoning allowed. They add that the places with the strictest rules have the highest prices.\n\nThose who expect few more say permission is not construction. Builders build what is profitable and slow down when rents fall, so a zoning change stops working where it would help most. Their evidence is Yonah Freemark’s study of Chicago’s transit-area upzoning, which found higher land prices and no additional permits in the first years; interest rates, construction costs and labor shortages limit building even where it is allowed. On this view zoning reform needs subsidies and public or nonprofit housing alongside it.\n\nCalifornia’s 2025 laws exempting infill housing from state review and overriding zoning near transit will test both readings.",
+    "lean_label_a": "Many more homes",
+    "lean_label_b": "Few more homes",
+    "id": "when-places-legalize-more-homes-by"
+   },
+   {
+    "text": "Should government build more itself, or mainly clear the way for private builders?",
+    "kind": "value",
+    "why": "Some reformers stress removing obstacles and rebuilding government’s capacity to deliver; some on the left say private markets build only what pays, and many on the right distrust public builders. Permitting reform alone does not settle it.",
+    "detail": "Those who want government to build say clearing the way for private developers gets the projects that pay, not the ones that are needed. Social housing in Vienna, public power in Nebraska and the interstate highway system were built by public institutions that planned, financed and owned them. A public builder with in-house engineers, early community planning and public financing can move faster and earn more trust than a private one.\n\nThose who want to clear the way say public agencies face the same rules as private builders, and often worse ones: California’s high-speed rail and New York’s subway extensions show that public ownership does not escape cost and delay. Private capital is far larger than any public budget, and most housing, power and transmission in the United States is built by private firms responding to prices. Government’s job is to set clear rules, decide quickly and stop letting a single objector hold a project hostage, with public building as a complement rather than a substitute.",
+    "lean_label_a": "Public building",
+    "lean_label_b": "Private building",
+    "id": "should-government-build-more-itself-or"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Clear the way for clean power and homes",
+    "color_key": "green",
+    "steelman": "Our own rules block the clean grid and the homes we say we want. Set firm deadlines, protect permits from any president who would stall wind and solar, and legalize apartments.",
+    "detail": "To cut emissions the country has to greatly expand its grid, and it is building a fraction of the high-voltage lines it built a decade ago. To end the housing shortage, cities have to allow apartments, which on most residential land need special permission. The obstacle is not the market. It is procedures liberals built for good reasons in the 1970s that now let any determined opponent, from a wealthy homeowner to a fossil-fuel-funded group, delay a solar farm, a bike lane or a homeless shelter for years; nearly two-thirds of large solar projects with a full federal review were sued before construction. Studies of Massachusetts planning meetings by Katherine Levine Einstein, David Glick and Maxwell Palmer found the people who show up far more likely to be older homeowners opposed to housing than the neighbors they claim to speak for. As Ezra Klein puts it, “we have constructed a set of processes that make it impossible.”\n\nSo we want rules that weigh what a project will do to the climate and the community, decide quickly, and then let it be built: firm deadlines, limits on who can sue and when, federal power to site interstate lines, and state laws that legalize housing near jobs and transit. Clean energy gains most, because pipelines already had a federal siting path and power lines did not. Permit certainty is not a gift to oil: discretion in the current system has already been turned against wind and solar, and only firm permits disarm it. In the words of the American Clean Power Association, “Under the current rules, both parties can block, but neither party can build.” We also want a government with the staff and skill to build, not only one that can say no.",
+    "proponents": "Institute for Progress; California YIMBY; Ezra Klein; Derek Thompson; American Clean Power Association; Niskanen Center; Clean Air Task Force; YIMBY Action; Third Way; Sen. Martin Heinrich; Sen. Sheldon Whitehouse; Rep. Richie Torres",
+    "id": "clear-the-way-for-clean-power"
+   },
+   {
+    "name": "Speed approvals for all energy and industry",
+    "color_key": "blue",
+    "steelman": "The country needs every kind of energy and mineral. Give every project the same short, firm process, let only people truly harmed sue, and let the market pick what gets built.",
+    "detail": "For fifty years America has made energy and materials slow to produce. By the Council on Environmental Quality’s own counts, full federal reviews from 2010 to 2018 averaged four and a half years from notice to decision, and the average final statement ran 661 pages before its appendices. The Mountain Valley Pipeline’s cost rose from $3.5 billion to $9.6 billion as its permits were challenged and revoked, and the National Association of Manufacturers puts the cost of permitting delays at no less than $7.9 billion a year (CNBC, 2026). A unanimous Supreme Court said in 2025 that NEPA had grown from a “modest procedural requirement into a blunt and haphazard tool.” House leaders Steve Scalise and Bruce Westerman wrote that “agenda-driven lawsuits have twisted the original, sensible law into a black hole of costly red tape.”\n\nGovernment should not pick winners. Oil, gas, coal, nuclear, hydro, geothermal, minerals, wind and solar should all face one predictable process: a firm deadline, a page limit, one lead agency, lawsuits only from people actually harmed and only within a short window, and a permit that means what it says. Demand from data centers and factories is rising, and the fastest way to lower bills is more supply of every kind. Nor is this cover for fossil fuels: the 2026 law applies to every technology and was backed by the clean power industry as well as the oil industry. Interior’s review of wind and solar on public land concerns the use of federal land and taxpayer subsidies, not permitting procedure, and it paused offshore wind leases over national security risks that it said classified defense reports had identified. Wind and solar have long had large federal tax credits; asking them to compete on equal terms is not discrimination.",
+    "proponents": "Trump administration; American Petroleum Institute; Rep. Steve Scalise; Rep. Bruce Westerman; US Chamber of Commerce; National Association of Manufacturers; American Exploration & Production Council; Western Energy Alliance; Sen. Mike Lee; Sen. Shelley Moore Capito; Sen. John Barrasso",
+    "id": "speed-approvals-for-all-energy-and"
+   },
+   {
+    "name": "Keep environmental review backed by courts",
+    "color_key": "amber",
+    "steelman": "Review is how the public learns what a project will do before it is too late, and courts make government obey the law. Weaken them and the powerless lose, for speed that won’t come.",
+    "detail": "Deregulation does not fall evenly. It helps whoever has the money to build fastest, which today means oil, gas, mining and data centers, and this administration has shown it will use any discretion it keeps to stop wind and solar while speeding fossil fuels. The delays that hurt clean energy are mostly elsewhere. The median full review had already fallen to 2.2 years by 2024, agencies win most of the cases brought against them, and Resources for the Future found that challenged and unchallenged clean energy projects took about the same time to start operating after approval. Grid queues, fights over who pays for transmission, financing, supply chains and understaffed agencies do the damage. Earthjustice warns that the 2026 law “threatens to make NEPA analysis an irrelevant exercise in paperwork,” and NRDC, which wanted its transmission provisions, opposed it because “the bill goes too far in weakening essential environmental safeguards and opportunities for public participation.”\n\nFix the real bottlenecks instead: fund and staff the agencies so reviews are fast and good, plan clean energy zones in advance, and consult tribes and communities early so they become partners rather than plaintiffs. Some people misuse review, as some misuse every law; the answer is targeted fixes, not stripping remedies from everyone. Some in this camp, like the Climate and Community Project and the Roosevelt Institute, want renewables built faster through public planning and early participation rather than cuts to review. Others, like David Watkins of the Union of Concerned Scientists, argue that “The problem is not chiefly a regulatory bottleneck” but concentrated corporate power, and that public investment and public builders are the answer.",
+    "proponents": "Earthjustice; NRDC; Sierra Club; Center for Biological Diversity; National Congress of American Indians; Rep. Jared Huffman; Sen. Edward Markey; Sen. Catherine Cortez Masto; California Attorney General Rob Bonta; Union of Concerned Scientists; Climate and Community Project; Roosevelt Institute",
+    "id": "keep-environmental-review-backed-by-courts"
+   },
+   {
+    "name": "Keep land-use decisions local",
+    "color_key": "rust",
+    "steelman": "The people who live in a place should decide how it changes. Local control is democracy where citizens can actually take part, not obstruction: build with communities, not over them.",
+    "detail": "A town that planned its growth, sized its schools and sewers, and zoned its neighborhoods through years of hearings should not be overruled by a legislature that has never walked its streets, or by a federal agency that gives a developer eminent domain over a family farm. Palo Alto adopted a state-certified housing plan and rezoned for more height and density before California’s 2025 transit housing law overrode it; its mayor, Ed Lauing, wrote that the law “imposes a rigid, one-size-fits-all framework.” Los Angeles Mayor Karen Bass said it would “erode local control, diminish community input on planning and zoning.” Rural counties that host energy projects want them sited carefully, with real benefits and real consent, and hundreds have adopted limits on wind and solar because residents asked for them. The American Farm Bureau Federation welcomed the 2026 law’s review changes but says farmers and landowners need “a meaningful voice in decisions,” not federal backstop siting with eminent domain behind it.\n\nOverrides shift power from neighborhoods to developers, utilities and corporations, which are organized at the capitol in a way residents never can be, and they have not shown that they deliver affordability: market-rate units near transit in high-cost cities are beyond the people the shortage hurts, and California’s transit law requires no deeper affordability than existing law. Where a city refuses to plan for its share of housing, enforce the plans state law already requires instead of abolishing local zoning everywhere. And for energy, consent is practical: a project forced on an unwilling community draws lawsuits and backlash that slow the next one more than any hearing would.",
+    "proponents": "City of Palo Alto; Los Angeles Mayor Karen Bass; American Farm Bureau Federation; Livable California; California Bill Research Group; Jim Newton",
+    "id": "keep-land-use-decisions-local"
+   }
+  ],
+  "crux": {
+   "lead": "Is the approval process what holds building back, and is speed worth the say people would lose?",
+   "lead_highlight": "what holds building back",
+   "subtitle": "Most arguments here come down to this. If reviews, lawsuits and local vetoes are the main obstacle, cutting them should bring more power lines, clean energy and homes. If money, grid connections and thin agency staff are the real limits, cuts give up protection and a public voice for little speed.",
+   "empirical": "Follow many kinds of projects from first proposal to operation or abandonment, and record where each one stalled and why, counting projects never proposed because a fight was expected. Places that have just sped up approvals are a test: if building surges, the reformers’ diagnosis holds; if little changes, the skeptics’ does. What gets built, clean power and homes or mostly fossil fuels, is a separate measure, and it settles a separate argument.",
+   "values": "No number weighs the people here against the people not yet here. A faster process trades the voice of current neighbors, tribes and landowners for the interests of people elsewhere and later who may gain from what gets built, and trades the power to correct a mistake for the certainty investors need. People who agree on every figure can still weigh those differently."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read the government’s data on how long environmental reviews take",
+    "description": "The Council on Environmental Quality’s January 2025 report on 1,903 environmental impact statements, with median completion times by year from 2010 to 2024.",
+    "url": "https://nepa.gov/sites/default/files/documents/CEQ_EIS_Timeline_Report_2025-1-13.pdf",
+    "for_position": null,
+    "id": "read-the-government-s-data-on"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See why power plants wait years to connect to the grid",
+    "description": "Lawrence Berkeley National Laboratory’s Queued Up, the standard reference on grid connection queues, wait times and completion rates by region and technology.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "for_position": null,
+    "id": "see-why-power-plants-wait-years"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Join a local pro-housing group",
+    "description": "YIMBY Action’s chapters organize residents to speak at city council and planning meetings in favor of new homes and legalizing apartments.",
+    "url": "https://yimbyaction.org/chapters/",
+    "for_position": "Clear the way for clean power and homes",
+    "id": "join-a-local-pro-housing-group"
+   },
+   {
+    "kind": "policy",
+    "title": "Back the business campaign for faster permits",
+    "description": "The US Chamber of Commerce’s Permit America to Build campaign, a coalition of business, labor and trade groups pressing for predictable permits for every kind of energy and infrastructure.",
+    "url": "https://www.uschamber.com/major-initiative/permit-america-to-build",
+    "for_position": "Speed approvals for all energy and industry",
+    "id": "back-the-business-campaign-for-faster"
+   },
+   {
+    "kind": "donate",
+    "title": "Support the legal defense of environmental review",
+    "description": "Earthjustice represents communities and tribes in court under NEPA and other environmental laws, and campaigns against weakening them.",
+    "url": "https://earthjustice.org/action",
+    "for_position": "Keep environmental review backed by courts",
+    "id": "support-the-legal-defense-of-environmental"
+   },
+   {
+    "kind": "local",
+    "title": "Join your state Farm Bureau on land and siting issues",
+    "description": "The American Farm Bureau Federation and its state chapters press for landowners’ voice over transmission lines, eminent domain and rural land use.",
+    "url": "https://www.fb.org/about/get-involved#join",
+    "for_position": "Keep land-use decisions local",
+    "id": "join-your-state-farm-bureau-on"
+   },
+   {
+    "kind": "donate",
+    "title": "Support legal defense of wind and solar projects",
+    "description": "Columbia Law School’s Sabin Center connects communities and landowners facing local restrictions on renewable projects with pro bono lawyers.",
+    "url": "https://climate.law.columbia.edu/content/renewable-energy-legal-defense-initiative",
+    "for_position": "Clear the way for clean power and homes",
+    "id": "support-legal-defense-of-wind-and"
+   },
+   {
+    "kind": "policy",
+    "title": "Join the oil and gas industry’s energy advocacy network",
+    "description": "Energy Citizens, paid for by the American Petroleum Institute, runs campaigns urging Congress to speed permits for energy projects.",
+    "url": "https://energycitizens.org/",
+    "for_position": "Speed approvals for all energy and industry",
+    "id": "join-the-oil-and-gas-industry"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case against the 2026 permitting law",
+    "description": "NRDC’s section-by-section assessment of the law, setting out which transmission provisions it supported and which environmental rollbacks led it to oppose the bill.",
+    "url": "https://www.nrdc.org/media/nrdc-assessment-baaja-2026-permitting-transmission-bill",
+    "for_position": "Keep environmental review backed by courts",
+    "id": "read-the-case-against-the-2026"
+   },
+   {
+    "kind": "local",
+    "title": "Track and comment on state land-use bills in California",
+    "description": "The California Bill Research Group, successor to Livable California’s bill work, tracks state housing and land-use bills and offers sample letters for residents who favor local control.",
+    "url": "https://www.cabills.org/",
+    "for_position": "Keep land-use decisions local",
+    "id": "track-and-comment-on-state-land"
+   }
+  ]
+ }
 }

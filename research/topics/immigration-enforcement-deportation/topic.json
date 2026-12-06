@@ -1,12 +1,14 @@
 {
  "slug": "immigration-enforcement-deportation",
  "title": "Immigration Enforcement & Deportation",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-05T09:18:11+00:00",
+ "published_at": "2026-12-06T02:09:25.464687+00:00",
  "reviewed_at": [],
  "scope": "What to do about people living in a country without legal status: mass deportation, how enforcement is carried out, legalization, and birthright citizenship. Not how many people to admit.",
  "primary_category": "governance",
+ "icon": "stamp",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact scene grouped in the center with wide white margins, nothing touching the edges: a large wooden-handled rubber stamp held upright in the air just above a blank official paper form as the dominant focal mass, filled, its stamp face blank with no marks; the blank form lies tilted on the crest of a broad gently curved filled hill, its corner overlapping the base of a small simple family house with a pitched roof and one lit window at medium scale; a small passenger jet airplane in side profile far up at the upper right, climbing away; one long dotted flight path arcing from behind the house across the sky to the airplane as the connective element. Few simple elements, large and bold.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #6a62b0, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: handcuffs, chains, cages, bars, fences, walls, barbed wire, border checkpoint, boom barrier, suitcases, police cars, vans, uniforms, badges, guns, flags with designs, the Statue of Liberty, open arms, hands, hearts, broken homes, cracks, boarded windows, crying, families, children, crowds, lines of people, protest signs, arrows, red, text, letters, numbers.",
  "categories": [
   "society"
  ],
@@ -15,5 +17,676 @@
   "immigration-assimilation-multiculturalism",
   "policing-reform",
   "executive-power-separation"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Whether people living in a country without legal status should be removed or allowed to stay, and how far enforcement may go to remove them.",
+   "scope_covered": "Removing or legalizing people without legal status, how enforcement is carried out, the right to a hearing, local police cooperation and birthright citizenship, mostly in the United States.",
+   "scope_excluded": "How many people to admit and through which legal doors, border and asylum policing, and integration after arrival.",
+   "why_now": "On November 12, 2026, nine days after midterm voters gave Democrats both houses of Congress, the Department of Homeland Security reported what it called the most ICE deportations and arrests in the agency’s history. Democrats who ran against ICE’s conduct have promised investigations.",
+   "why_now_source_label": "Al Jazeera",
+   "why_now_source_url": "https://aljazeera.com/news/2026/11/13/us-reports-record-number-of-deportations-and-arrests-in-2026"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "US unauthorized immigrant population",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million",
+     "series": [
+      {
+       "label": "2007",
+       "value": "12.2",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "10.5",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "14.0",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Pew counted a record 14 million people living in the US without legal status in 2023; a newer estimate from the Center for Immigration Studies puts it at 13.5 million in July 2026.",
+     "detail": "Pew builds its estimate from Census Bureau survey data, subtracting the estimated legal immigrant population from the total foreign-born population. The 2023 figure was 4.1 percent of the US population and 27 percent of all immigrants. The number peaked at 12.2 million in 2007, fell and then held steady through the 2010s, and rose by 3.5 million in the two years after 2021, the biggest increase on record, as border arrivals surged; the 2021 row is implied by that rise. About 6 million of the 2023 total had some temporary protection from deportation without permanent status, among them 2.6 million with pending asylum cases, 650,000 with Temporary Protected Status and 610,000 with DACA. Pew has said the population probably began to shrink in 2025 but has not published a new estimate. The Center for Immigration Studies, which favors lower immigration, builds its newer figures from monthly surveys whose response rates have fallen.",
+     "source_label": "Pew Research Center, U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023",
+     "source_url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "us-unauthorized-immigrant-population"
+    },
+    {
+     "label": "Share of US deportees with a criminal conviction, January 2025 to July 2026",
+     "viz": "radial",
+     "wide": false,
+     "value": "20",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About one in five people deported from the US between January 2025 and July 2026, roughly 190,000 people, had been convicted of a crime, by the Migration Policy Institute’s count.",
+     "detail": "Counting formal removals only, 31 percent were of people with criminal convictions, against an average of 44 percent in fiscal 2009 to 2021. Among people deported after at least two years in the United States, 71 percent (280,000) had never been convicted of a crime; among those with ten or more years of residence, 61 percent (57,000). No conviction is not the same as no criminal record: the count includes people with pending charges, and unlawful entry and re-entry are themselves federal crimes when prosecuted. Those who favor broad enforcement answer that being in the country unlawfully is itself the violation the law addresses, and that a focus on criminals left untouched many of the roughly 1.6 million people with final orders of removal on ICE’s non-detained docket, which held 7.3 million people in February 2026, per the Congressional Research Service.",
+     "source_label": "Migration Policy Institute, U.S. Deportations and “Self-Deportations” in the First 18 Months of the Second Trump Term",
+     "source_url": "https://www.migrationpolicy.org/system/files/2026-10/mpi-deportations-fact-sheet-2026-final.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "share-of-us-deportees-with-a"
+    },
+    {
+     "label": "US deportations per year, all agencies",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "thousand",
+     "series": [
+      {
+       "label": "FY2000 record",
+       "value": "1,860",
+       "highlight": false
+      },
+      {
+       "label": "FY2025 pace",
+       "value": "620",
+       "highlight": false
+      },
+      {
+       "label": "FY2026 pace",
+       "value": "660",
+       "highlight": true
+      },
+      {
+       "label": "Annual target",
+       "value": "1,000",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "ICE and CBP together deported about 980,000 people from January 2025 to July 2026, roughly 660,000 a year by MPI’s count, below the record 1.86 million of fiscal 2000.",
+     "detail": "The fact sheet’s author ran the DHS statistics office for 10.5 years until July 2026 and rebuilt the totals from public and FOIA data, because DHS stopped publishing its detailed monthly enforcement report in January 2025. Deportations here are all compulsory departures: about 59 percent formal removals, which carry bars on return, 30 percent enforcement returns and 11 percent administrative returns, mostly ship crew members never allowed ashore. About 69 percent were of people stopped at or near the border; interior deportations rose from about 8,000 a month early in the term to about 19,000 a month in May to July 2026. The pace is 26 percent above the fiscal 2021 to 2024 average and 42 percent above Trump’s first term, but annual DHS removals alone, about 380,000, fall between the averages of Obama’s two terms (392,000 and 373,000) and below the single-year record of more than 432,000 in fiscal 2013. The FY2025 row annualizes January 20 to September 30, 2025; the FY2026 row projects October 2025 to July 2026 to a full year; the target row is the administration’s goal of 1 million a year.",
+     "source_label": "Migration Policy Institute, U.S. Deportations and “Self-Deportations” in the First 18 Months of the Second Trump Term",
+     "source_url": "https://www.migrationpolicy.org/system/files/2026-10/mpi-deportations-fact-sheet-2026-final.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-deportations-per-year-all-agencies"
+    },
+    {
+     "label": "US-born children living with an unauthorized immigrant parent",
+     "viz": "bar",
+     "wide": false,
+     "value": "4.6",
+     "unit": "million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 4.6 million US-citizen children under 18 lived with at least one unauthorized immigrant parent in 2023.",
+     "detail": "These children are citizens by birth and cannot themselves be deported. Pew counts a record 7.5 million US households that included an unauthorized immigrant in 2023, 5.6 percent of all households, and almost 70 percent of them were mixed status, combining people with and without legal status. Another 1.5 million children were themselves unauthorized, and 1.4 million US-born adults had at least one unauthorized parent living with them. When a parent is deported, the family must choose between separation and taking citizen children to a country many of them have never lived in. Those who favor removal argue that parents knowingly took that risk and that children should not shield adults from the law; those who oppose it argue that the state should not inflict lasting harm on citizen children for a parent’s civil violation.",
+     "source_label": "Pew Research Center, U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023",
+     "source_url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "us-born-children-living-with-an"
+    },
+    {
+     "label": "Americans who favor each immigration policy",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% favor",
+     "series": [
+      {
+       "label": "Path, child arrivals",
+       "value": "81",
+       "highlight": false
+      },
+      {
+       "label": "Path to citizenship",
+       "value": "75",
+       "highlight": false
+      },
+      {
+       "label": "More border agents",
+       "value": "49",
+       "highlight": false
+      },
+      {
+       "label": "Ban sanctuary cities",
+       "value": "43",
+       "highlight": false
+      },
+      {
+       "label": "Deport all",
+       "value": "39",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In June 2026, 39 percent of US adults favored deporting all immigrants living in the country illegally and 58 percent opposed it; 75 percent favored a path to citizenship with requirements.",
+     "detail": "Each row is the share who strongly favor or favor a separate proposal, asked in random order. The proposals are not exclusive, and some respondents favor both deporting everyone and a path to citizenship. Support for deporting all peaked at 47 percent in June 2024, during the border surge, and fell to 38 percent in 2025, about where it stood in 2019 (37 percent). Support for a path to citizenship has run between 70 and 84 percent since 2016; the top row asks about people brought to the country illegally as children. Among Republicans, 80 percent favored deporting all (53 percent strongly), against 14 percent of Democrats. Support for hiring significantly more border patrol agents fell from 76 percent in 2024.",
+     "source_label": "Gallup, Immigration topline, June 2026",
+     "source_url": "https://news.gallup.com/file/poll/712295/2026_07_09%20Immigration%20Topline%20and%20Tabs.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "americans-who-favor-each-immigration-policy"
+    },
+    {
+     "label": "Cost per deportation, Penn Wharton estimate",
+     "viz": "bar",
+     "wide": false,
+     "value": "70,236",
+     "unit": "$ per person",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Penn Wharton puts each deportation at about $70,000; removing everyone over ten years would add about $860 billion to deficits and cut GDP 4.9 percent by 2054. The White House disputed it.",
+     "detail": "The per-person figure averages two earlier estimates, by the American Immigration Council and the American Action Forum, and covers arrest, detention, legal processing and transport. The model’s ten-year policy removes all unauthorized immigrants by the end of 2034. The deficit figure is before economic feedback ($986.8 billion with it) and sums $561.4 billion in spending and $300.4 billion in lost tax revenue, on top of money already provided in 2025. A four-year version raises deficits by $270.1 billion and lowers GDP by 1.0 percent. The American Immigration Council, which opposes mass deportation, had estimated in 2024 a one-time cost of at least $315 billion to deport the whole population and an ongoing cost of about $88 billion a year.",
+     "source_label": "Penn Wharton Budget Model, Mass Deportation of Unauthorized Immigrants: Fiscal and Economic Effects",
+     "source_url": "https://budgetmodel.wharton.upenn.edu/p/2025-07-25-mass-deportation-of-unauthorized-immigrants-fiscal-and-economic-effects/",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "cost-per-deportation-penn-wharton-estimate"
+    },
+    {
+     "label": "Unauthorized immigrant adults by years lived in the US",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "million",
+     "series": [
+      {
+       "label": "Under 5 years",
+       "value": "4.2",
+       "highlight": false
+      },
+      {
+       "label": "5 to 17 years",
+       "value": "3.8",
+       "highlight": false
+      },
+      {
+       "label": "18 years or more",
+       "value": "4.3",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of unauthorized immigrant adults in 2023, about 4.3 million had lived in the US for 18 years or more, 3.8 million for 5 to 17 years and 4.2 million for under five.",
+     "detail": "The three groups total 12.3 million; most of the rest of the 14 million are children. The unauthorized population is two populations at once. One is long-settled: people who arrived in the 1990s and 2000s, many of whom have US-citizen children, own homes and have worked in the same industries for decades. The other is recent: people who arrived during the border surge after 2021, many with pending asylum cases or parole, whom the government had admitted pending a hearing. Most legalization proposals draw a line between them; the Dignity Act, for instance, would cover only people present since before 2021. Those who favor removing everyone without status say recent arrivals entered on a promise of hearings that would take years and should be returned quickly; those who oppose mass deportation say removing people with deep roots imposes costs on families, employers and towns that removing recent arrivals does not.",
+     "source_label": "Pew Research Center, U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023",
+     "source_url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "unauthorized-immigrant-adults-by-years-lived"
+    },
+    {
+     "label": "Unauthorized immigrants’ share of the US labor force",
+     "viz": "radial",
+     "wide": false,
+     "value": "5.6",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "About 9.7 million unauthorized immigrants were working or looking for work in 2023, 5.6 percent of the US labor force, a record share.",
+     "detail": "The previous peak share was 5.4 percent in 2007; the number rose from 7.8 million in 2021. Unauthorized workers are concentrated in farming, construction, food processing, hospitality and home care, where their share of the workforce is several times their share overall. They also pay taxes: the Institute on Taxation and Economic Policy, a left-leaning research group, estimated that undocumented immigrants paid $96.7 billion in federal, state and local taxes in 2022, including $25.7 billion in Social Security taxes on benefits most will never be able to claim. Restrictionist groups count the costs of public schooling, emergency health care and services used by their families and reach large net costs; the estimates differ chiefly on whether the costs of US-citizen children are counted.",
+     "source_label": "Pew Research Center, U.S. Unauthorized Immigrant Population Reached a Record 14 Million in 2023",
+     "source_url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "unauthorized-immigrants-share-of-the-us"
+    },
+    {
+     "label": "People held in ICE detention on a given day",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "people",
+     "series": [
+      {
+       "label": "Jan 2025",
+       "value": "39,703",
+       "highlight": false
+      },
+      {
+       "label": "Feb 2026 peak",
+       "value": "68,289",
+       "highlight": false
+      },
+      {
+       "label": "Jul 2026",
+       "value": "65,765",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "ICE held 65,765 people on July 11, 2026, against 39,703 in January 2025 by TRAC’s counts; 70.6 percent of those held in July had no criminal conviction.",
+     "detail": "The January 2025 row is TRAC’s last count of the Biden administration and the February 2026 row the peak in TRAC’s public data. Internal DHS data obtained by CBS News put the population at about 73,000 on January 15, 2026, a record, with roughly 47 percent having criminal charges or convictions. TRAC’s no-conviction count includes people with pending charges. ICE’s public statistics also leave out many short-term hold rooms and staging sites: the Vera Institute counted 160 such facilities in use in February 2026. Detention is what makes deportation at scale possible, because people who are free while their cases proceed often wait years; it is also the part of enforcement most criticized for its conditions and cost. The Brennan Center for Justice, which opposes the current approach, estimates detention costs about $152 per person per day, against about $4 for release with case management. On July 11, 2026, a further 183,181 people were monitored under ICE’s Alternatives to Detention program.",
+     "source_label": "TRAC, Syracuse University, Immigration Detention Quick Facts",
+     "source_url": "https://tracreports.org/immigration/quickfacts/detention.html",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "people-held-in-ice-detention-on"
+    },
+    {
+     "label": "ICE deportations reported by DHS, by fiscal year",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "deportations",
+     "series": [
+      {
+       "label": "FY2024",
+       "value": "271,484",
+       "highlight": false
+      },
+      {
+       "label": "FY2025",
+       "value": "442,640",
+       "highlight": false
+      },
+      {
+       "label": "FY2026",
+       "value": "483,200",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "DHS reported 483,200 ICE deportations in fiscal 2026, a record above fiscal 2025’s 442,640; its release did not say how many were interior removals rather than people turned back at the border.",
+     "detail": "These are the department’s own figures, from a release that did not break down criminal histories, as earlier administrations had. The fiscal 2024 figure is from ICE’s own FY2024 annual report. DHS also reported more than 491,000 ICE arrests in fiscal 2026, including a single-month record of 50,925 in August. In TRAC’s analysis of DHS enforcement records obtained under FOIA, formal removals were only 63 percent of deportations in July and August 2026, against close to 95 percent early in the term, and formal removals in the year to July 2026 (316,601) were about 29 percent fewer than TRAC’s count for fiscal 2024 (446,180). TRAC’s counts cover ICE and CBP and rest on a different basis from DHS’s ICE-only figures. The dispute is over counting, not over whether enforcement rose: Steven Camarota of the Center for Immigration Studies told Al Jazeera, “There is no question the administration has increased enforcement more than any prior president.”",
+     "source_label": "Al Jazeera, US reports record number of deportations and arrests in 2026",
+     "source_url": "https://aljazeera.com/news/2026/11/13/us-reports-record-number-of-deportations-and-arrests-in-2026",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "ice-deportations-reported-by-dhs-by"
+    },
+    {
+     "label": "Deaths in ICE custody by fiscal year",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "deaths",
+     "series": [
+      {
+       "label": "FY2004 prior record",
+       "value": "28",
+       "highlight": false
+      },
+      {
+       "label": "FY2026",
+       "value": "37",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Thirty-seven people died in ICE detention in fiscal 2026, the most in any year on record; the previous high was 28 in fiscal 2004. ICE ties the toll to a record detained population.",
+     "detail": "Fiscal 2026 ran from October 2025 to September 2026. NPR reported in April 2026 that 29 people had already died in custody since October, surpassing the previous record. Acting ICE Director Todd Lyons said the toll reflected the largest detained population since the agency’s creation in 2003, and DHS put deaths at 0.009 percent of the detained population. The raw count rises with the number of people detained, so a rate per 100,000 detainees would be the fairer comparison across years; neither ICE nor the reporting has published one for fiscal 2026.",
+     "source_label": "Bloomberg Law, Immigrant Deaths in ICE Custody Nearly Double as Oversight Wanes",
+     "source_url": "https://news.bgov.com/immigration/immigrant-deaths-in-ice-custody-nearly-double-as-oversight-wanes",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "deaths-in-ice-custody-by-fiscal"
+    },
+    {
+     "label": "Americans who say the administration is doing too much on deportations",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Feb 2025",
+       "value": "44",
+       "highlight": false
+      },
+      {
+       "label": "Mar 2025",
+       "value": "44",
+       "highlight": false
+      },
+      {
+       "label": "Oct 2025",
+       "value": "53",
+       "highlight": false
+      },
+      {
+       "label": "Apr 2026",
+       "value": "52",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In April 2026, 52 percent of US adults said the Trump administration was doing too much on deportations, 31 percent about the right amount and 15 percent too little.",
+     "detail": "The question asks about the deportation effort as a whole, not any specific tactic. The shift since early 2025 came mostly from the middle: about the right amount fell from 47 to 31 percent. Republicans moved two ways at once: the share saying about right fell from 74 to 53 percent, while those saying too little rose to 28 percent, the highest since the question was first asked, and 19 percent said too much. Among Democrats, 84 percent said too much. On places of arrest, majorities said officers should be allowed to arrest immigrants living here illegally at homes (56 percent), workplaces (51 percent) and protests or rallies (62 percent), and should not be allowed to at places of worship (71 percent), hospitals (67 percent) or schools (67 percent).",
+     "source_label": "Pew Research Center, About half of Americans continue to say Trump administration is doing too much on deportations",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/05/04/about-half-of-americans-continue-to-say-trump-administration-is-doing-too-much-on-deportations/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "americans-who-say-the-administration-is"
+    },
+    {
+     "label": "Federal funding added for immigration enforcement, 2025 and 2026",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$ billion",
+     "series": [
+      {
+       "label": "2025 law (H.R. 1)",
+       "value": "170.7",
+       "highlight": false
+      },
+      {
+       "label": "Secure America Act",
+       "value": "69.5",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Two reconciliation laws, in July 2025 and June 2026, gave the Department of Homeland Security about $240 billion in added immigration and border enforcement money through fiscal 2029.",
+     "detail": "The money comes on top of the department’s regular budgets. The 2025 law, H.R. 1, provided $170.7 billion, including $45 billion to expand immigration detention (about $10.6 billion a year through fiscal 2029, which the American Immigration Council puts at a 308 percent increase over ICE’s fiscal 2024 detention budget), $29.9 billion for ICE enforcement and removal including hiring, $51.6 billion for border walls and facilities and $13.5 billion to reimburse states. The Secure America Act, signed on June 10, 2026, passed 52 to 47 in the Senate and 214 to 212 in the House after a 76-day shutdown of DHS and added $69.5 billion, $38.5 billion of it for ICE. The council, which opposes mass deportation, notes the second law lacks oversight terms common in annual spending bills, such as limits on detaining pregnant women and congressional access to detention centers. ICE said in January 2026 that it had hired more than 12,000 officers and agents in under a year, taking its workforce from about 10,000 to more than 22,000, as WJLA reported.",
+     "source_label": "American Immigration Council, fact sheets on H.R. 1 and the Secure America Act",
+     "source_url": "https://www.americanimmigrationcouncil.org/fact-sheet/whats-in-the-secure-america-act/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "federal-funding-added-for-immigration-enforcement"
+    },
+    {
+     "label": "US births the 2025 citizenship order would have excluded",
+     "viz": "bar",
+     "wide": false,
+     "value": "260,000",
+     "unit": "births, 2023",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Had the 2025 birthright citizenship order been in force in 2023, about 260,000 US-born babies, about 7 percent of 3.6 million births, would not have been citizens at birth.",
+     "detail": "The January 2025 order denied citizenship to children born in the United States if their mother was unauthorized or in the country temporarily and their father was not a citizen or green card holder. Of the 260,000, about 245,000 were born to unauthorized mothers and about 15,000 to mothers in temporary legal status; Pew counted about 320,000 births to unauthorized or temporary-status mothers in all, 9 percent of births. Births to unauthorized mothers rose from about 120,000 in 1990 to a peak of about 380,000 in 2006, fell to about 215,000 in 2019 and rose again to about 300,000 in 2023. Projections by the Migration Policy Institute and Penn State put the long-run effect of ending birthright citizenship at about 255,000 babies a year born without citizenship, which would create a self-perpetuating population of US-born people without status.",
+     "source_label": "Pew Research Center, About 9% of U.S. births in 2023 were to unauthorized or temporary legal immigrant mothers",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/03/31/about-9-of-us-births-in-2023-were-to-unauthorized-or-temporary-legal-immigrant-mothers/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "us-births-the-2025-citizenship-order"
+    },
+    {
+     "label": "Countries granting citizenship to almost anyone born there",
+     "viz": "radial",
+     "wide": false,
+     "value": "33",
+     "unit": "of 191",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of 191 countries, 33, including the United States, grant citizenship automatically to almost anyone born on their soil, most of them in the Western Hemisphere.",
+     "detail": "Pew used the Global Citizenship Observatory’s dataset of citizenship laws, compiled at the European University Institute. The 33 include Canada, Mexico, Brazil and Argentina; outside the Americas, Pew’s list includes countries such as Pakistan, Fiji and Tuvalu. Pew counts 59 countries with some form of birthright citizenship. Many of the others require a parent to be a legal or long-term resident, as the United Kingdom, Ireland and Australia do, or require two generations of birth in the country. Britain ended unconditional birthright citizenship in 1983, and Ireland in 2004 by referendum.",
+     "source_label": "Pew Research Center, U.S.-style birthright citizenship is uncommon around the world",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/03/31/us-style-birthright-citizenship-is-uncommon-around-the-world/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "countries-granting-citizenship-to-almost-anyone"
+    },
+    {
+     "label": "Cases pending in US immigration courts",
+     "viz": "bar",
+     "wide": false,
+     "value": "2,979,301",
+     "unit": "cases",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Nearly 3 million cases were pending in US immigration courts at the end of October 2026, about 2.2 million of them involving asylum applications.",
+     "detail": "Immigration courts are part of the Justice Department, not the independent judiciary, and the backlog is the bottleneck of any deportation program that keeps hearings: someone who contests removal may wait years for a decision. The backlog has been shrinking because judges are issuing removal orders faster, not because the courts grew. In October 2026 alone, immigration judges issued 80,274 removal orders and 9,899 grants of voluntary departure, against 1,458 grants of relief, 733 of them asylum grants; 24.9 percent of people ordered removed that month had a lawyer. Those who favor faster removal see the speed-up as the system finally working; those who defend due process see hearings in name only. The administration has also expanded expedited removal, which lets officers order deportation without a court hearing, to people anywhere in the country who cannot prove two years’ residence, a step litigated in federal court.",
+     "source_label": "TRAC, Syracuse University, Immigration Court Quick Facts",
+     "source_url": "https://tracreports.org/immigration/quickfacts/eoir.html",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "cases-pending-in-us-immigration-courts"
+    },
+    {
+     "label": "Temporary Protected Status holders whose protection was ended",
+     "viz": "bar",
+     "wide": false,
+     "value": "1.0",
+     "unit": "million",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "As of August 2026, the administration had moved to end Temporary Protected Status for about 1 million of the 1.3 million people who held it in March 2025.",
+     "detail": "Temporary Protected Status lets people from countries hit by war or disaster live and work in the United States legally until the designation ends; many holders have renewed it for decades. The administration ended designations for 11 countries: Afghanistan, Cameroon, Haiti, Honduras, Myanmar, Nepal, Nicaragua, South Sudan, Syria, Venezuela and Yemen, with Haiti and Venezuela accounting for most of those affected. A Supreme Court ruling in June 2026 cleared the way for the Haiti and Syria terminations to take effect, NPR reported. About 273,000 people from El Salvador, Lebanon, Sudan and Ukraine kept protection. Losing it does not change the unauthorized population count, since Pew’s estimates already counted holders as unauthorized immigrants with temporary protection; it makes them deportable. The administration argues that temporary should mean temporary and that conditions in several countries no longer justify protection; critics argue that return to Haiti or Afghanistan is unsafe and that long-term holders built lives here under the government’s own permission.",
+     "source_label": "Pew Research Center, Second Trump administration has ended Temporary Protected Status for most immigrants who had it",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/08/12/second-trump-administration-has-ended-temporary-protected-status-for-most-immigrants-who-had-it/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "temporary-protected-status-holders-whose-protection"
+    },
+    {
+     "label": "People ordered to leave the EU who were returned",
+     "viz": "radial",
+     "wide": false,
+     "value": "32",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "EU countries ordered 491,950 non-EU citizens to leave in 2025 and returned 155,110 people to countries outside the EU, about one return for every three orders.",
+     "detail": "The share is computed from the two counts and is approximate: people ordered to leave in one year may be returned in the next, and some leave without being recorded. It has risen from about a fifth in recent years, a gap the European Commission has long cited as the core failure of Europe’s system; Eurostat recorded 117,545 orders and 33,860 returns in the fourth quarter of 2025, with returns up 13 percent on a year earlier. More than 719,000 people were found illegally present in the EU in 2025, down almost 22 percent. The EU’s Return Regulation, approved by the European Parliament on June 17, 2026, aims to raise the rate with longer detention, entry bans and return hubs in third countries. The United Kingdom, outside the EU, recorded 41,121 returns in the year to September 2026, 9,464 enforced and 31,657 voluntary, by Home Office figures. In Europe the debate is less about removing a long-settled population than about removing rejected asylum seekers soon after their claims fail.",
+     "source_label": "Irish Examiner, reporting European Commission figures",
+     "source_url": "https://www.irishexaminer.com/news/arid-41844078.html",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "people-ordered-to-leave-the-eu"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Should people who have lived in the country for years without legal status be allowed to stay?",
+    "kind": "value",
+    "why": "Every proposal eventually answers it. One side holds that years of residence, work and family ties create a claim the state should recognize; the other, that a stay begun unlawfully cannot become lawful by lasting.",
+    "detail": "The case for letting them stay starts from how they came to be settled. A country that tolerated and profited from millions of workers for decades cannot treat them as trespassers who just arrived: employers hired them, tax authorities took their payroll taxes and schools taught their children. After 10 or 20 years a person’s life is where they live, and removal inflicts harm out of proportion to what was, for most, a civil violation of entering or overstaying. Democracies that have faced a large settled population without status, the United States in 1986, Spain in 2005 and Italy repeatedly, have regularized most of it, because the alternative is a permanent underclass without rights.\n\nThe case for having them leave starts from what makes a law a law. Immigration law means something only if breaking it carries a consequence, and the consequence it prescribes is removal. Treating long residence as a claim rewards those who evaded the law longest, tells everyone abroad that the way in is to enter or overstay and wait, and is unfair to those waiting abroad, sometimes for decades, for a legal visa. Roots put down knowing the risk do not oblige a country to ratify them. A government can remove people gradually, criminals and recent arrivals first, and make work impossible for the rest so many leave by choice, without choosing between mass roundups and amnesty.",
+    "lean_label_a": "Let them stay",
+    "lean_label_b": "Have them leave",
+    "id": "should-people-who-have-lived-in"
+   },
+   {
+    "text": "What limits should bind immigration agents when they make arrests?",
+    "kind": "value",
+    "why": "Since 2025, arrests have moved into streets, homes, workplaces and courthouses, often by masked agents on warrants ICE signs itself rather than a judge. The trade-off is officers’ safety and effectiveness against the public’s liberty and safety.",
+    "detail": "Federal agents’ killing of two US citizens in Minneapolis in January 2026 made the rules of engagement a national issue.\n\nThose who would keep the current rules say ICE officers enforce federal law under unprecedented hostility: their names and faces are posted online and their operations obstructed. Masks protect officers, not abuses. Removal is a civil process, and administrative warrants have always been its tool. Requiring a judge’s warrant for every civil immigration arrest would, as Speaker Mike Johnson argued in February 2026, add a layer no other civil enforcement faces, and let sanctuary jurisdictions shield people from removal. Officers already work under use-of-force policies; the answer to individual misconduct is investigation, not rules that make enforcement impossible.\n\nThose who want firm limits say anonymous agents who need no judge’s signature to enter a home are the kind of power the Constitution was written to restrain, and that it does not stay confined to its targets: ProPublica counted more than 170 US citizens held by immigration agents in the first nine months of 2025. Ordinary police identify themselves, wear cameras and need warrants to enter homes, and still do their jobs. In a March 2026 Economist/YouGov poll, 75 percent of Americans backed identifying uniforms for agents and 59 percent said agents should not wear masks. Limits make enforcement legitimate, and legitimacy is what makes communities cooperate.",
+    "lean_label_a": "Keep current rules",
+    "lean_label_b": "Add firm limits",
+    "id": "what-limits-should-bind-immigration-agents"
+   },
+   {
+    "text": "Does interior immigration enforcement make communities safer?",
+    "kind": "empirical",
+    "why": "The administration justifies enforcement first as public safety. Its supporters count each crime by a removable person as one that could have been prevented; its critics cite studies finding that broad enforcement did not measurably cut crime.",
+    "detail": "Those who see a safety gain point to ICE’s own records. In a September 2024 letter to Congress, ICE reported that its national docket included 662,566 noncitizens with criminal histories, 435,719 of them convicted, including 13,099 on the non-detained docket whose most serious conviction was homicide. Sanctuary policies that refuse to hand offenders over after their jail terms release them into the communities they victimized, often immigrant neighborhoods. Group averages, they say, mean nothing to a victim’s family, and enforcement also deters: when removal is likely, fewer come and those who stay keep out of trouble.\n\nThose who see no safety gain point to research. Using Texas arrest records from 2012 to 2018, Michael Light, Jingying He and Jason Robey found US-born citizens over twice as likely as undocumented immigrants to be arrested for violent crimes (PNAS, 2020). As the Secure Communities program rolled out county by county, Thomas Miles and Adam Cox found no meaningful reduction in crime, including violent crime (Journal of Law and Economics, 2014). The docket figures, they add, span decades and include people already serving prison sentences: a reason to target those individuals, not to sweep up gardeners and nannies. Mass enforcement may even cost safety, when victims and witnesses who fear deportation stop reporting crimes.",
+    "lean_label_a": "Makes them safer",
+    "lean_label_b": "No safety gain",
+    "id": "does-interior-immigration-enforcement-make-communities"
+   },
+   {
+    "text": "Does deporting unauthorized workers raise or lower the jobs and wages of citizens?",
+    "kind": "empirical",
+    "why": "Almost everyone agrees that removing millions of workers shrinks the economy as a whole. The dispute is over who among the remaining workers gains or loses, especially in farming, construction, meatpacking and home care.",
+    "detail": "Those who expect citizens to gain say unauthorized workers compete most directly with citizens and legal immigrants who lack a high school diploma. Remove them and employers must raise pay, improve conditions or invest in machines that make the remaining workers more productive. The Penn Wharton Budget Model, which finds mass deportation costly, also estimates that removing all unauthorized immigrants over ten years would raise the wages of authorized lower-skilled workers by about 5 percent by 2034. Industries that say they cannot run without unauthorized labor built their business on paying less than citizens will accept, and taxpayers cover the gap through schools, hospitals and safety nets.\n\nThose who expect citizens to lose say unauthorized workers mostly complement citizens rather than replace them: the farmworker who picks the crop supports the citizen who drives the truck. When the Bracero program ended in 1964, removing nearly half a million Mexican farmworkers, Michael Clemens, Ethan Lewis and Hannah Postel found no measurable rise in wages or employment for domestic farmworkers; growers mechanized or switched crops (American Economic Review, 2018). Chloe East and colleagues found that Secure Communities reduced the employment and hourly wages of US-born workers, as businesses that lost workers shrank and local spending fell (Journal of Labor Economics, 2023).",
+    "lean_label_a": "Citizens gain",
+    "lean_label_b": "Citizens lose",
+    "id": "does-deporting-unauthorized-workers-raise-or"
+   },
+   {
+    "text": "How much legal process does someone facing deportation deserve?",
+    "kind": "value",
+    "why": "Removal can mean lasting separation from family or return to danger, with no right to a government-paid lawyer; yet a contested case can take years, and the wait itself lets people stay. The administration has widened removal without a court hearing.",
+    "detail": "Those who favor swift removal say the system’s problem is too much process, not too little. Cases stretch for years through continuances, motions and appeals, many people never appear, and a hearing that takes five years is a de facto grant of residence. The Heritage Foundation, in its 2026 recommendations, calls what is labeled immigration due process “excessive process” and says immigration courts “must focus on the charges of removability.” Congress created expedited removal for people with no valid claim to stay, and quick, predictable decisions are fairer to those with real claims, whose cases are buried in the backlog.\n\nThose who favor a full hearing say the power to expel someone from the country where they live, often for good, is among the gravest a government holds, and the Supreme Court has long held that people present in the United States are owed due process before removal. Errors are not hypothetical: US citizens, lawful residents and people with court orders protecting them have been deported, among them Kilmar Abrego Garcia, wrongly sent to El Salvador in 2025. Most people ordered removed have no lawyer, and represented people win far more often, which suggests many valid claims are lost. Speed achieved by issuing removal orders faster than relief is, on this view, not efficiency but the erosion of the hearing itself.",
+    "lean_label_a": "Swift removal",
+    "lean_label_b": "Full hearing",
+    "id": "how-much-legal-process-does-someone"
+   },
+   {
+    "text": "Would legalizing the unauthorized population encourage more illegal immigration?",
+    "kind": "empirical",
+    "why": "This is the empirical core of the fight over what opponents call amnesty. Opponents point to 1986, after which the unauthorized population grew several-fold; supporters say what failed then was enforcement, not legalization. No country has run a clean test.",
+    "detail": "Those who expect more arrivals note that the 1986 Immigration Reform and Control Act legalized about 2.7 million people and promised that employer sanctions would end illegal hiring; by 2007 the unauthorized population had reached about 12 million, by the Migration Policy Institute’s count. People decide whether to migrate on expectations, smugglers advertise every proposal abroad as an amnesty, and many restrictionists read the surge of unaccompanied children at the border after the 2012 DACA program as a direct response. Each legalization, they add, builds pressure for the next.\n\nThose who expect it to close the chapter say the growth after 1986 came from a booming US labor market, a Mexican economic crisis and an employer-verification system so weak it was never enforced. Pair legalization with mandatory E-Verify, as the bipartisan Dignity Act does, with a secured border and with enough legal work visas, and the incentive to come illegally collapses. A cutoff date that has already passed cannot be gamed by new arrivals, and leaving millions without status does not deter anyone; it creates an exploitable labor pool that itself draws illegal hiring.",
+    "lean_label_a": "Invites more",
+    "lean_label_b": "Closes the chapter",
+    "id": "would-legalizing-the-unauthorized-population-encourage"
+   },
+   {
+    "text": "Should local police help enforce federal immigration law?",
+    "kind": "value",
+    "why": "ICE depends on local jails and police to find most of the people it arrests. Some states require their sheriffs to sign agreements to work with ICE, while sanctuary jurisdictions refuse to hold people for ICE or share information.",
+    "detail": "Agreements under section 287(g) deputize local officers to enforce immigration law. NPR counted 1,412 in February 2026, more than 1,130 of them signed in 2025, and ICE’s tally stood at 2,836 when Texas’s mandate for its sheriffs took effect on December 1, 2026, Latin Times reported.\n\nSupporters say the safest place for ICE to take custody of a removable person already arrested for a crime is inside a jail, not on the street, and that sanctuary policies refusing ICE detainers force exactly those street arrests. Washington cannot enforce the law in thousands of counties without local partners, as with drug and gun crimes. Deputized officers are trained, supervised and reimbursed by Washington, and federal law forbids localities from restricting the sharing of immigration status information.\n\nOpponents say local police depend on the trust of the people they serve, and residents who believe any traffic stop can lead to deportation stop reporting crimes. Deputizing officers diverts them from local crime and invites racial profiling: the early rollout of Secure Communities tracked counties’ Hispanic populations, Thomas Miles and Adam Cox found. The Constitution bars the federal government from commandeering state officers, detainer requests are not judicial warrants, and jails that hold people on them past their release date have been found liable for unlawful detention.",
+    "lean_label_a": "Join the effort",
+    "lean_label_b": "Keep them separate",
+    "id": "should-local-police-help-enforce-federal"
+   },
+   {
+    "text": "Should children born in the country to unauthorized or temporary residents be citizens?",
+    "kind": "value",
+    "why": "The Supreme Court held on June 30, 2026, in Trump v. Barbara, that the Fourteenth Amendment makes such children citizens. What remains open is whether to change the rule, and whether citizenship follows birthplace or the parents’ lawful membership.",
+    "detail": "A change would take a constitutional amendment, or a statute narrowing the rule as Justice Kavanaugh’s separate opinion suggested, a reading most legal scholars dispute, FactCheck.org reported.\n\nDefenders of birthright citizenship call it the simplest, most certain and most egalitarian rule: it needs no inquiry into parents’ papers and keeps a hereditary caste of noncitizens from growing up inside the country, as happened to generations of Turkish families in Germany before it reformed its law. The Fourteenth Amendment was written to end such a caste after Dred Scott, and the Court has read it to include children of noncitizens in 1898 and 2026; the majority called citizenship “the right to have rights—to freely participate in our political community.”\n\nThose who would tie it to parents’ status say citizenship is membership in a self-governing people, which may pass to members’ children rather than to anyone born while their parents are present unlawfully or briefly. Britain, Ireland, France, Germany and Australia tie it to a parent’s status or residence. Justice Alito, dissenting, read the amendment as conferring citizenship “on only those children who, at birth, owe allegiance solely to this country.” Automatic citizenship, they argue, rewards illegal entry and makes deporting parents harder, and the rule should be set by the people, not frozen by a reading of an 1868 text.",
+    "lean_label_a": "Citizens by birth",
+    "lean_label_b": "By parents’ status",
+    "id": "should-children-born-in-the-country"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Remove everyone living here illegally",
+    "color_key": "green",
+    "steelman": "The law already says people here illegally should leave. Enforcing it consistently, so most go on their own, is the only way to end the cycle of amnesty followed by a new wave.",
+    "detail": "For decades both parties refused to enforce the law, and the unauthorized population grew to a record, swollen by a border surge voters never approved. Enforcement is not cruelty; it is the precondition of having immigration law at all. Remove criminals first, but not only criminals, because every removable person left alone is a signal to the next. Make illegal work and residence impossible through E-Verify, an end to benefits and cooperation from states and localities; detain people so they cannot abscond; streamline hearings that now take years. End automatic citizenship for children of people who entered illegally: the Supreme Court has ruled, but the people can amend the Constitution, and some of us seek a statute.\n\nEnforcement works when it is tried. Border Patrol apprehensions fell to their lowest since 1970 once releases ended, the Census Bureau reported net international migration falling from 2.7 million in the year to mid-2024 to 1.3 million a year later, and the Center for Immigration Studies estimates the unauthorized population fell by 2.3 million between January 2025 and July 2026. To those who say most deportees have no conviction: unlawful presence is the violation, and removing only criminals left more than a million people with final removal orders in place. To those who cite the cost: illegal immigration has costs in schools, hospitals and wages that those estimates leave out, and attrition costs far less than removal arrest by arrest. Among us, the administration and the Heritage Foundation favor large-scale arrests and deportation flights alongside incentives to self-deport, while the Center for Immigration Studies and NumbersUSA stress attrition through E-Verify, workplace enforcement and an end to benefits, with fewer raids.",
+    "proponents": "Trump administration; Heritage Foundation; Center for Immigration Studies; NumbersUSA",
+    "id": "remove-everyone-living-here-illegally"
+   },
+   {
+    "name": "Legalize long-settled immigrants, enforce on the rest",
+    "color_key": "blue",
+    "steelman": "The country has two problems and needs two answers: earned legal status for people settled here for years, and real enforcement, starting at the workplace, so it never has to be done again.",
+    "detail": "Millions of people have lived here for a decade or more, working, paying taxes and raising citizen children. Deporting them would cost hundreds of billions of dollars, separate families and gut industries, and it will never command lasting public consent. But a system that never removes anyone invites more illegal immigration and loses public trust. So take the bargain that has been on the table since the 1980s: earned status for the long-settled, with fines, back taxes and background checks; mandatory electronic employment verification, so the next generation cannot work illegally; a secure border; and enforcement concentrated on criminals, recent arrivals and people with final orders. Legalization makes enforcement credible by shrinking the target to a size the government can handle, and enforcement makes legalization defensible by showing it will not be needed again.\n\nTo those who call this amnesty: the bipartisan Dignity Act charges $7,000 in restitution plus back taxes, imposes the workplace verification 1986 lacked, and, in its sponsors’ summary, offers “NO path to LPR or citizenship.” To those who call enforcement cruel: a country that cannot remove people with no right to stay will lose the consent that makes legalization possible. We divide over citizenship, which most Democrats and advocates insist on, over who qualifies and over whether legalization should wait for enforcement benchmarks. The Catholic bishops, who oppose “the indiscriminate mass deportation of people” while recognizing that nations must regulate their borders, carry our concern for families and for how enforcement is done.",
+    "proponents": "María Elvira Salazar; Veronica Escobar; Niskanen Center; US Conference of Catholic Bishops",
+    "id": "legalize-long-settled-immigrants-enforce-on"
+   },
+   {
+    "name": "Rein in ICE with binding legal limits",
+    "color_key": "amber",
+    "steelman": "Whatever the right number of deportations, enforcement in a free country has to obey the rules that bind every other police power: identification, cameras, warrants and independent oversight.",
+    "detail": "In 2025 and 2026 the government built the best-funded federal law enforcement agency in the country, more than doubled its officers in a year and sent them into neighborhoods masked, often without judicial warrants, with quotas for arrests. The results were predictable: US citizens detained and two shot dead in Minneapolis, record deaths in detention, children held in family detention, arrests at courthouses and churches, and enforcement aimed at whoever could be found rather than at threats to public safety. The share of people newly booked into detention who had a criminal conviction fell from 63 percent to 31 percent between January and October 2025, the Brennan Center found. Congress should use the power of the purse: identification and body cameras, judicial warrants to enter homes, limits on arrests at sensitive locations, independent investigation of shootings and deaths, detention standards and inspections, and real reporting of who is arrested and why.\n\nLocal police make millions of arrests a year while identifying themselves, wearing cameras and getting warrants for homes, and that legitimacy is what wins the cooperation of witnesses. The answer to doxxing is to prosecute threats, not to give armed agents anonymity. This is not abolition by another name: we accept removals ordered after due process and reject the manner, not the existence, of enforcement. Some of us would fix conduct and leave funding alone; others want reconciliation money clawed back. Most of us also favor legalization, and some, like Representative Henry Cuellar, want deportations to continue with a focus on criminals.",
+    "proponents": "Chuck Schumer; Hakeem Jeffries; American Civil Liberties Union; Brennan Center for Justice; Bennie Thompson",
+    "id": "rein-in-ice-with-binding-legal"
+   },
+   {
+    "name": "Abolish ICE and end deportations of settled residents",
+    "color_key": "rust",
+    "steelman": "The people who pick the food, build the houses and raise the children are our neighbors, not a problem to remove. Close the detention centers, end the deportations and regularize them.",
+    "detail": "Asking how to deport millions of people already accepts that the people who keep this country running are a problem; the only thing separating them from citizens is a paper the law made almost impossible to obtain. ICE was created in 2003 and in two decades became a domestic force with its own prisons, masked agents and a death toll, and no reform has made it humane, because its purpose, removing members of the community, cannot be done humanely. Abolish it, end deportations of people who live here and have not committed serious crimes, handle the rare dangerous person through the ordinary criminal courts, as for anyone else, and spend the money now going to cages, flights and agents on housing, health care and schools.\n\nThe expansion has confirmed the critique: deaths in custody at an all-time high and US citizens swept up and detained. The 2026 reconciliation grant alone, about $70 billion, exceeds the budgets of all other federal law enforcement agencies combined, by the Brennan Center’s calculation. Half of Americans told Economist/YouGov pollsters in March 2026 that they backed abolishing ICE, though other pollsters found far less support. Abolition is not open borders: border inspection would continue, and the choice is between a deportation machine and regularization. Laws that make millions of residents permanently illegal are the problem, as earlier laws that made people outlaws by status were. The slogan carries several meanings among us: ending detention and interior deportation entirely, dismantling this agency and moving functions such as trafficking investigations elsewhere under strict limits, or protest against the agency’s conduct.",
+    "proponents": "Detention Watch Network; Delia Ramirez; Peggy Flanagan; Mijente; Immigrant Defense Project",
+    "id": "abolish-ice-and-end-deportations-of"
+   }
+  ],
+  "crux": {
+   "lead": "Do years of settled life earn a claim to stay, or should an unlawful start mean removal?",
+   "lead_highlight": "earn a claim to stay, or should an unlawful start mean removal",
+   "subtitle": "Most other fights, over raids, detention, hearings, local police and birthright, are about how far to push after that. Those who want everyone removed and those who want deportations ended agree that millions living for decades outside the law cannot go on; they split over whether the people or the law should give.",
+   "empirical": "What each course does, measured rather than asserted: how many people removal and pressure to leave actually remove over several years, at what cost and with how many mistakes, including citizens detained and valid claims lost; what removals do to the jobs and wages of citizens nearby; whether broad enforcement cuts crime; and whether legalization paired with workplace checks draws new unauthorized migration.",
+   "values": "No finding settles how much a country’s say over who joins it should weigh against roots put down over decades and children who are citizens, whether entering or staying unlawfully is a wrong that time can cancel, or how much intrusion on everyone’s liberty enforcement may cost. Put the law first and every cost can be accepted; put belonging first and every risk can."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Track enforcement data with TRAC",
+    "description": "Syracuse University’s Transactional Records Access Clearinghouse publishes regularly updated figures on ICE detention, arrests, deportations and immigration court backlogs, built from records obtained under FOIA.",
+    "url": "https://tracreports.org/immigration/",
+    "for_position": null,
+    "id": "track-enforcement-data-with-trac"
+   },
+   {
+    "kind": "policy",
+    "title": "Join NumbersUSA’s campaigns against amnesty",
+    "description": "The immigration-control group’s action board sends members’ messages to Congress opposing legalization bills and backing stricter enforcement, and grades members of Congress on immigration votes.",
+    "url": "https://numbersusa.org/",
+    "for_position": "Remove everyone living here illegally",
+    "id": "join-numbersusa-s-campaigns-against-amnesty"
+   },
+   {
+    "kind": "policy",
+    "title": "Weigh in on the bipartisan Dignity Act",
+    "description": "The sponsors’ summary of H.R. 4393, which would give long-settled unauthorized immigrants a renewable legal status for restitution while mandating E-Verify; tell your representative where you stand.",
+    "url": "https://salazar.house.gov/dignity-act",
+    "for_position": "Legalize long-settled immigrants, enforce on the rest",
+    "id": "weigh-in-on-the-bipartisan-dignity"
+   },
+   {
+    "kind": "policy",
+    "title": "Back the ACLU’s push for limits on ICE",
+    "description": "The ACLU’s immigrants’ rights campaigns, including calls on Congress to require unmasking and body cameras, end detention of children and fund oversight, with tools to contact your members of Congress.",
+    "url": "https://www.aclu.org/issues/immigrants-rights",
+    "for_position": "Rein in ICE with binding legal limits",
+    "id": "back-the-aclu-s-push-for"
+   },
+   {
+    "kind": "donate",
+    "title": "Support Detention Watch Network",
+    "description": "The national coalition working to close immigration detention centers and cut ICE funding, with campaigns, research on deaths in detention and ways to give.",
+    "url": "https://www.detentionwatchnetwork.org/",
+    "for_position": "Abolish ICE and end deportations of settled residents",
+    "id": "support-detention-watch-network"
+   },
+   {
+    "kind": "local",
+    "title": "Find out whether your county works with ICE",
+    "description": "ICE’s 287(g) page counts the local agencies that have signed agreements to help enforce immigration law and links to the list, so you can raise it with your sheriff or county board, whichever way you lean.",
+    "url": "https://www.ice.gov/identify-and-arrest/287g",
+    "for_position": null,
+    "id": "find-out-whether-your-county-works"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow Pew Research Center’s immigration research",
+    "description": "Nonpartisan estimates of the unauthorized population, births and birthright citizenship, Temporary Protected Status, and public opinion on deportation, updated as new data appear.",
+    "url": "https://www.pewresearch.org/topic/immigration-migration/",
+    "for_position": null,
+    "id": "follow-pew-research-center-s-immigration"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the Heritage Foundation’s enforcement agenda",
+    "description": "Heritage’s 2026 recommendations on border security and illegal immigration, which call for rejecting amnesty, limiting process in immigration court, expanding 287(g) and removing benefits so that people leave.",
+    "url": "https://static.heritage.org/solutions/2026/21_solutions_2026-border-security-and-illegal-immigration.pdf",
+    "for_position": "Remove everyone living here illegally",
+    "id": "read-the-heritage-foundation-s-enforcement"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Support the Catholic bishops’ Justice for Immigrants campaign",
+    "description": "The US Conference of Catholic Bishops’ campaign for immigration reform and humane enforcement, which publishes the bishops’ positions and advocacy alerts for supporters to act on.",
+    "url": "https://justiceforimmigrants.org/",
+    "for_position": "Legalize long-settled immigrants, enforce on the rest",
+    "id": "support-the-catholic-bishops-justice-for"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Find or support nonprofit immigration legal services",
+    "description": "The National Immigration Legal Services Directory lists nonprofits offering free or low-cost immigration legal help by state, county or detention facility, for people facing removal and for volunteers.",
+    "url": "https://www.immigrationadvocates.org/legaldirectory/",
+    "for_position": "Rein in ICE with binding legal limits",
+    "id": "find-or-support-nonprofit-immigration-legal"
+   }
+  ]
+ }
 }

@@ -1,12 +1,14 @@
 {
  "slug": "ai-data-centers",
  "title": "AI Data Centers",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-05T13:15:16+00:00",
+ "published_at": "2026-12-06T02:09:26.492127+00:00",
  "reviewed_at": [],
  "scope": "Whether and on what terms to build the data centers behind AI: electricity bills and grid strain, water, land and noise, tax breaks, and local bans. Not the pace or risks of AI in general.",
  "primary_category": "climate-energy",
+ "icon": "hard-drives",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: A large cutaway data center building as the dominant focal mass on a gently curved hill, its front wall opened to show three tall server racks inside with rows of small indicator dots, and a row of round rooftop cooling fans with soft vapor curling up; a medium cylindrical water tank overlapping the building's right corner, with a pipe running down into the ground; a small cluster of pitched-roof houses on a lower slope at the left; a small transmission pylon behind the building with power lines strung across the whole frame as the connective element.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #3f9a6a, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: microchips, server racks shown alone, glowing circuitry, brains, robots, binary digits, cloud-computing cloud symbols, lightning bolts, dollar signs, smokestacks, smoke, warning signs, protest signs, bulldozers, cracked ground, dried rivers, dead trees",
  "categories": [
   "ai",
   "economy"
@@ -17,5 +19,774 @@
   "technological-restraint-vs-acceleration",
   "agi-timelines-scaling",
   "water-commodity-vs-right"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Who pays for the power AI data centers need is the central argument, with water, land, local consent and tax breaks close behind.",
+   "scope_covered": "Whether, where and on what terms to build AI data centers: electricity bills and grid strain, water, land and noise, tax breaks, local and state pauses, and how they are powered.",
+   "scope_excluded": "The pace, risks and benefits of AI in general, and the general choices about firm power versus renewables, nuclear power and water pricing, which have their own pages.",
+   "why_now": "On November 3, 2026, voters in 10 US states decided 41 local ballot measures on data center development, and the results ran almost unanimously against development, with bans or other limits approved in more than a dozen Ohio towns.",
+   "why_now_source_label": "Venable LLP",
+   "why_now_source_url": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "PJM capacity auction clearing price",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$/MW-day",
+     "series": [
+      {
+       "label": "2024/25",
+       "value": "28.92",
+       "highlight": false
+      },
+      {
+       "label": "2025/26",
+       "value": "269.92",
+       "highlight": false
+      },
+      {
+       "label": "2026/27",
+       "value": "329.17",
+       "highlight": false
+      },
+      {
+       "label": "2027/28",
+       "value": "333.44",
+       "highlight": false
+      },
+      {
+       "label": "2028/29",
+       "value": "325",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The price PJM pays power plants to be available at peak rose from $28.92 per megawatt-day for mid-2024 to mid-2025 to $325 to $333 in the three auctions through July 2026, each at a price cap.",
+     "detail": "PJM runs the grid and wholesale power market for more than 67 million people in 13 states and the District of Columbia, including Northern Virginia’s data center cluster. Its auction buys commitments from power plants to be available at peak, normally about three years ahead. The July 2026 auction, for 2028/2029, secured capacity worth $16.4 billion and still fell 6,831 megawatts short of PJM’s reliability requirement; PJM says it and the auction before it were the first in its history in which the whole region fell short. The price came in at a cap approved by federal regulators. PJM said the auction “saw the continued trend of the addition of large data center loads to the load forecast.” Capacity is one part of wholesale cost, and wholesale cost one part of a retail bill; PJM estimated in 2025 that the 2026/2027 result would raise some customers’ bills by 1.5 to 5 percent. The earlier rows come from PJM’s 2025 auction releases; in 2025/2026 the Baltimore and Dominion zones cleared higher, at $466.35 and $444.26.",
+     "source_label": "PJM Interconnection, 2028/2029 Base Residual Auction release (July 14, 2026)",
+     "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20260714-pjm-capacity-auction-procures-138318-mw-of-generation-resources.pdf",
+     "source_published": "2024–2026",
+     "source_accessed": "2026-12-05",
+     "id": "pjm-capacity-auction-clearing-price"
+    },
+    {
+     "label": "Share of PJM capacity charges attributed to data centers",
+     "viz": "radial",
+     "wide": false,
+     "value": "38",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "PJM’s independent market monitor estimates data center demand accounts for $6.3 billion, or 38 percent, of the $16.4 billion in charges from PJM’s July 2026 auction, a modeled figure others dispute.",
+     "detail": "The monitor, Joseph Bowring of Monitoring Analytics, also estimated that across the four auctions through July 2026, data center demand drove $29.4 billion, or 46 percent, of $63.6 billion in total capacity charges. The method compares the actual result with the auction rerun without forecast data center load, much of it from data centers not yet built. Bowring told Industrial Info that “This is a cost being imposed on all customers in the PJM footprint,” and he has proposed 15-year contracts for data centers that cannot bring their own generation. Those who argue data centers are not the main driver of rising bills answer that capacity is only one part of wholesale costs and that the price cap now limits it.",
+     "source_label": "Utility Dive, reporting Monitoring Analytics (PJM Independent Market Monitor)",
+     "source_url": "https://utilitydive.com/news/pjm-data-centers-capacity-auction-imm-bowring/825626",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "share-of-pjm-capacity-charges-attributed"
+    },
+    {
+     "label": "Rise in residential electricity prices, January–September 2026",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "DC",
+       "value": "16.4",
+       "highlight": false
+      },
+      {
+       "label": "Ohio",
+       "value": "12.7",
+       "highlight": false
+      },
+      {
+       "label": "Virginia",
+       "value": "12.5",
+       "highlight": false
+      },
+      {
+       "label": "Pennsylvania",
+       "value": "11.8",
+       "highlight": false
+      },
+      {
+       "label": "Maryland",
+       "value": "11.6",
+       "highlight": false
+      },
+      {
+       "label": "US average",
+       "value": "6.1",
+       "highlight": true
+      },
+      {
+       "label": "Texas",
+       "value": "5.0",
+       "highlight": false
+      },
+      {
+       "label": "California",
+       "value": "3.7",
+       "highlight": false
+      },
+      {
+       "label": "West Virginia",
+       "value": "1.4",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Average US residential electricity prices in the first nine months of 2026 were 6.1 percent higher than a year earlier, with rises of 11 to 16 percent in several states on the PJM grid.",
+     "detail": "The percentages are calculated from EIA’s preliminary prices in cents per kilowatt-hour, January to September 2026 against the same months of 2025: US 18.19 against 17.14; District of Columbia 24.96 against 21.44; Ohio 18.84 against 16.72; Virginia 17.03 against 15.14; Texas 16.01 against 15.25. Higher PJM capacity prices took effect from June 2025, so these months are the first full stretch of them. The comparison shows a pattern, not a cause: retail prices also reflect fuel costs, utility spending on poles and wires, storm recovery and state policy. West Virginia is also in PJM. Texas has fast data center growth on a separate grid without a capacity market.",
+     "source_label": "US Energy Information Administration, Electric Power Monthly, Table 5.6.B",
+     "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b",
+     "source_published": "2025–2026",
+     "source_accessed": "2026-12-05",
+     "id": "rise-in-residential-electricity-prices-january"
+    },
+    {
+     "label": "Local ballot measures in 2026 that limited data center development",
+     "viz": "radial",
+     "wide": false,
+     "value": "52",
+     "unit": "of 55",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Voters chose to limit data center development in 52 of 55 local ballot measures on the subject in 2026, by Ballotpedia’s count.",
+     "detail": "Ballotpedia reports the count as all but three of 55. Most of the measures were in Ohio, Illinois, Wisconsin and Kansas, most reached the ballot through citizen petitions, and they were concentrated in smaller and rural communities where projects had been proposed. Examples tracked by Ballotpedia and the law firm Venable include a citywide prohibition in Alhambra, California; a ban on data centers above 25 megawatts in Ottawa, Kansas; a requirement in Janesville, Wisconsin, that a planned $8 billion, 800-megawatt campus win a popular vote; and bans in Ohio towns including Sunbury, where an Amazon data center was planned. The best-known exception was Harwood, North Dakota, where voters rejected extra review. No statewide data center measure was on the November 2026 ballot.",
+     "source_label": "Ballotpedia News (December 3, 2026)",
+     "source_url": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "local-ballot-measures-in-2026-that"
+    },
+    {
+     "label": "US data center electricity use",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "TWh",
+     "series": [
+      {
+       "label": "2014",
+       "value": "58",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "176",
+       "highlight": true
+      },
+      {
+       "label": "2028, low case",
+       "value": "325",
+       "highlight": false
+      },
+      {
+       "label": "2028, high case",
+       "value": "580",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "US data centers used 176 terawatt-hours in 2023, 4.4 percent of US electricity, up from 58 in 2014; a national laboratory projects 325 to 580 by 2028, or 6.7 to 12 percent.",
+     "detail": "The estimates come from Lawrence Berkeley National Laboratory’s report to Congress, released by the Department of Energy in December 2024. Data center electricity use was roughly flat from about 2010 to 2017 as efficiency gains offset growth in computing, then began rising as servers with graphics processors for AI spread. The wide 2028 range reflects uncertainty about chip shipments, how intensively the chips are used and how efficiently facilities are cooled. The Energy Information Administration separately estimates that servers accounted for 7 percent of commercial-sector electricity use in 2025.",
+     "source_label": "US Department of Energy, summary of Lawrence Berkeley National Laboratory’s 2024 data center report",
+     "source_url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "us-data-center-electricity-use"
+    },
+    {
+     "label": "Americans uncomfortable with a new data center in their area",
+     "viz": "radial",
+     "wide": false,
+     "value": "60",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Six in ten US adults said in mid-2026 they would be not too or not at all comfortable with a new data center in their area; 26 percent would be at least somewhat comfortable.",
+     "detail": "Of the 26 percent, 7 percent were extremely or very comfortable and 19 percent somewhat; 12 percent had not heard of data centers. Discomfort was higher among Democrats, at 68 percent, than Republicans, at 54. Other polls point the same way but vary with wording. A Reuters/Ipsos poll in June 2026, as reported by Brookings, found 77 percent worried that AI would make electricity more expensive. A poll for the American Infrastructure Alliance, a coalition of AI companies, investors and unions, found 58 percent opposed to building data centers in their state but 54 percent supportive if companies pledged to cover electricity costs and protect consumers and the environment (Semafor, October 2026). A Harvard and MIT poll found concerns about local quality of life mattered about twice as much as electricity prices in explaining opposition (Axios, April 2026).",
+     "source_label": "Pew Research Center (September 22, 2026)",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "americans-uncomfortable-with-a-new-data"
+    },
+    {
+     "label": "Average US residential electricity price",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "¢/kWh",
+     "series": [
+      {
+       "label": "2016",
+       "value": "12.55",
+       "highlight": false
+      },
+      {
+       "label": "2018",
+       "value": "12.87",
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": "13.15",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "13.66",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "15.04",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "16.00",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "16.48",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "17.23",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "The average US residential electricity price was 17.23 cents per kilowatt-hour in 2025, up 31 percent from 13.15 cents in 2020, not adjusted for inflation.",
+     "detail": "Prices were nearly flat from 2016 to 2020 and have risen every year since. General inflation was also high over those years, so the rise after inflation is much smaller. The climb began in 2021, through a spike in natural gas prices in 2021 and 2022 and rising utility spending on distribution and transmission; how much of the more recent rise data centers explain is disputed. What a household pays also depends on how much electricity it uses.",
+     "source_label": "US Energy Information Administration, Electric Power Monthly, Table 5.3",
+     "source_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+     "source_published": "2016–2025",
+     "source_accessed": "2026-12-05",
+     "id": "average-us-residential-electricity-price"
+    },
+    {
+     "label": "States with statewide pauses on data center permits or tax incentives",
+     "viz": "bar",
+     "wide": false,
+     "value": "6",
+     "unit": "of 50 states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Six states had a partial statewide pause on data center permits or tax incentives in force on December 2, 2026: New York and Oregon on permits; Ohio, Illinois, Massachusetts and Arizona on incentives.",
+     "detail": "Seven states enacted such pauses in 2026, all partial. New York’s, ordered by Governor Kathy Hochul, pauses state permits for new data centers of 50 megawatts or more while the state writes environmental standards; Oregon’s pauses state environmental permits; Ohio’s pauses new data center tax exemptions; Arizona’s bars state data center tax incentives from July 2026 through June 2029. Texas paused permits from September 21 to November 13, 2026. Four of the seven were adopted by Democratic-controlled governments, two by Republican-controlled ones and one under divided government. Maine’s legislature passed an 18-month moratorium on data centers above 20 megawatts, but Governor Janet Mills vetoed it and the override failed. As of December 2026, no state had banned data centers outright; local governments decide most siting through zoning.",
+     "source_label": "Ballotpedia News (December 3, 2026)",
+     "source_url": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "states-with-statewide-pauses-on-data"
+    },
+    {
+     "label": "Forecast US peak demand growth over five years",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "GW",
+     "series": [
+      {
+       "label": "2022 forecast",
+       "value": "24",
+       "highlight": false
+      },
+      {
+       "label": "2023 forecast",
+       "value": "38",
+       "highlight": false
+      },
+      {
+       "label": "2024 forecast",
+       "value": "64",
+       "highlight": false
+      },
+      {
+       "label": "2025 forecast",
+       "value": "166",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Utilities’ five-year forecasts of US peak demand growth rose from 24 gigawatts in 2022 to 166 in 2025, about 90 of it data centers, a part Grid Strategies says is likely overstated by about 25.",
+     "detail": "Grid Strategies aggregates the forecasts that utilities file with the Federal Energy Regulatory Commission, with its own adjustments; its separate 2024 headline figure, on a different basis, was 128 gigawatts. It likens 166 gigawatts to adding New York City’s peak load 15 times. On data centers, it says market analysts tracking chips and projects expect growth unlikely to need much more than 65 gigawatts through 2030, against about 90 in the utility forecasts.",
+     "source_label": "Grid Strategies, National Load Growth Report 2025",
+     "source_url": "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf",
+     "source_published": "2022–2025",
+     "source_accessed": "2026-12-05",
+     "id": "forecast-us-peak-demand-growth-over"
+    },
+    {
+     "label": "Virginia’s data center sales tax exemption",
+     "viz": "bar",
+     "wide": false,
+     "value": "1.4",
+     "unit": "$ billion",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Virginia’s sales tax exemption for data center equipment saved data centers an estimated $1.4 billion in fiscal 2025, 78 percent of the state’s economic development incentive spending that year.",
+     "detail": "The cost averaged $812 million a year over fiscal 2021 to 2025, more than doubling between fiscal 2023 and 2025, and made up 60 percent of Virginia’s incentive spending over fiscal 2016 to 2025. The Joint Legislative Audit and Review Commission, the legislature’s auditor, estimates the exemption returns 22 cents in state revenue for each dollar of forgone tax, a net cost of about $632 million a year over fiscal 2021 to 2025. The 2026 General Assembly debated repealing the exemption, kept it, and added a new tax on data centers’ electricity consumption.",
+     "source_label": "Joint Legislative Audit and Review Commission (Virginia), Economic Development Incentives 2026",
+     "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt623.pdf",
+     "source_published": "FY2025",
+     "source_accessed": "2026-12-05",
+     "id": "virginia-s-data-center-sales-tax"
+    },
+    {
+     "label": "Water consumed by US data centers, 2023",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "billion L",
+     "series": [
+      {
+       "label": "Direct, on site",
+       "value": "66",
+       "highlight": true
+      },
+      {
+       "label": "Via power plants",
+       "value": "800",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "US data centers consumed about 66 billion liters of water directly in 2023, mostly evaporated in cooling, and about 800 billion liters indirectly at the power plants that supply them.",
+     "detail": "Consumption means water withdrawn and not returned, the measure that matters for local supplies; 66 billion liters is about 17.4 billion US gallons, up from 21.2 billion liters in 2014. Hyperscale and colocation facilities accounted for 84 percent of direct use, and the laboratory projects hyperscale facilities alone could consume 60 to 124 billion liters by 2028. The indirect figure depends on the grid mix, since thermoelectric plants evaporate cooling water and hydroelectric reservoirs lose water to evaporation, and it does not count data centers’ own power purchase agreements or on-site generation.",
+     "source_label": "Lawrence Berkeley National Laboratory, 2024 United States Data Center Energy Usage Report",
+     "source_url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "water-consumed-by-us-data-centers"
+    },
+    {
+     "label": "On-site gas power planned for US data centers",
+     "viz": "bar",
+     "wide": false,
+     "value": "47",
+     "unit": "GW",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "The IEA counts 47 gigawatts of on-site natural gas power projects for US data centers under development or proposed in 2026; other trackers, counting differently, find 115 to 177 gigawatts.",
+     "detail": "Rather than wait years for a grid connection, developers increasingly build their own gas turbines or engines next to the data center, a model known as bring your own power. The IEA notes a surge in global gas turbine orders, part of it tied to data centers. MIT Technology Review counted more than 100 proposed off-grid gas plants for US data centers totaling 115 gigawatts, most proposed since early 2025; Earthjustice and the Better Data Center Project counted about 177 gigawatts of planned gas in such proposals, about four-fifths of all the generation they plan over five years. The same IEA presentation shows technology companies remain the largest corporate buyers of renewable power and have signed contracts for existing nuclear plants and small modular reactors.",
+     "source_label": "International Energy Agency, “Key questions on energy and AI” presentation (June 11, 2026)",
+     "source_url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2026/06/Key-questions-on-energy-and-AI.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "on-site-gas-power-planned-for"
+    },
+    {
+     "label": "Americans who say data centers are mostly bad, by area",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Environment",
+       "value": "54",
+       "highlight": false
+      },
+      {
+       "label": "Energy costs",
+       "value": "50",
+       "highlight": true
+      },
+      {
+       "label": "Quality of life",
+       "value": "49",
+       "highlight": false
+      },
+      {
+       "label": "Local jobs",
+       "value": "24",
+       "highlight": false
+      },
+      {
+       "label": "Tax revenue",
+       "value": "21",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Half of US adults said in August 2026 that data centers are mostly bad for home energy costs, up from 38 percent in January; for quality of life nearby, the share rose from 30 to 49 percent.",
+     "detail": "In January 2026 the shares saying mostly bad were 39 percent for the environment, 15 for local jobs and 12 for local tax revenue. In August, 4 percent said data centers are mostly good for the environment, home energy costs or quality of life nearby, while 22 percent said mostly good for local jobs and 22 percent for tax revenue; the rest said neither, were not sure, or had not heard of data centers. The share who had heard nothing about them fell from 25 to 12 percent. Views turned more negative in both parties, and Republicans remain more favorable than Democrats on jobs and taxes. The August survey reached 10,548 adults.",
+     "source_label": "Pew Research Center (September 22, 2026)",
+     "source_url": "https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "americans-who-say-data-centers-are"
+    },
+    {
+     "label": "States with dedicated data center tax incentives",
+     "viz": "bar",
+     "wide": false,
+     "value": "38",
+     "unit": "of 50 states",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "At least 38 US states had dedicated tax incentives for data centers as of April 2026, by Ballotpedia’s count.",
+     "detail": "The usual incentive is an exemption from state and local sales tax on servers, cooling and electrical equipment, which a data center replaces every few years; counties often add property tax abatements. Good Jobs First, a watchdog that opposes these exemptions, reports that Georgia, Virginia and Texas each lose $1 billion or more a year to them and that 14 states do not disclose what they lose (Stateline, April 2026).",
+     "source_label": "Ballotpedia News (December 3, 2026)",
+     "source_url": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "states-with-dedicated-data-center-tax"
+    },
+    {
+     "label": "New load the US grid could absorb with flexible use",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "GW",
+     "series": [
+      {
+       "label": "Curtailed 0.25%",
+       "value": "76",
+       "highlight": false
+      },
+      {
+       "label": "Curtailed 0.5%",
+       "value": "98",
+       "highlight": true
+      },
+      {
+       "label": "Curtailed 1%",
+       "value": "126",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "A Duke University study estimated the US grid could absorb about 98 gigawatts of new load, such as data centers, without new peak capacity if that load cut its use about 0.5 percent of the time.",
+     "detail": "At 0.25 percent, about 85 hours a year with an average event of 1.7 hours, the figure is 76 gigawatts; at 1 percent, 126. Most of the year grids run well below the peak they are built for, so a data center that throttles or switches to backup power in the few peak hours needs far less new generation. Among the 22 balancing authorities studied, PJM had the largest headroom at 0.5 percent, 18 gigawatts. Critics note that the study measures system-wide headroom, not whether local transmission can reach a given site, and that many AI data centers have been unwilling to accept interruptible service. Texas’s 2025 Senate Bill 6 requires new large loads to accept curtailment in grid emergencies, and PJM is developing a “connect and manage” framework on the same principle.",
+     "source_label": "Nicholas Institute, Duke University, “Rethinking Load Growth”",
+     "source_url": "https://nicholasinstitute.duke.edu/publications/rethinking-load-growth",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "new-load-the-us-grid-could"
+    },
+    {
+     "label": "Alphabet’s water consumption",
+     "viz": "bar",
+     "wide": false,
+     "value": "10.9",
+     "unit": "bn gallons",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Alphabet, Google’s parent company, consumed about 10.9 billion gallons of water in 2025, worldwide, across all its operations, out of 14.7 billion gallons withdrawn.",
+     "detail": "The assured figures are 14,689 million gallons withdrawn, 3,820 million discharged and 10,869 million consumed, excluding seawater, with total energy consumption of 44,046,500 megawatt-hours. Coverage of Google’s 2026 Environmental Report put the rise in water consumption at about 34 percent over 2024 and the rise in electricity use at 37 percent, the largest in the company’s history (Axios, June 2026). Google is one of the few data center operators that report water use by facility. Because the figure covers the whole company worldwide, it does not compare with the US-only data center totals in Lawrence Berkeley National Laboratory’s estimates.",
+     "source_label": "Alphabet, FY2025 Environmental Indicators assurance letter",
+     "source_url": "https://sustainability.google/files/6b09a7cbecbf228f4d30ad089301578eb599425e/alphabet-fy2025-environmental-indicators-assurance-letter.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "alphabet-s-water-consumption"
+    },
+    {
+     "label": "Data centers’ share of Ireland’s metered electricity",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2015",
+       "value": "5",
+       "highlight": false
+      },
+      {
+       "label": "2017",
+       "value": "7",
+       "highlight": false
+      },
+      {
+       "label": "2019",
+       "value": "9",
+       "highlight": false
+      },
+      {
+       "label": "2021",
+       "value": "14",
+       "highlight": false
+      },
+      {
+       "label": "2022",
+       "value": "18",
+       "highlight": false
+      },
+      {
+       "label": "2023",
+       "value": "21",
+       "highlight": false
+      },
+      {
+       "label": "2024",
+       "value": "22",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "23",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Data centers used 23 percent of Ireland’s metered electricity in 2025, up from 5 percent in 2015, against 18 percent for all urban homes.",
+     "detail": "Ireland is the clearest case of a small grid hosting a large cluster of data centers, mostly around Dublin. Data center consumption rose 10 percent in 2025, from 6,973 to 7,663 gigawatt-hours, while total metered consumption rose 3.4 percent. The grid operator, EirGrid, effectively stopped approving new data center connections in the Dublin area from 2022, and in December 2025 the Commission for Regulation of Utilities decided that new data centers must bring on-site or nearby generation or storage matching their demand. Critics cite Ireland as a warning about unchecked growth; supporters cite it as a country that kept growing its digital economy by setting conditions rather than banning.",
+     "source_label": "Central Statistics Office (Ireland), Data Centres Metered Electricity Consumption 2025",
+     "source_url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/",
+     "source_published": "2015–2025",
+     "source_accessed": "2026-12-05",
+     "id": "data-centers-share-of-ireland-s"
+    },
+    {
+     "label": "US data center projects blocked or delayed by local opposition",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "$ billion",
+     "series": [
+      {
+       "label": "Q1 2026",
+       "value": "130",
+       "highlight": false
+      },
+      {
+       "label": "Q2 2026",
+       "value": "68",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Data Center Watch found local opposition blocked or delayed at least 45 US projects worth $68 billion in the second quarter of 2026; its first-quarter report counted 75 worth about $130 billion.",
+     "detail": "Data Center Watch, a research project of the firm 10a Labs that describes itself as nonpartisan, tracks local fights from news reports and public records. Its first-quarter report said that quarter alone roughly matched the scale of all of 2025, with opposition groups active in 49 states. Dollar values are developers’ announced investment figures, which can be inflated or speculative, and delayed projects may still be built. Developers often move to another site rather than abandon a project, so the figures measure local friction, not lost national investment.",
+     "source_label": "Data Center Watch (10a Labs), Q2 2026 report",
+     "source_url": "https://datacenterwatch.org/q2-2026",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-data-center-projects-blocked-or"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Do data centers raise household electricity bills?",
+    "kind": "empirical",
+    "why": "Retail prices have risen fastest in the PJM states, where many data centers cluster, yet studies of the years through 2024 found faster demand growth went with smaller price rises. Which pattern holds may turn on the period, the market and rate design.",
+    "detail": "Those who see data centers raising bills point to markets where one price is set for everyone. In PJM, the grid’s independent market monitor attributes a large share of recent capacity charges to data center demand, and those charges reach every household in the region. When turbines and transformers are back-ordered for years and supply cannot respond, each new data center bids up the price for all, as Harvard’s Ari Peskoe has argued. Utilities have also charged all customers for transmission built to connect data centers, and studies that end in 2024 miss the period when the AI buildout reached wholesale prices.\n\nThose who say data centers can lower bills note that a grid is mostly fixed costs, and a large customer running around the clock spreads them over more sales. The Electric Power Research Institute found data center growth associated with residential rates about 6 percent lower on average from 2019 to 2024; Lawrence Berkeley National Laboratory found load growth correlated with lower rates and traced recent increases mainly to spending on poles and wires and recovery from extreme weather; and Columbia’s Center on Global Energy Policy, in work supported by Google.org, found the fastest-growing states generally saw smaller price rises or real declines. On this view PJM’s trouble is market design and slow approval of new supply, not data centers as such.",
+    "lean_label_a": "Raise bills",
+    "lean_label_b": "Can lower bills",
+    "id": "do-data-centers-raise-household-electricity"
+   },
+   {
+    "text": "Can rules make data centers pay their full cost, or will costs still reach households?",
+    "kind": "empirical",
+    "why": "Nearly every side now says data centers should pay their own way. The dispute is whether tariffs, contracts and pledges keep costs off other customers, or whether market-wide price rises and stranded plants leak through anyway.",
+    "detail": "Those who trust well-designed rules point to the large-load tariffs that utilities and regulators have adopted since 2024, more than 100 by the Data Center Coalition’s count, which require long contracts, payment for a minimum share of reserved power whether it is used or not, collateral and exit fees. Florida’s 2026 law requires utilities to charge large users their full cost of service. Developers increasingly bring their own generation or agree to cut use at peaks, which shrinks the costs to be shared, and a data center on such terms pays more than it costs to serve, helping cover fixed costs for everyone else.\n\nThose who doubt it note that the pledge seven AI companies made to the White House in March 2026 is voluntary and has no enforcement mechanism. Even a perfect tariff for one data center cannot stop the market-wide effect: when data centers bid for scarce capacity, the price rises for every buyer. Utilities earn a return on what they build, so they have reason to build for forecast load that may never arrive, and plants built for a boom that slows could be left for remaining customers to pay off.",
+    "lean_label_a": "Rules can protect",
+    "lean_label_b": "Costs will spread",
+    "id": "can-rules-make-data-centers-pay"
+   },
+   {
+    "text": "Should governments pause new data centers until rules are in place?",
+    "kind": "value",
+    "why": "Pauses are the most visible tool in the fight, used by states and towns and proposed in Congress. Both sides want rules on cost, water and siting; they disagree on whether building should stop while the rules are written.",
+    "detail": "Most pauses adopted so far are narrow and temporary: state pauses cover permits for the largest projects or tax incentives rather than all construction, and run for a set term or until standards are written. A national bill introduced in March 2026 by Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez is broader, lasting until federal safeguards on AI itself are in place.\n\nSupporters of pausing argue that utility commissions, zoning boards and environmental reviews were designed for slow load growth, and that a gigawatt campus approved under today’s rules carries its costs and impacts for decades. Opponents argue that each harm has a direct remedy, from large-load tariffs to faster approval of new generation and disclosure rules, that can be adopted while construction continues, and that a pause forfeits jobs, tax revenue and investment to other states or countries, China among them. They also warn that an open-ended pause tied to broad conditions works as a ban.",
+    "lean_label_a": "Pause until rules",
+    "lean_label_b": "Rules, no pause",
+    "id": "should-governments-pause-new-data-centers"
+   },
+   {
+    "text": "Should local communities be able to say no to a data center?",
+    "kind": "value",
+    "why": "County boards and city councils make most US siting decisions, and residents have fought projects through lawsuits, recalls and ballot measures. Federal officials, some states and the industry see national infrastructure that local vetoes should not block.",
+    "detail": "Those who favor local control argue that the people who hear a facility’s fans day and night, see their roads torn up and their landscape turned industrial should have the final say, and that promised jobs and taxes are often overstated while the burdens are concrete. A finished data center employs relatively few people once construction ends, though industry-commissioned studies count far more jobs supported through spending ripples. Florida’s 2026 law, signed by a Republican governor, explicitly kept local power to deny projects, and local-control advocates object to the administration’s proposal to site data centers on federal land, which would cut communities out.\n\nThose who favor state or national authority argue that every essential facility, from power plants to highways, has neighbors who would rather it went elsewhere, and that a system of local vetoes ends with nothing built anywhere. Local decisions can also push costs outward: a county can approve a project for its tax base while a utility’s other customers pay for the wires, or block one to protect property values while the region needs the investment. On this view, states and the federal government should set clear standards for noise, water and cost, and projects that meet them should go ahead.",
+    "lean_label_a": "Let towns decide",
+    "lean_label_b": "Wider standards",
+    "id": "should-local-communities-be-able-to"
+   },
+   {
+    "text": "Should data centers be allowed to run on new gas power?",
+    "kind": "value",
+    "why": "Gas turbines can be installed faster than most alternatives and run around the clock, and many developers are building them beside data centers. Clean-energy advocates say this locks in decades of emissions and local air pollution.",
+    "detail": "Those who accept gas argue that AI data centers need firm power now and that gas is the only source that can be built at scale within a few years: wind and solar need storage and transmission that take longer, and new nuclear plants are a decade away. Companies that build their own gas generation spare the grid and other customers the cost of serving them, gas displaces coal in many regions, and delay simply moves the computing to countries with dirtier grids.\n\nThose who want clean power only argue that new gas plants lock in emissions for decades and put air pollution on the communities beside them, and that requiring new clean supply, plus curtailment when the grid is stressed, would protect both the climate and ratepayers. Both sides face the same constraint: gas turbines, like grid connections for wind, solar and storage, are back-ordered for years.",
+    "lean_label_a": "Allow new gas",
+    "lean_label_b": "Clean power only",
+    "id": "should-data-centers-be-allowed-to"
+   },
+   {
+    "text": "Should states give data centers tax breaks?",
+    "kind": "value",
+    "why": "Most states offer data centers tax breaks, usually a sales tax exemption on servers and equipment, and the cost has grown with the boom. Defenders say they win decades of property taxes; critics say they pay rich companies for investments made anyway.",
+    "detail": "Defenders argue that data centers are mobile investments and that sales tax on servers, which are replaced every few years, would make a state uncompetitive against neighbors that exempt them. Once built, a data center pays large property taxes on buildings and equipment while asking little of local services: no schoolchildren, and little traffic once it is running. Virginia’s legislative auditors still rank its exemption second among the state’s incentives in economic benefit, after grants, and ending exemptions unilaterally, defenders say, sends projects and their tax base across the border.\n\nCritics argue that the companies receiving the breaks are among the most profitable in history and choose sites for power, land, fiber and speed, not sales tax. The same Virginia auditors now estimate that only about half of the state’s data center activity happened because of the exemption, not 90 percent or more as earlier assumed. Microsoft has said it will not ask localities to reduce its property tax rates, which critics read as a sign the incentives are not needed. With data centers already adding to utility costs, they say, taxpayers should not also pay them to come.",
+    "lean_label_a": "Keep incentives",
+    "lean_label_b": "End tax breaks",
+    "id": "should-states-give-data-centers-tax"
+   },
+   {
+    "text": "Is data center water use a serious local problem?",
+    "kind": "empirical",
+    "why": "Water is often the most emotive issue in local fights, especially in dry regions. National totals are modest next to farming; the dispute is over local and seasonal strain, and whether water-saving designs will spread without rules.",
+    "detail": "Those who see a serious problem argue that national totals hide local effects: a large campus using evaporative cooling can draw millions of gallons on a hot day, often from the same aquifer or municipal system as nearby homes and farms, and often in regions already in drought, such as Arizona, Texas and northern Mexico. Development agreements frequently keep a data center’s water use confidential, so residents cannot judge the risk before a project is approved. Counting the water evaporated at the power plants that serve data centers multiplies the total roughly twelvefold.\n\nThose who think the concern is overstated note that direct use is a small fraction of national water use. Closed-loop liquid cooling, now common in new AI facilities, recirculates water and uses very little, at the cost of somewhat more electricity, and operators increasingly use reclaimed wastewater. Microsoft has pledged to replenish more water than it uses. On this view the answer is disclosure and local water standards, not opposition to data centers as such.",
+    "lean_label_a": "Serious problem",
+    "lean_label_b": "Manageable",
+    "id": "is-data-center-water-use-a"
+   },
+   {
+    "text": "Is the forecast surge in data center demand real?",
+    "kind": "empirical",
+    "why": "Grid operators buy capacity and utilities build plants against demand forecasts, and customers pay for what is built. An overestimate leaves stranded costs, an underestimate risks shortages, and whether AI spending keeps its pace is uncertain.",
+    "detail": "Those who take the forecasts seriously point to money already committed: by the International Energy Agency’s count, five technology companies’ capital spending, largely on data centers, now exceeds global investment in oil and gas production, and data center electricity use grew almost 20 percent worldwide in 2025. AI agents that carry out tasks use many times more electricity per request than simple text generation, according to the IEA, and on this view shortages of turbines and transformers, not a lack of demand, are what slow the buildout.\n\nThose who doubt the forecasts note that developers routinely shop the same project to several utilities, so utility queues count it more than once. Gains in the efficiency of chips and models have repeatedly come faster than expected, and much of the spending rests on AI revenue that has not yet arrived. If the boom slows, the plants, pipelines and lines built for it stay on customers’ bills, which is why skeptics want data centers to sign binding contracts and pay up front.",
+    "lean_label_a": "Demand is real",
+    "lean_label_b": "Overestimated",
+    "id": "is-the-forecast-surge-in-data"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Allow data centers bound to pay their own way",
+    "color_key": "green",
+    "steelman": "Data centers can be good neighbors and good customers, but only when the terms are written into law and rates, not left to promises.",
+    "detail": "The problem is not the buildings but a utility system built to spread costs across all customers. It lets a handful of the world’s richest companies shift the cost of their power plants, lines and grid upgrades onto households and small businesses, often through special contracts that regulators approve with little analysis; Harvard’s Electricity Law Initiative found dozens of them in nearly 50 regulatory proceedings. So make cost causation binding: data centers pay for the generation and wires built for them, sign long contracts with minimum payments and exit fees so no one inherits stranded plants if the boom fades, disclose their deals and water use, and accept curtailment when the grid is stressed. Local governments keep the power to set noise and setback rules and to say no, and tax incentives are reexamined rather than granted by default.\n\nBinding terms work where they have been tried. In 2025 Ohio’s regulators required new data centers above 25 megawatts in AEP Ohio’s territory to pay for at least 85 percent of the capacity they reserve for up to 12 years, over the objections of Amazon, Google and the industry’s trade group, and the utility then lifted its pause on new data center agreements. We reject both the voluntary pledge, which cannot be enforced, and the blanket ban, which forgoes investment that well-regulated projects deliver. Among us, some would pause approvals briefly while rules are written, as New York did, and others would write them while approvals continue, as Florida and Ohio did.",
+    "proponents": "Governor Ron DeSantis; Harvard Electricity Law Initiative; Governor Kathy Hochul",
+    "id": "allow-data-centers-on-binding-terms"
+   },
+   {
+    "name": "Pause new data centers pending protections",
+    "color_key": "blue",
+    "steelman": "The buildout is outrunning every institution meant to govern it; a pause is how the rules come before the projects instead of after them.",
+    "detail": "Gigawatt campuses are approved by county boards in a few meetings, connected to grids whose costs then rise for everyone, and supplied by new gas plants and water sources no one voted for, while the companies keep their power contracts and water use secret. Every month that building continues under the old rules locks in projects for decades. A moratorium is not a ban. Communities competing one at a time for investment will always accept weak terms; a common pause restores their bargaining power and gives legislatures time to set standards for cost, water, noise, pollution and disclosure that every project must meet. The pause should last until those protections are law.\n\nThe benefits go to a few of the most valuable companies in history and the burdens to neighbors and ratepayers, and voluntary pledges are exactly what a pause is meant to replace. When voters have been asked directly, they have chosen limits almost every time. A pause can also be put to use: during Texas’s 2026 pause, the state grid operator gathered community impact information on 465 projects. Among us, views differ on length and conditions: local and state pauses tie the pause to specific rules, while the national bill in Congress ties it to broader safeguards on AI itself and on how its gains are shared.",
+    "proponents": "Food & Water Watch; Senator Bernie Sanders; Representative Alexandria Ocasio-Cortez; Stop Data Centers Coalition; Gina Hinojosa; Maine Legislature",
+    "id": "pause-new-data-centers-until-protections"
+   },
+   {
+    "name": "Build data centers fast with power to match",
+    "color_key": "amber",
+    "steelman": "The country that builds AI’s infrastructure will lead for decades; the bottleneck is power supply, and the answer to higher prices is more supply, not less demand.",
+    "detail": "The United States has the companies, the capital and the chips; what it lacks is power, and what holds it back is the slow approval of power plants, transmission lines and grid connections, not demand. Data centers are large, steady customers that spread the grid’s fixed costs over more sales, and where supply has been allowed to grow, as in Texas, prices have stayed comparatively low even as data centers arrived. The PJM price spike reflects a market that retired plants faster than it approved new ones; the cure is faster interconnection and more generation, which the companies are paying for under the White House pledge and a spreading set of large-load tariffs, and increasingly by bringing their own.\n\nAs the Data Center Coalition and the plumbers’ union put it, “halting construction will not fix the grid nor lower anyone’s electricity bill.” Moratoria and local bans forgo construction jobs, decades of property taxes and the investment itself, which moves to the next state or abroad, and China is not pausing. Speed permitting for every kind of generation, gas now and nuclear, geothermal and renewables as they come; let data centers connect quickly on flexible terms; and keep a patchwork of local vetoes from blocking a national buildout. Among us, views differ on tax incentives and on how far to rely on gas, and some also favor binding large-load tariffs.",
+    "proponents": "The White House; Data Center Coalition; Information Technology and Innovation Foundation; United Association of plumbers and pipefitters; Interior Secretary Doug Burgum",
+    "id": "build-data-centers-fast-and-expand"
+   },
+   {
+    "name": "Power data centers only with new clean energy",
+    "color_key": "rust",
+    "steelman": "The companies building AI can afford new wind, solar, geothermal, storage and nuclear; letting them burn new gas instead puts the cost on everyone else.",
+    "detail": "The question is not only whether data centers are built but what they burn. These are among the richest companies in the world, with net-zero pledges and long horizons, yet much of the buildout runs on new gas: utilities propose fleets of gas plants to serve single campuses, and developers install turbines on site to skip the grid queue, often with less efficient, more polluting equipment and permits that skirt clean air rules. That locks in emissions just as the power sector was decarbonizing, puts the health costs on the mostly rural and often low-income communities next to the plants, and leaves ratepayers exposed to gas price swings and to stranded plants if the boom fades. Earthjustice estimates that pollution from bring-your-own-power gas plants could cause $5 billion to $10 billion a year in health damages, and Meta’s and Google’s reported emissions rose 45 and 18 percent in their 2026 reports, by MIT Technology Review’s summary.\n\nNew data centers should bring new, additional clean power, matched hour by hour where possible, pay for the transmission it needs, and curtail use when the grid is stressed. That protects the climate and the household bill at once, since new clean supply, not new demand competing for old supply, is what keeps prices down. Among us, some accept existing and advanced nuclear as clean firm power, and some also back local pauses where rules are absent.",
+    "proponents": "Earthjustice; Natural Resources Defense Council; Sierra Club",
+    "id": "power-data-centers-only-with-new"
+   }
+  ],
+  "crux": {
+   "lead": "Will the costs of AI data centers fall on the companies that build them, or on everyone else?",
+   "lead_highlight": "on the companies that build them, or on everyone else",
+   "subtitle": "Almost every side agrees that data centers should cover what they cost. If binding rules can make that happen as fast as they are built, most of the fight is over terms. If not, the question becomes how much in higher bills, strained water and land, and pollution the computing is worth, and who decides.",
+   "empirical": "This half can be tested over the next few years. Large, steady customers have at times lowered average rates by spreading a grid’s fixed costs; when supply cannot keep up, new demand has instead raised prices for everyone. The test is whether binding contracts, rules to bring their own power, flexible connections and faster approval of new supply hold bills flat where data centers cluster, and whether forecast demand arrives.",
+   "values": "No evidence on bills settles how to weigh a national economic gain against local and environmental costs, or who decides. Some give most weight to competitiveness, investment and jobs, and accept local burdens and some fossil fuel as the price of speed; others weigh consent, fairness to ratepayers and a community’s right to refuse; others weigh the climate and the health of people living near new plants."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "See how Americans view data centers",
+    "description": "Pew Research Center’s 2026 surveys of what Americans think data centers do to energy costs, the environment, local jobs and quality of life, and how those views shifted.",
+    "url": "https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/",
+    "for_position": null,
+    "id": "see-how-americans-view-data-centers"
+   },
+   {
+    "kind": "local",
+    "title": "Find your state utility commission",
+    "description": "State utility commissions decide what data centers pay for power and grid upgrades, usually in public proceedings that take comments from residents. This list links to each state’s commission.",
+    "url": "https://www.puc.pa.gov/about-the-puc/national-list-of-utility-commissions/",
+    "for_position": null,
+    "id": "find-your-state-utility-commission"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read how data center costs reach utility bills",
+    "description": "The Harvard Electricity Law Initiative’s study of how special utility contracts can shift data centers’ power costs to other customers, with recommendations for regulators.",
+    "url": "https://eelp.law.harvard.edu/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-tech/",
+    "for_position": "Allow data centers bound to pay their own way",
+    "id": "read-how-data-center-costs-reach"
+   },
+   {
+    "kind": "policy",
+    "title": "Support a national moratorium on new data centers",
+    "description": "Food & Water Watch’s campaign letter calling for a halt to the approval and construction of new hyperscale data centers nationwide, signed by more than 520 organizations.",
+    "url": "https://www.foodandwaterwatch.org/national-data-center-moratorium",
+    "for_position": "Pause new data centers pending protections",
+    "id": "support-a-national-moratorium-on-new"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Hear the data center industry’s case",
+    "description": "The Data Center Coalition, the trade group of data center operators, publishes its policy positions, economic studies and responses to moratorium proposals.",
+    "url": "https://www.datacentercoalition.org/",
+    "for_position": "Build data centers fast with power to match",
+    "id": "hear-the-data-center-industry-s"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the case against gas-powered data centers",
+    "description": "Earthjustice and the Better Data Center Project’s October 2026 report on bring-your-own-power gas plants for data centers, their pollution and their effect on bills.",
+    "url": "https://earthjustice.org/feature/data-center-byop-energy-report",
+    "for_position": "Power data centers only with new clean energy",
+    "id": "read-the-case-against-gas-powered"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Follow PJM’s capacity auctions",
+    "description": "The grid operator’s capacity market page, with auction schedules and results for the 13-state region whose recent auctions have cleared at the price cap.",
+    "url": "https://www.pjm.com/markets-and-operations/rpm",
+    "for_position": null,
+    "id": "follow-pjm-s-capacity-auctions"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Understand what drives electricity prices",
+    "description": "Columbia University’s Center on Global Energy Policy on when new demand such as data centers raises or lowers electricity prices; the work was supported by Google.org.",
+    "url": "https://www.energypolicy.columbia.edu/publications/electricity-affordability-and-load-growth-diagnosing-and-fixing-the-problem/",
+    "for_position": null,
+    "id": "understand-what-drives-electricity-prices"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Track local fights over data centers",
+    "description": "Data Center Watch, a research project of 10a Labs, tracks US projects blocked or delayed by local opposition and publishes quarterly reports.",
+    "url": "https://www.datacenterwatch.org/",
+    "for_position": null,
+    "id": "track-local-fights-over-data-centers"
+   }
+  ]
+ }
 }

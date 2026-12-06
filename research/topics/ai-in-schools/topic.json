@@ -1,12 +1,14 @@
 {
  "slug": "ai-in-schools",
  "title": "AI in Schools",
- "status": "not_started",
- "authored_at": null,
- "published_at": null,
+ "status": "published",
+ "authored_at": "2026-12-05T12:57:07+00:00",
+ "published_at": "2026-12-06T02:09:27.524524+00:00",
  "reviewed_at": [],
  "scope": "Whether and how students and teachers should use AI: banning chatbots or teaching with them, cheating and assessment, AI tutors, and what children still need to learn for themselves.",
  "primary_category": "society",
+ "icon": "student",
+ "primary_image_prompt": "A minimalist flat vector-style icon illustration, in a clean editorial line-art style: one compact classroom scene grouped in the center with wide white margins, nothing touching the edges: a classic student school desk with its attached chair, seen at a three-quarter angle, as the dominant focal mass, filled, standing on the crest of a small rounded hill whose curved edges end well inside the frame; on the desktop an open laptop of medium size, its screen showing one rounded chat bubble with a small four-point sparkle and no text; an open paper notebook with blank ruled lines lying in front of the laptop and overlapping its base, a pencil resting across the notebook; a small apple at the desk's corner; the laptop's charging cord trailing off the desk and curving down across the hill to a small wall outlet at the hill's far edge.\n\nComposition: one dominant focal mass with smaller supporting elements at clearly different scales (big, medium, small); at least one element overlaps another so the scene has depth; the ground is a gentle curve, never a flat line; one connective element runs across the frame to tie the pieces together. A single coherent scene, not a row of separate objects. Centered with generous, even padding.\n\nStyle: monoline line art with ONE uniform stroke weight on every element, including the thinnest wisps and lines. Rounded line caps and corners. Confident, slightly bold strokes so it stays legible when small. No fussy internal detail.\n\nColor: a single hue, two tones only. Draw all lines in solid #9459a2, and give every major mass a clearly visible soft fill of the same hue at about 15-18% opacity, so the duotone is obviously present rather than white interiors. No other colors, no gradients, no shadows, no 3D, no texture.\n\nImportant: NO border, NO frame, NO box or outline around the scene, just the illustration on a plain white background. No text, letters, or numbers. No human figures or faces. Calm, neutral, editorial mood: show the subject plainly, neither celebrating nor warning. Also avoid: no text, no letters, no numbers, no people, no hands, no faces, no robots, no humanoid AI, no brain icon, no graduation cap, no schoolhouse, no school bus, no stack of books, no red X or prohibition signs, no check marks, no grades, no warning symbols, no frame or border, no second color",
  "categories": [
   "ai"
  ],
@@ -16,5 +18,628 @@
   "higher-education-student-debt",
   "ai-companions",
   "school-choice-public-education"
- ]
+ ],
+ "content": {
+  "overview": {
+   "summary": "Chatbots reached students before schools set rules. The central argument is whether AI builds children’s own learning or does the work for them.",
+   "scope_covered": "Generative AI in primary and secondary schools: bans and pauses, teaching with AI, cheating and assessment, AI tutors, and what children must learn unaided.",
+   "scope_excluded": "AI companion chatbots, phones and social media in schools, AI and jobs, and school choice, each on its own page. Universities appear only where the evidence comes from them.",
+   "why_now": "On September 2, 2026 New York City paused student-facing generative AI for a year from its program for two-year-olds through eighth grade, and Los Angeles moved to block it on district devices in every grade. On November 3 Google said its AI tools would be off by default for K-12 student accounts.",
+   "why_now_source_label": "Fortune, November 21, 2026",
+   "why_now_source_url": "https://fortune.com/2026/11/21/google-search-ai-overviews-schools-chicago-nyc-los-angeles-miami/"
+  },
+  "basics": {
+   "stats": [
+    {
+     "label": "US teens who have used AI chatbots for schoolwork",
+     "viz": "radial",
+     "wide": false,
+     "value": "54",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "54 percent of US teens ages 13 to 17 have used a chatbot for schoolwork, and one in ten say they do all or most of it with a chatbot’s help.",
+     "detail": "Pew surveyed 1,458 teens and one parent of each from September 25 to October 9, 2025, with a margin of error of plus or minus 3.3 points. The total adds those who do some (21 percent) or a little (23 percent) of their schoolwork with a chatbot’s help to the 10 percent who do all or most of it; 45 percent have not used chatbots this way. About four in ten or more use chatbots to research a topic or solve math problems, and 35 percent to edit something they wrote. Overall, 64 percent of teens say they use chatbots, while only about half of parents say their teen does.",
+     "source_label": "Pew Research Center, “How Teens Use and View AI”",
+     "source_url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "us-teens-who-have-used-ai"
+    },
+    {
+     "label": "Effect of a chatbot on high school math scores, with and without it",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "% vs control",
+     "series": [
+      {
+       "label": "Tutor, in practice",
+       "value": "127",
+       "highlight": false
+      },
+      {
+       "label": "Chatbot, in practice",
+       "value": "48",
+       "highlight": false
+      },
+      {
+       "label": "Chatbot, later exam",
+       "value": "−17",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Practicing math with a plain ChatGPT-style tool raised scores 48 percent while students had it and cut later exam scores 17 percent; a hint-giving tutor largely avoided the drop.",
+     "detail": "The field experiment ran in Turkish high schools in 2023 with nearly 1,000 math students. The tutor version was built to give hints rather than answers. The percentages are changes relative to a control group that had no AI, not percentage points. Without guardrails, the authors found, most students used GPT-4 as a “crutch,” asking it for answers; Knowledge at Wharton’s summary of the study says the tutor group scored about the same as the control group on the exam. It is the most cited single study in this debate: those who would restrict chatbots cite the exam loss, and those who favor designed AI tutors cite the guardrailed version.",
+     "source_label": "Bastani et al., Proceedings of the National Academy of Sciences",
+     "source_url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "effect-of-a-chatbot-on-high"
+    },
+    {
+     "label": "Strong causal studies of generative AI in education",
+     "viz": "bar",
+     "wide": false,
+     "value": "52",
+     "unit": "of 1,686",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Of 1,686 papers on AI in schooling in Stanford’s repository, 52 meet its bar for strong causal evidence; five study students in US K-12 schools.",
+     "detail": "The March 2026 version of the review found 20 such studies among 818 papers, none on students in US schools. Across uses, the reviewers write, “neither type of use consistently improves learning”; using AI to outsource academic work “can reduce students’ performance when they later work without AI,” while tools with teaching guardrails, such as tutors that give hints rather than answers, show more promise than general-purpose chatbots. Most studies measure short-term outcomes, many involve adults rather than children, and very few look at equity, wellbeing or social development. The authors caution that the findings “should not be treated as broadly generalizable across U.S. K–12 settings.”",
+     "source_label": "Stanford SCALE Initiative, “The Evidence Base on AI in K-12: A November 2026 Review”",
+     "source_url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "strong-causal-studies-of-generative-ai"
+    },
+    {
+     "label": "US public school parents backing each AI measure",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Teach AI safety",
+       "value": "85",
+       "highlight": false
+      },
+      {
+       "label": "Proof before purchase",
+       "value": "81",
+       "highlight": false
+      },
+      {
+       "label": "Train teachers in AI",
+       "value": "79",
+       "highlight": false
+      },
+      {
+       "label": "Teach AI tool use",
+       "value": "77",
+       "highlight": true
+      },
+      {
+       "label": "School-day chatbot ban",
+       "value": "71",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "In a National Parents Union poll, 77 percent of public school parents backed teaching students to use AI tools well, and 71 percent backed banning chatbots during the school day.",
+     "detail": "Echelon Insights surveyed 1,528 parents of K-12 public school students online from September 7 to 11, 2026, using a non-probability sample. The other measures were teaching students about AI safety, prohibiting schools from buying technology “not proven to be safe and effective for learning,” and training all teachers in digital and AI literacy. The same parents back lessons in AI use and keeping chatbots out of students’ hands in school hours; the union’s president, Keri Rodrigues, summed up the poll as parents not wanting “an AI free-for-all.” The National Parents Union is a parent advocacy group. Its poll asked different questions of a different sample than the Institute for Family Studies survey, so the two are not directly comparable.",
+     "source_label": "National Parents Union, poll by Echelon Insights",
+     "source_url": "https://nationalparents.org/2026/09/28/parents-reject-ai-doom-narrative-and-want-tech-taught-responsibly-in-classrooms-new-national-parents-union-poll-finds/",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-public-school-parents-backing-each"
+    },
+    {
+     "label": "US parents who say schools should not ask students to use AI at all",
+     "viz": "radial",
+     "wide": false,
+     "value": "56",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In an Institute for Family Studies poll, 56 percent of K-12 parents said schools should not ask students to use AI at all; results on this swing with how a poll words the question.",
+     "detail": "YouGov surveyed 2,000 parents with a child in a K-12 classroom from July 27 to August 13, 2026; the margin of error is 2.6 points either way. Another 26 percent wanted less AI use than now, 13 percent more, and 6 percent as much as possible. The report’s headline describes the 56 percent as parents who want AI “fully blocked,” but the underlying answer is that schools should not be asking students to use AI at all. In the same survey, 77 percent agreed AI will undermine learning and 51 percent that it will prepare children for the workforce, and about three in four supported pausing the introduction of AI into schools, including 75 percent of Republican and 72 percent of Democratic parents. The Institute for Family Studies, a think tank focused on marriage and family, supports school AI moratoriums.",
+     "source_label": "Institute for Family Studies and YouGov",
+     "source_url": "https://ifstudies.org/ifs-admin/resources/reports/ifs-report-ai-and-the-future-of-k-12-education-november2026.pdf",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-parents-who-say-schools-should"
+    },
+    {
+     "label": "Students who say more AI use for schoolwork harms critical thinking",
+     "viz": "radial",
+     "wide": false,
+     "value": "67",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "In December 2025, 67 percent of US students ages 12 to 29 agreed that the more students use AI for schoolwork, the more it harms their critical thinking.",
+     "detail": "RAND’s American Youth Panel put the statement “The more students use AI for their schoolwork, the more it will harm their critical thinking skills” to 1,214 young people enrolled from middle school through college. Agreement rose by more than 10 percentage points in ten months; RAND’s March 2026 press release gives the earlier figure as 54 percent. Among students who used AI, 60 percent expressed concern about using it for school, and female students were more likely than male students to think it harms critical thinking. The same press release reports that the share of students using AI for homework rose from 48 percent in May 2025 to 62 percent in December 2025, driven largely by middle and high school students.",
+     "source_label": "RAND Corporation, American Youth Panel",
+     "source_url": "https://www.rand.org/pubs/research_reports/RRA4742-1.html",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "students-who-say-more-ai-use"
+    },
+    {
+     "label": "US teens who say AI cheating is a regular occurrence at their school",
+     "viz": "radial",
+     "wide": false,
+     "value": "59",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "59 percent of US teens say classmates use AI to cheat at least somewhat often, and about a third say extremely or very often; 14 percent say rarely or never.",
+     "detail": "Pew asked teens from September 25 to October 9, 2025 how often they think students at their school use AI chatbots to cheat; 15 percent were unsure. Among teens who have themselves used chatbots for schoolwork, 76 percent say students at their school use them to cheat at least sometimes. The figure is teens’ perception of their peers, not a measured cheating rate.",
+     "source_label": "Pew Research Center, “How Teens Use and View AI”",
+     "source_url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "us-teens-who-say-ai-cheating"
+    },
+    {
+     "label": "US K-12 educators who used AI tools for their work",
+     "viz": "radial",
+     "wide": false,
+     "value": "59",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "59 percent of US K-12 educators used AI tools in their work in the 2025-26 school year, about the same as the 60 percent of teachers the year before.",
+     "detail": "Gallup, with the Walton Family Foundation and The Mattering Institute, surveyed 1,952 K-12 educators, including teachers, paraprofessionals and other classroom staff, from July 28 to August 14, 2026. Among those who used AI, 13 percent said it gave them a lot more time for the parts of teaching that matter most and 51 percent somewhat more; 7 percent said it cost them time and 29 percent that it made no difference. Use was highest among educators aged 40 to 59 and lowest among those 60 and older. The 2024-25 figure comes from Gallup’s June 2025 survey of 2,232 public school teachers, so the two years cover slightly different groups.",
+     "source_label": "Gallup, Walton Family Foundation and The Mattering Institute",
+     "source_url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-time-matters-most.aspx",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-k-12-educators-who-used"
+    },
+    {
+     "label": "US teachers’ guidance from school leaders on using AI",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Formal guidance",
+       "value": "18",
+       "highlight": true
+      },
+      {
+       "label": "Informal only",
+       "value": "48",
+       "highlight": false
+      },
+      {
+       "label": "None at all",
+       "value": "34",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "18 percent of US public school teachers say school leaders have given them formal guidance on how to use AI tools; 34 percent say they have had none at all.",
+     "detail": "Gallup and the Walton Family Foundation surveyed 2,069 public school teachers from February 9 to March 2, 2026, asking about guidance across ten AI-related tasks; the margin of error is plus or minus 2.5 points. Set beside teachers’ own use of AI, the figures show adoption running ahead of school rules. Students describe the same gap: in RAND’s December 2025 survey, about one-third said their school had a schoolwide AI policy. And in a 2025 Center for Democracy & Technology survey, only one in ten teachers said they had received training or information on how to respond if they suspect a student’s AI use is harming their wellbeing.",
+     "source_label": "Gallup and the Walton Family Foundation, “Teaching for Tomorrow”",
+     "source_url": "https://news.gallup.com/poll/710534/teachers-receive-no-formal-guidance.aspx",
+     "source_published": "2026",
+     "source_accessed": "2026-12-05",
+     "id": "us-teachers-guidance-from-school-leaders"
+    },
+    {
+     "label": "Learning gain from a six-week AI tutoring program in Nigeria",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "SD",
+     "series": [
+      {
+       "label": "Total score",
+       "value": "0.31",
+       "highlight": true
+      },
+      {
+       "label": "English",
+       "value": "0.23",
+       "highlight": false
+      },
+      {
+       "label": "School exam",
+       "value": "0.21",
+       "highlight": false
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "Secondary students in Edo State who used a teacher-guided GPT-4 tutor after school for six weeks scored 0.31 standard deviations higher than those who did not.",
+     "detail": "The randomized trial, run in June and July 2024, gave first-year senior secondary students in nine public schools in Benin City twelve 90-minute after-school sessions in computer labs, using Microsoft Copilot, powered by GPT-4, with prompts written to make it act as a tutor rather than hand out answers. The total score combined English, the main outcome, with AI knowledge and digital skills; the program also raised end-of-term school exam scores. The authors estimate the gains equal 1.5 to 2 years of “business-as-usual” schooling in Nigeria and place the program among the most cost-effective education interventions they compared. Effects were largest for girls and for students who started with higher scores. Supporters of AI tutoring cite it as evidence that guided AI can work at low cost where teachers are scarce; skeptics note that it was a short, supervised pilot and that part of the gain was on AI knowledge itself.",
+     "source_label": "De Simone et al., World Bank Policy Research Working Paper 11125",
+     "source_url": "https://econpapers.repec.org/RePEc:wbk:wbrwps:11125",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "learning-gain-from-a-six-week"
+    },
+    {
+     "label": "Gain in math mastery when human tutors get an AI assistant",
+     "viz": "bar",
+     "wide": false,
+     "value": "4",
+     "unit": "pct. points",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Students whose human tutors had an AI helper suggesting how to respond were 4 percentage points more likely to master the math, and up to 9 points with weaker tutors.",
+     "detail": "The randomized trial ran in 2024 in a virtual, in-school math tutoring program serving students in Title I schools; the larger gains were for students of lower-rated, less experienced tutors. J-PAL’s summary gives mastery rates of 66 percent with the tool and 62 percent without, among 1,013 students and 783 tutors; versions of the paper report different sample sizes. The authors estimate the tool cost about $20 per tutor per year. The study tests AI that supports a human tutor rather than talking to the child directly, the kind of use Stanford’s evidence review finds most consistently promising for educators.",
+     "source_label": "Wang, Ribeiro, Robinson, Loeb and Demszky, “Tutor CoPilot,” arXiv",
+     "source_url": "https://arxiv.org/abs/2410.03017",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "gain-in-math-mastery-when-human"
+    },
+    {
+     "label": "AI-writing detectors’ false-positive rate on non-native English essays",
+     "viz": "radial",
+     "wide": false,
+     "value": "61.3",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Seven popular AI-writing detectors, on average, labeled 61.3 percent of essays by non-native English writers as machine-written.",
+     "detail": "The researchers ran 91 human-written essays from the TOEFL English test through seven widely used detectors in 2023: 97.8 percent were flagged by at least one detector and 19.8 percent by all seven. The same detectors accurately classified writing by native English speakers, and simple prompting strategies could both reduce the bias and slip AI-written text past the detectors. The authors caution against using detectors in educational settings. Detectors are common in schools all the same: in a 2024 Center for Democracy & Technology survey, 68 percent of US teachers said they regularly used an AI content detection tool.",
+     "source_label": "Liang et al., “GPT detectors are biased against non-native English writers,” Patterns",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "ai-writing-detectors-false-positive-rate"
+    },
+    {
+     "label": "High schoolers reporting cheating in the past month, before and after ChatGPT",
+     "viz": "range",
+     "wide": false,
+     "value": "60–70",
+     "unit": "%",
+     "series": [],
+     "range_min": "0",
+     "range_max": "100",
+     "note": "In anonymous surveys, 60 to 70 percent of US high schoolers reported some cheating in the past month before ChatGPT, and the share held steady or dipped slightly in 2023.",
+     "detail": "Challenge Success, a research group at Stanford, has run anonymous surveys in schools for more than 15 years. Its researchers read the stable rate as a sign that cheating is driven by pressure and disengagement rather than by the tools available; Stanford’s Victor Lee said the data suggest, “perhaps to the surprise of many people, that AI is not increasing the frequency of cheating.” The data predate the sharp rise in student AI use in 2024 and 2025, and a stable share of students who cheat says nothing about how much of their work AI now does.",
+     "source_label": "Stanford Graduate School of Education, interview with Challenge Success researchers",
+     "source_url": "https://ed.stanford.edu/news/what-do-ai-chatbots-really-mean-students-and-cheating",
+     "source_published": "2023",
+     "source_accessed": "2026-12-05",
+     "id": "high-schoolers-reporting-cheating-in-the"
+    },
+    {
+     "label": "US teens who say using ChatGPT for each task is acceptable",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "Researching topics",
+       "value": "54",
+       "highlight": false
+      },
+      {
+       "label": "Solving math problems",
+       "value": "29",
+       "highlight": false
+      },
+      {
+       "label": "Writing essays",
+       "value": "18",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "18 percent of US teens said using ChatGPT to write essays is acceptable, against 54 percent for researching new topics; 42 percent called essay writing unacceptable.",
+     "detail": "Pew asked 1,391 teens from September 18 to October 10, 2024 whether it was acceptable for students to use ChatGPT for each task; 9 percent called research unacceptable and 28 percent said so of solving math problems, while 15 to 21 percent were unsure on each. The pattern matches where many school policies have landed, allowing AI for research and explanation while restricting it for work meant to show what a student can produce alone. The same survey found that 26 percent of teens had used ChatGPT for schoolwork in 2024, double the 13 percent of 2023; Pew’s later surveys asked about any chatbot, so the figures are not one series.",
+     "source_label": "Pew Research Center",
+     "source_url": "https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "us-teens-who-say-using-chatgpt"
+    },
+    {
+     "label": "High school students who say AI in class makes them feel less connected to their teacher",
+     "viz": "radial",
+     "wide": false,
+     "value": "50",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Half of US high school students agree that using AI in class makes them feel less connected to their teacher.",
+     "detail": "The Center for Democracy & Technology surveyed 806 sixth- to twelfth-grade teachers, 1,030 high school students and 1,018 parents from June to August 2025. In the 2024-25 school year, 86 percent of the students and 85 percent of the teachers used AI for something, and half of students used it for school; those first two figures count any AI use, not only for school. About 70 percent of teachers worry that AI weakens important skills students need, and 19 percent of students said they or a friend had used AI to have a romantic relationship.",
+     "source_label": "Center for Democracy & Technology",
+     "source_url": "https://cdt.org/press/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "high-school-students-who-say-ai"
+    },
+    {
+     "label": "Weekly time saved by teachers who use AI at least weekly",
+     "viz": "bar",
+     "wide": false,
+     "value": "5.9",
+     "unit": "hours/week",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "Teachers who use AI every week estimate it saves them 5.9 hours a week, which Gallup converts to about six weeks over a school year.",
+     "detail": "Gallup and the Walton Family Foundation surveyed 2,232 public school teachers from March 18 to April 11, 2025; 32 percent of them used AI tools at least weekly, and the time saved applies to that group. The figure is teachers’ own estimate, not measured time. Stanford’s evidence review finds causal studies in which teachers who used AI to prepare lessons spent less time planning without a drop in lesson quality.",
+     "source_label": "Gallup and the Walton Family Foundation",
+     "source_url": "https://news.gallup.com/poll/691967/three-teachers-weekly-saving-six-weeks-year.aspx",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "weekly-time-saved-by-teachers-who"
+    },
+    {
+     "label": "UK undergraduates who put AI-generated text directly into assessed work",
+     "viz": "ranked",
+     "wide": true,
+     "value": "",
+     "unit": "%",
+     "series": [
+      {
+       "label": "2024",
+       "value": "3",
+       "highlight": false
+      },
+      {
+       "label": "2025",
+       "value": "8",
+       "highlight": false
+      },
+      {
+       "label": "2026",
+       "value": "12",
+       "highlight": true
+      }
+     ],
+     "range_min": "",
+     "range_max": "",
+     "note": "12 percent of full-time UK undergraduates said in 2026 that they include AI-generated text directly in assessed work, up from 3 percent in 2024; 94 percent use AI to help with it.",
+     "detail": "Savanta polled 1,054 full-time undergraduates in December 2025 for the Higher Education Policy Institute and Kortext. The share using AI to help with assessments was just over half two years earlier and 89 percent in 2025, according to the 2026 report (the 2025 report gave 88 percent). The report recommends that universities offer some “AI-free” assessments alongside assessments that expect students to use AI. University students are older than the school pupils at the center of this topic; the series shows how fast use can become near-universal once students have access.",
+     "source_label": "Higher Education Policy Institute and Kortext, “Student Generative AI Survey 2026”",
+     "source_url": "https://www.hepi.ac.uk/wp-content/uploads/2026/03/HEPI-Report-199-Gen-AI-Survey-2026.pdf",
+     "source_published": "2025",
+     "source_accessed": "2026-12-05",
+     "id": "uk-undergraduates-who-put-ai-generated"
+    },
+    {
+     "label": "Lower secondary teachers using AI in their work, OECD average",
+     "viz": "radial",
+     "wide": false,
+     "value": "37",
+     "unit": "%",
+     "series": [],
+     "range_min": "",
+     "range_max": "",
+     "note": "On average across OECD education systems, 37 percent of lower secondary teachers said they used AI in their work in 2024.",
+     "detail": "The figure comes from the OECD’s Teaching and Learning International Survey (TALIS) 2024, as summarized by the European Commission from the OECD Digital Education Outlook 2026. In the same summary, 57 percent of teachers agree that AI helps with lesson planning, while 72 percent have concerns about academic integrity. The OECD Outlook concludes that general-purpose chatbots improve task performance without necessarily producing learning, and that tools built for a teaching purpose do better.",
+     "source_label": "OECD TALIS 2024, via European Commission summary of the Digital Education Outlook 2026",
+     "source_url": "https://digital-skills-jobs.europa.eu/en/latest/news/oecd-digital-education-outlook-2026-how-generative-ai-can-support-learning-when-used",
+     "source_published": "2024",
+     "source_accessed": "2026-12-05",
+     "id": "lower-secondary-teachers-using-ai-in"
+    }
+   ]
+  },
+  "questions": [
+   {
+    "text": "Does using AI help students learn, or only help them get the work done?",
+    "kind": "empirical",
+    "why": "Students produce better work while they have AI; the dispute is over what remains once the tool is gone. The evidence is young, short-term and mostly from outside US schools, so each side can point to studies.",
+    "detail": "Those who expect AI to improve learning point to trials of tools designed to teach. In the Turkish high school experiment, a tutor that gave hints instead of answers avoided the exam penalty that the open chatbot caused, and Harvard physics students using a purpose-built AI tutor showed median learning gains more than double those of students in an active-learning class (Kestin et al., Scientific Reports, 2025). On this reading the harm comes from handing children a general-purpose answer machine, not from AI as such, and the fix is better design and teaching, which a ban forgoes.\n\nThose who doubt it argue that the effortful part of schoolwork is the learning, so a tool that removes the effort removes the learning. They cite the OECD’s finding that gains from general-purpose tools “tend to disappear—or even reverse” in exams taken without AI (Digital Education Outlook 2026), and students’ own judgment that heavy AI use harms critical thinking. The tutored successes, they note, were short, supervised pilots with designed tools, while what students actually use at home and on school laptops is the open chatbot.",
+    "lean_label_a": "Builds learning",
+    "lean_label_b": "Replaces learning",
+    "id": "does-using-ai-help-students-learn"
+   },
+   {
+    "text": "Should schools wait for proof that AI tools help before putting them in front of students?",
+    "kind": "value",
+    "why": "Both sides accept that the evidence is thin. They disagree about what thin evidence implies, and about which mistake is worse: a harm discovered too late or a useful tool held back too long.",
+    "detail": "Those who would wait hold schools to the standard applied to medicines and curricula: children are in school by law, so benefit and safety should be shown first. On their reckoning the costs are lopsided. Students can pick up AI quickly once they are older, while skills a generation failed to build cannot be recovered, and the last wave of classroom screens, adopted on promises, is what many parents and teachers now blame for distraction and falling scores.\n\nThose who would adopt and study answer that waiting is not neutral either. Evidence on new tools comes from careful use in schools, so a pause postpones the proof it asks for, and a pause of several years covers much of a child’s secondary education. Students meet AI at home and on their phones whatever schools decide, and a pause, they argue, falls hardest on those whose families cannot provide paid tools, tutoring or guidance.",
+    "lean_label_a": "Pause until proven",
+    "lean_label_b": "Adopt and study",
+    "id": "should-schools-wait-for-proof-that"
+   },
+   {
+    "text": "Can schools still grade work students do outside class?",
+    "kind": "empirical",
+    "why": "AI can now produce passable essays and homework, detectors misfire, and no one knows how much graded take-home work is the student’s own. The dispute is whether better task design can restore that trust.",
+    "detail": "Those who think take-home work can survive argue for changing the task rather than abandoning it: grade drafts and process, require personal reflection and local sources, follow written work with an oral check, and allow AI openly in some tasks while teaching students to disclose it. They note that anonymous surveys found no rise in cheating in ChatGPT’s first year and that detectors are unreliable and unfair to non-native writers, so policing cannot stand in for design. Research projects and long essays, they add, build skills an exam room cannot.\n\nThose who favor supervised assessment argue that any unsupervised work can now be done by AI and that redesign is an arms race teachers lose. They point to rising admissions of pasting AI text into assessed work at UK universities and to teens’ belief that classmates cheat with AI regularly. New South Wales will cap take-home tasks at one, worth no more than 15 percent of school-based marks for its senior certificate from 2027, saying marks should reflect a student’s own thinking (NSW Government, September 2026). On this view homework becomes practice, and grades come from work done under supervision, on paper or aloud.",
+    "lean_label_a": "Yes, if redesigned",
+    "lean_label_b": "Only in-class work",
+    "id": "can-schools-still-grade-work-students"
+   },
+   {
+    "text": "At what age, if any, should children use generative AI at school?",
+    "kind": "value",
+    "why": "Governments that agree AI matters have drawn the line in very different places, from AI lessons in first grade to no student use before high school, with little evidence on age to guide them.",
+    "detail": "The US executive order of April 2025 aims at AI interest and expertise “from an early age” (White House). China requires AI lessons from first grade while its 2025 school guide bars primary pupils from using open-ended content generators on their own (Georgetown CSET translation). New York City’s pause runs through eighth grade, Australia’s education ministers agreed to restrict student use in primary schools, and UNESCO’s 2023 guidance suggested considering 13 as the minimum age for classroom use.\n\nThose who favor starting early argue that children already meet AI at home and in search results, so school is the safest place to learn how it works, where it goes wrong and how to question it; early lessons are often about AI rather than with a chatbot, and waiting cedes the ground to commercial products used with no teaching at all. Those who favor waiting argue that a child needs reading, writing, number sense and attention before judging a machine’s output, and that a tool which writes and solves for a young child can keep those skills from forming. Australia’s education minister, Jason Clare, likened AI for young children to handing a calculator to a kindergartner (Canberra Times, November 2026). Children’s susceptibility to chatbots that act like friends is, for them, a further reason for caution.",
+    "lean_label_a": "Start early",
+    "lean_label_b": "Wait until older",
+    "id": "at-what-age-if-any-should"
+   },
+   {
+    "text": "Should schools be able to keep AI out of the tools they already depend on?",
+    "kind": "value",
+    "why": "AI now comes built into the search engines, word processors and learning platforms schools use every day, so switching it off can mean losing the tool, and districts and vendors disagree over who sets the terms.",
+    "detail": "When Google reversed its AI default for students in November 2026, it also said schools that want Google Search must accept its AI Overviews, because “Search and AI are deeply integrated,” in the words of its vice president for education, Chris Phillips (AFP via Phys.org). New York, Chicago and Los Angeles asked for Search without AI Overviews, and Senators Richard Blumenthal and Josh Hawley wrote to Google asking why AI features were the default on school devices.\n\nThose who want a real opt-out argue that what children use in school is a public decision for educators and communities, not a product choice made by a dominant vendor; New York’s mayor, Zohran Mamdani, wrote that “No corporation should have the power to dictate how we teach our children” (Phys.org). If a district cannot remove AI without losing basic tools, its policy is not really its own. Those who see AI as part of the tools argue that AI-assisted search and writing are simply how these products now work, that stripped-down school versions are costly and quickly obsolete, and that students will meet the same tools everywhere else. Google says the change gives “schools more choice, not less.”",
+    "lean_label_a": "Yes, a real opt-out",
+    "lean_label_b": "AI comes built in",
+    "id": "should-schools-be-able-to-keep"
+   },
+   {
+    "text": "Will AI tutors narrow or widen the gap between advantaged and disadvantaged students?",
+    "kind": "empirical",
+    "why": "AI tutoring could make one-on-one help, long a privilege of families who can pay, close to free, or it could help most the students who already use it well. Little causal research looks at equity at all.",
+    "detail": "Those who expect gaps to narrow argue that private tutoring is one of the clearest advantages money buys, and AI can offer something like it to everyone. England’s government is building AI tutoring tools for up to 450,000 disadvantaged pupils a year, noting that access to tutoring is “deeply unequal” (Department for Education, January 2026). In the US Tutor CoPilot trial, AI support helped most the students of less experienced human tutors, and the Nigeria pilot reached students in low-resource public schools at low cost.\n\nThose who expect gaps to widen argue that the best results come from well-designed tools, strong teachers and motivated students, all unevenly spread. In the Nigeria trial, gains were largest for students who started with higher scores. Wealthy families can buy premium tutors and AI-run private schools such as Alpha School, which charges up to $75,000 a year on some campuses (Fortune, November 2026), while poorer students get the free chatbot that does their homework, the use linked to worse learning. Stanford’s reviewers add that the equity promise depends on whether under-resourced districts can afford education-specific tools.",
+    "lean_label_a": "Narrows the gaps",
+    "lean_label_b": "Widens the gaps",
+    "id": "will-ai-tutors-narrow-or-widen"
+   },
+   {
+    "text": "Is knowing how to use AI a basic skill every school must teach now?",
+    "kind": "value",
+    "why": "Nearly everyone agrees students should understand what AI is. The dispute is whether hands-on skill with AI tools belongs in the core curriculum beside reading and math, or is best learned later on a base of unaided skills.",
+    "detail": "Those who see AI use as a core skill argue that AI is becoming as basic to work and citizenship as computers and the internet, and that students who leave school unable to use it, check it and recognize its fakes will be at a disadvantage. Several countries are building AI into schooling, and the US executive order frames AI education as a matter of national competitiveness. Teaching it in school is also the fairest way, they say, since otherwise only children with tech-savvy parents learn it.\n\nThose who put fundamentals first argue that the most valuable AI skill is knowing enough to tell when the machine is wrong, which comes from reading, writing, calculating and reasoning without it. Prompting is easy to learn and changes with every product, while sustained attention and independent thought take years to build and are what heavy AI use erodes. An open letter from educators who refuse generative AI pledges not to rewrite curricula to insert AI “for the purposes of ‘scaffolding AI literacy’” (July 2025).",
+    "lean_label_a": "A core skill now",
+    "lean_label_b": "Fundamentals first",
+    "id": "is-knowing-how-to-use-ai"
+   },
+   {
+    "text": "Can AI software teach the core subjects, with adults as coaches rather than teachers?",
+    "kind": "empirical",
+    "why": "A small, fast-growing set of schools has students do core academics on adaptive software for about two hours a day, with adults coaching. Independent evidence on whether it works is scarce.",
+    "detail": "Alpha School, the best-known example, says its students learn twice as much as their peers and rank in the top 1 percent nationally, but it has not released data for independent analysis; internal results reported by The New York Times showed 42 percent of its students met the goal of learning twice as fast in both math and reading (Fortune, November 2026). Those who believe software can carry core instruction argue that the conventional classroom, one teacher pacing 25 students through the same lesson, is the real limit on learning, and that mastery-based software lets each child move at their own speed. They cite the long-known power of one-on-one tutoring and the school’s own test results.\n\nThose who see teachers as essential argue that learning is social: children work for people they trust, and a teacher reads a room, notices a child in trouble and builds the relationships that keep students going. They point to reports of Alpha students working late into the night to hit targets and of faulty AI-generated lessons (Fortune), and to the fact that the strongest AI tutor studies tested tools alongside teachers. England’s education secretary, Bridget Phillipson, said AI tutors will never replace “the human connection that only great teachers can provide” (Department for Education, January 2026).",
+    "lean_label_a": "Software can teach",
+    "lean_label_b": "Teachers teach",
+    "id": "can-ai-software-teach-the-core"
+   }
+  ],
+  "positions": [
+   {
+    "name": "Phase AI in by age and keep it out of graded work",
+    "color_key": "green",
+    "steelman": "The question was never whether children meet AI but when, and for what: foundations first, guided use as they grow, and graded work that measures their own thinking.",
+    "detail": "Young children are still building the reading, writing, number sense and attention that let a person judge what a machine tells them, and those cannot easily be rebuilt later. So the youngest learn about AI, what it is, how it gets things wrong and how it is used to fool people, without a chatbot doing their work. Older students, who will use these tools at university and at work, are taught to use them well, step by step, with clear rules about what is allowed. And the work that certifies what a student can do, the exam, the graded essay, the final project, is done where the student’s own thinking is what gets measured. Schools already treat calculators and the internet this way: taught, but not in every task, and not before the skill they replace is secure.\n\nTo those who want AI in every grade now, we answer that teaching about AI can start early without a chatbot in a young child’s hands, and that prompting is quick to learn once a child can read and reason. To those who want a full pause, we answer that teenagers already use AI heavily, so for high schools the choice is guided use or unguided use, and our steps there are limited and evaluated, as with New York City’s handful of approved high school pilots and the coalition reviewing its moratorium during the year. To those who call age lines arbitrary: every line in schooling is a judgment, and this one can move as evidence comes in.",
+    "proponents": "Australian federal, state and territory education ministers; New York City Public Schools; China’s Ministry of Education; New South Wales Government; National Parents Union",
+    "id": "phase-ai-in-by-age-and"
+   },
+   {
+    "name": "Teach every student to use AI, with teachers in charge",
+    "color_key": "blue",
+    "steelman": "AI will shape every part of these students’ lives. The real choice is whether they learn it from teachers, with judgment and ethics, or alone from a product.",
+    "detail": "Our students will study, work, vote and raise families in a world where AI writes, searches, codes and advises, and they are already using it. Bans do not stop that use; they move it out of sight and leave furthest behind the students with no guidance at home. Used well, AI gives every student something only wealthy families could buy, a patient tutor available at any hour, and gives teachers back hours of paperwork to spend with students: those who use it weekly estimate it saves them almost six hours a week. What matters is teachers in charge, tools chosen for learning rather than shortcuts, students taught to check and question what AI tells them, and assessment adapted so it still measures what students know.\n\nThe evidence of harm comes from unguided use of general chatbots, which is exactly what happens when schools leave students alone with them; tools that hint rather than answer avoid it. Students who graduate without these skills will compete against those who have them, at home and abroad. On corporate influence, the American Federation of Teachers trains teachers itself, and reports that its partner companies do not write the course content, while England is commissioning tools to its own specification, co-designed with teachers, to complement “high-quality face-to-face teaching – not replacing it.” We agree that very young children need foundations first. Our difference is the default: AI is something every student should be taught to use, and the burden falls on the reasons to hold it back.",
+    "proponents": "The White House; American Federation of Teachers; England’s Department for Education; TeachAI",
+    "id": "teach-every-student-to-use-ai"
+   },
+   {
+    "name": "Pause student AI until it is proven safe and effective",
+    "color_key": "amber",
+    "steelman": "Anything put in front of children should first be shown to help and not harm. Generative AI has not met that bar, and a pause costs far less than a generation’s lost skills.",
+    "detail": "The best studies show students doing better with AI and sometimes worse without it, the leading review of strong studies finds no consistent gain in learning, and almost nothing is known about long-term effects on attention, writing, reasoning or relationships. Meanwhile the harms are visible: students outsourcing their thinking, cheating teachers cannot detect, chatbots acting as friends to lonely teenagers, student data flowing to the largest companies in the world. The push comes from those companies, which want lifelong customers and are building AI into the tools schools cannot do without. Fairplay and a coalition of more than 260 organizations and experts call for a five-year pause, with products readmitted only if they improve learning without weakening thinking or relationships, prove safe, protect privacy and never replace teachers.\n\nTo those who say students use AI anyway, we answer that schools do not hand out everything children can find elsewhere, and the hours a school controls are the hours it can protect for deep work. To those who say students need AI skills for work: the tools change every year and are built to be easy, while reading closely, writing clearly and reasoning independently take years and are what employers will still need. To the charge that a pause hurts poor students most: the cheap, unguided chatbot is exactly what poorer students would get, and the help proven to work, like human tutoring, is what deserves the money. We differ on how long and how far, from a single school year to five years to refusing generative AI in our own teaching outright, and some of us see the core question as who, not whether: corporations or the public deciding what reaches children.",
+    "proponents": "Fairplay; Schools Beyond Screens; Institute for Family Studies; American Economic Liberties Project; Jared Cooney Horvath; Zephyr Teachout",
+    "id": "pause-student-ai-until-it-is"
+   },
+   {
+    "name": "Let AI tutors teach the core subjects",
+    "color_key": "rust",
+    "steelman": "The real obstacle to learning is one adult pacing 25 children through the same lesson. Adaptive software can give every child a tutor and free adults for the work only humans do.",
+    "detail": "Decades of research show that one-on-one tutoring with mastery, where a student moves on only after learning the material, produces far larger gains than group instruction, but no society could afford a tutor for every child. Adaptive AI software can be that tutor. It finds what each student does not know, teaches it, checks it and moves on, so core academics fit into the morning and the rest of the day goes to projects, sports, entrepreneurship and the social and emotional growth that adults, freed from lecturing and grading, are best placed to guide. The teacher is not removed but redeployed. Alpha School reports, from its own analysis of NWEA MAP tests from fall 2025 to winter 2026, growth of 1.7 to 5.0 times the national average in math and 1.8 to 5.0 times in reading, and Education Secretary Linda McMahon called the model “the most exciting thing I’ve seen in education in a long time” (Fortune, November 2026).\n\nTo the charge that the results are unverified, we answer that they come from a nationally normed test many public schools also use, and that even by the critics’ count a large share of students reached a growth rate most schools never approach; the fair comparison is not an ideal classroom but the schools families are leaving. To the charge that children need human relationships: this model gives adults more time for them, not less. Reports of overwork and flawed lessons are problems of a young, fast-growing network that software and practice can fix. Some of us see full AI-led schools as the future; others would use adaptive software for part of the day inside ordinary schools, as Houston is piloting at two schools.",
+    "proponents": "Alpha School; 2 Hour Learning; MacKenzie Price; Linda McMahon",
+    "id": "let-ai-tutors-teach-the-core"
+   }
+  ],
+  "crux": {
+   "lead": "Does AI at school build children’s own abilities, or do the work in their place?",
+   "lead_highlight": "build children’s own abilities, or do the work in their place",
+   "subtitle": "Most of the arguments come back to this. If AI built to teach leaves children more capable even once it is gone, schools should teach with it carefully. If it mostly does their thinking for them, the case is for keeping it out. Either way, schools must choose before the evidence is in.",
+   "empirical": "This half can be settled by long trials. The test is whether AI tools built to teach, such as tutors that nudge with hints instead of supplying answers, leave gains that show up when students later work without them, for ordinary school-age children over years rather than weeks, and whether everyday chatbot use for schoolwork measurably weakens writing, reasoning and attention over time.",
+   "values": "No study settles how much unproven risk is acceptable for children who are required to be in school, or whether a school’s first duty is to protect the slow building of unaided skills or to prepare students for a world full of AI. Nor does it settle who decides: teachers, parents, governments, or the companies whose products bring AI in by default."
+  },
+  "actions": [
+   {
+    "kind": "learn_more",
+    "title": "Read Stanford’s running review of the evidence on AI in schools",
+    "description": "Stanford’s SCALE Initiative summarizes every strong causal study it can find on how AI affects K-12 students and teachers, updated through November 2026, with a searchable research repository.",
+    "url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+    "for_position": null,
+    "id": "read-stanford-s-running-review-of"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how teens actually use AI for school",
+    "description": "Pew Research Center’s 2026 report on US teens and their parents covers chatbot use for schoolwork, views on cheating, and how teens see AI’s effect on their lives.",
+    "url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/",
+    "for_position": null,
+    "id": "see-how-teens-actually-use-ai"
+   },
+   {
+    "kind": "policy",
+    "title": "Sign the call for a five-year pause on generative AI in schools",
+    "description": "Fairplay’s petition asks schools and legislators to pause generative AI products that affect children in preK-12 schools, with a one-pager and a model district policy to share.",
+    "url": "https://fairplayforkids.org/pf/pause-genai/",
+    "for_position": "Pause student AI until it is proven safe and effective",
+    "id": "sign-the-call-for-a-five"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Use the TeachAI guidance toolkit for schools",
+    "description": "A free toolkit from a coalition including Code.org, ISTE and Khan Academy that helps school leaders write AI guidance and teach with and about AI.",
+    "url": "https://www.teachai.org/toolkit",
+    "for_position": "Teach every student to use AI, with teachers in charge",
+    "id": "use-the-teachai-guidance-toolkit-for"
+   },
+   {
+    "kind": "local",
+    "title": "Give New York City feedback on its AI guidance",
+    "description": "NYC Public Schools’ page on AI and screen time hosts the district’s guidance and a public feedback survey opened for the 2026-27 year of its K-8 moratorium.",
+    "url": "https://www.schools.nyc.gov/AI",
+    "for_position": "Phase AI in by age and keep it out of graded work",
+    "id": "give-new-york-city-feedback-on"
+   },
+   {
+    "kind": "learn_more",
+    "title": "See how an AI-run school works",
+    "description": "Alpha School describes its model of AI-driven morning academics with adults working as “guides,” and publishes its own reports on student results.",
+    "url": "https://alpha.school/",
+    "for_position": "Let AI tutors teach the core subjects",
+    "id": "see-how-an-ai-run-school"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read RAND’s survey of students on AI and critical thinking",
+    "description": "RAND’s American Youth Panel report tracks how students’ use of AI for homework, and their worries about its effect on their thinking, changed during 2025.",
+    "url": "https://www.rand.org/pubs/research_reports/RRA4742-1.html",
+    "for_position": null,
+    "id": "read-rand-s-survey-of-students"
+   },
+   {
+    "kind": "volunteer",
+    "title": "Take free AI training as a teacher",
+    "description": "The American Federation of Teachers’ National Academy for AI Instruction offers free online and in-person courses for educators, plus its “Commonsense Guardrails” guidance.",
+    "url": "https://www.aiinstruction.org/",
+    "for_position": "Teach every student to use AI, with teachers in charge",
+    "id": "take-free-ai-training-as-a"
+   },
+   {
+    "kind": "local",
+    "title": "Join or start a Schools Beyond Screens chapter",
+    "description": "A national coalition of parents and educators pressing districts for evidence-based limits on classroom technology, including AI, with help to find or start a local chapter.",
+    "url": "https://schoolsbeyondscreens.com/",
+    "for_position": "Pause student AI until it is proven safe and effective",
+    "id": "join-or-start-a-schools-beyond"
+   },
+   {
+    "kind": "learn_more",
+    "title": "Read the “two-lane” approach to assessment",
+    "description": "The University of Sydney’s guide explains how to pair supervised assessments that assure learning with assessments in which students work openly with AI and document their process.",
+    "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/what-to-do-about-assessments-if-we-cant-out-design-or-out-run-ai/",
+    "for_position": "Phase AI in by age and keep it out of graded work",
+    "id": "read-the-two-lane-approach-to"
+   }
+  ]
+ }
 }
